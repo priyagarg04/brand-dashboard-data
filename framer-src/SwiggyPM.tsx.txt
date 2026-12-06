@@ -6,19 +6,19 @@ export const SWIGGY_PM: any[] = [
   "group": "Product management",
   "label": "Product Lifecycle",
   "status": "ready",
-  "intro": "End-to-end lifecycle for the lead recommendation, Swiggy Honest Order: conceive, plan, develop, test, launch, deliver, retire. Then where each part of Swiggy's portfolio sits on the product life cycle (introduction, growth, maturity, decline) and what to do about it.",
+  "intro": "End-to-end lifecycle for the lead recommendation, Swiggy Why This?: conceive, plan, develop, test, launch, deliver, retire. Then where each part of Swiggy's portfolio sits on the product life cycle (introduction, growth, maturity, decline) and what to do about it.",
   "blocks": [
    {
     "type": "stages",
     "span": 2,
-    "title": "Lifecycle plan: Swiggy Honest Order",
+    "title": "Lifecycle plan: Swiggy Why This?",
     "sub": "Click a stage for activities, owners, exit gate and metrics",
     "cls": "H",
     "stages": [
      {
       "name": "Conceive",
       "status": "now",
-      "what": "Turn the core customer problem into a product concept. Problem: “I can't quickly find something I'll like, at a final price I trust, that will arrive as promised”. Concept: Honest Order: an all-in price shown from the first screen, an ETA with a confidence range and automatic credit when late, plus 'for you tonight' discovery.",
+      "what": "Turn the core customer problem into a product concept. Problem: “I can't quickly find something I'll like, at a final price I trust, that will arrive as promised”. Concept: Why This?: explained dish picks ('why this dish, for you, tonight') based on past orders, taste, budget and what reliably arrives on time. The top non-AI fix ships alongside it: an all-in price from the first screen and an honest ETA range.",
       "cls": "H",
       "fields": [
        {
@@ -31,7 +31,7 @@ export const SWIGGY_PM: any[] = [
        },
        {
         "k": "Concept",
-        "v": "All-in pricing, honest ETA with on-time promise, and personal discovery"
+        "v": "Explained dish recommendations, with all-in pricing and an honest ETA as the non-AI foundation"
        },
        {
         "k": "Exit gate",
@@ -42,7 +42,7 @@ export const SWIGGY_PM: any[] = [
      {
       "name": "Plan",
       "status": "next",
-      "what": "Size the opportunity, check portfolio fit and write the PRD and roadmap for Swiggy Honest Order.",
+      "what": "Size the opportunity, check portfolio fit and write the PRD and roadmap for Swiggy Why This?.",
       "cls": "H",
       "fields": [
        {
@@ -76,10 +76,10 @@ export const SWIGGY_PM: any[] = [
        {
         "k": "MVP scope",
         "v": [
-         "All-in price on menu cards",
-         "ETA range with confidence",
-         "Auto-credit if late beyond range",
-         "'For you tonight' row"
+         "'Why This?' row with 3 explained picks",
+         "Reasons: taste match, price within budget, on-time record",
+         "All-in price on every card (non-AI)",
+         "ETA range (non-AI ops)"
         ]
        },
        {
@@ -88,7 +88,7 @@ export const SWIGGY_PM: any[] = [
        },
        {
         "k": "Exit gate",
-        "v": "ETA range covers 90% of actual deliveries"
+        "v": "Picks beat the current home feed on click-to-order in offline tests"
        }
       ]
      },
@@ -108,7 +108,7 @@ export const SWIGGY_PM: any[] = [
        },
        {
         "k": "Success",
-        "v": "Order frequency +3%, complaints -20%"
+        "v": "Order frequency +3%, time-to-order down, complaints -20%"
        },
        {
         "k": "Exit gate",
@@ -132,7 +132,7 @@ export const SWIGGY_PM: any[] = [
        },
        {
         "k": "Marketing",
-        "v": "'What you see is what you pay' campaign"
+        "v": "'Why This?' campaign: dinner decided in 30 seconds, at the price you see"
        },
        {
         "k": "Exit gate",
@@ -156,7 +156,7 @@ export const SWIGGY_PM: any[] = [
        },
        {
         "k": "Grow",
-        "v": "Extend honest ETA to Instamart"
+        "v": "Extend explained picks to Instamart and Dineout"
        },
        {
         "k": "Metrics",
@@ -353,9 +353,9 @@ export const SWIGGY_PM: any[] = [
     "cls": "H",
     "cards": [
      {
-      "head": "Honest Order",
-      "tag": "Lead concept · retention",
-      "body": "All-in price, honest ETA, late credit, discovery.",
+      "head": "Why This?",
+      "tag": "Lead concept · frequency",
+      "body": "Explained dish picks for tonight; all-in price and honest ETA as the non-AI base.",
       "bullets": [
        "Profit lever: frequency and lower churn",
        "Evidence: fee and lateness complaints",
@@ -405,10 +405,10 @@ export const SWIGGY_PM: any[] = [
     "min": 260,
     "cards": [
      {
-      "head": "Build: Honest Order",
+      "head": "Build: Why This? + all-in price",
       "tag": "Build now",
       "status": "now",
-      "body": "Protects the profit engine.",
+      "body": "AI only for discovery; the all-in price is the top non-AI fix and ships first.",
       "cls": "H"
      },
      {
@@ -453,7 +453,7 @@ export const SWIGGY_PM: any[] = [
     "cards": [
      {
       "head": "Positioning",
-      "body": "'What you see is what you pay. When we say, we deliver.'",
+      "body": "'Why this dish? Because it fits you, your budget and tonight.' Backed by: what you see is what you pay.",
       "cls": "H"
      },
      {
@@ -841,18 +841,18 @@ export const SWIGGY_PM: any[] = [
   "group": "Product management",
   "label": "Roadmap Brief & Risk",
   "status": "ready",
-  "intro": "The one-page product brief for Swiggy Honest Order: what it is, why it matters, for whom, how and when it launches, and what still needs improving. Then the risk register and the competitor signals we monitor.",
+  "intro": "The one-page product brief for Swiggy Why This?: what it is, why it matters, for whom, how and when it launches, and what still needs improving. Then the risk register and the competitor signals we monitor.",
   "blocks": [
    {
     "type": "cards",
     "span": 2,
-    "title": "Product brief: Swiggy Honest Order",
+    "title": "Product brief: Swiggy Why This?",
     "cls": "H",
     "min": 260,
     "cards": [
      {
       "head": "What it is",
-      "body": "All-in pricing, honest ETAs with late credits, and personal discovery.",
+      "body": "Explained dish picks (Why This?) on the home screen, on top of all-in prices and honest ETAs (the top non-AI fix).",
       "cls": "H"
      },
      {
@@ -1025,7 +1025,7 @@ export const SWIGGY_PM: any[] = [
        "Price as shown"
       ],
       "build": [
-       "Honest Order"
+       "Why This? + all-in price"
       ],
       "cls": "H",
       "basis": "Desk research proto-persona"
