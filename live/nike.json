@@ -5,8 +5,8 @@
     "ticker": "NYSE: NKE",
     "price": 37.32,
     "display": "$37.32",
-    "changePct": 2.08,
-    "changeDisplay": "+2.08% on the day",
+    "changePct": 1.80,
+    "changeDisplay": "+1.80% on the day",
     "asOf": "close 27 Nov 2026 (latest close available to the refresh)",
     "source": "stockanalysis.com"
   },
