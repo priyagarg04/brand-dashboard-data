@@ -1,0 +1,1132 @@
+// Product-management lifecycle tabs for Zoho (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Zoho. Proto-personas and concepts are hypotheses from desk research until primary research is run.
+export const ZOHO_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the lead recommendation, Zoho One Guided Setup: conceive, plan, develop, test, launch, deliver, retire. Then where each part of Zoho's portfolio sits on the product life cycle (introduction, growth, maturity, decline) and what to do about it.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Zoho One Guided Setup",
+    "sub": "Click a stage for activities, owners, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Turn the core customer problem into a product concept. Problem: “The suite can do everything, but setting it up and getting answers across apps needs more time and expertise than my small team has”. Concept: Zoho One Guided Setup: an onboarding product that configures the apps a small business needs and answers cross-app questions (CRM + Books + Desk) in one place.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "Zoho One customers use 22 of 55 apps on average (reported)",
+         "G2 cons: learning curve, integration, support"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "Industry templates that set up CRM, Books, Desk and People together, plus a cross-app answer box"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey shows setup time is a top-3 reason for churn or under-use (n≥300 SMBs)"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the opportunity, check portfolio fit and write the PRD and roadmap for Zoho One Guided Setup.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "1M+ paying customers (reported); value of moving one extra app into use per account (to be modelled)"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Grows Zoho One, Zoho's bundle strategy, without ads or data selling"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Template library spec",
+         "Pricing impact model"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Plan shows higher retention and apps-per-account"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "next",
+      "what": "Build the smallest version that proves the value, with a squad of 1 PM, 1 designer, 5 engineers, 1 solutions consultant and a Zia ML engineer.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP scope",
+        "v": [
+         "5 industry templates (retail, services, clinics, agencies, manufacturing)",
+         "Data import wizard",
+         "Cross-app answers for top 20 questions",
+         "Setup progress score"
+        ]
+       },
+       {
+        "k": "Not in MVP",
+        "v": "Fully autonomous agent that changes settings without review"
+       },
+       {
+        "k": "Exit gate",
+        "v": "New accounts reach 'first value' in under 7 days in testing"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "Prove it works for customers and for the P&L before scaling.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Tests",
+        "v": [
+         "Moderated setup sessions with 10 SMBs",
+         "A/B on new Zoho One trials",
+         "Privacy review: no customer data used to train shared models"
+        ]
+       },
+       {
+        "k": "Success",
+        "v": "Trial-to-paid +10% relative; apps in use at day 60 +3"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Significant improvement and support tickets do not rise"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Go to market in stages, measured against a holdout.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Plan",
+        "v": [
+         "India and US SMB trials first",
+         "Partner network gets the templates",
+         "Then all regions"
+        ]
+       },
+       {
+        "k": "Marketing",
+        "v": "'Set up your business in a week' webinars, partner events, Zoholics"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Holdout lift held for 60 days"
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run it as a live product: operations, support, iteration and growth.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Operate",
+        "v": [
+         "Template quality reviews",
+         "Answer-accuracy monitoring",
+         "Partner feedback loop"
+        ]
+       },
+       {
+        "k": "Grow",
+        "v": "Templates per country (GST, VAT), more industries"
+       },
+       {
+        "k": "Metrics",
+        "v": "Time to first value, apps per account, net revenue retention, support tickets per account"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Decide what to sunset so the portfolio stays focused, and how to exit cleanly.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Candidates",
+        "v": [
+         "Overlapping apps that solve the same job",
+         "Old setup guides replaced by templates",
+         "Low-use legacy editions"
+        ]
+       },
+       {
+        "k": "Criteria",
+        "v": "Retire if under 2% of accounts use it and another Zoho app covers the job"
+       },
+       {
+        "k": "Exit plan",
+        "v": "Migration tool, 12-month notice for business software, data export"
+       }
+      ]
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Zoho portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "Zoho CRM",
+      "short": "CRM",
+      "stage": "Maturity",
+      "note": "Flagship; crowded market",
+      "move": "Differentiate on suite + price",
+      "cls": "C"
+     },
+     {
+      "name": "Zoho One bundle",
+      "short": "Zoho One",
+      "stage": "Growth",
+      "note": "75k customers (reported)",
+      "move": "Guided setup to deepen use",
+      "cls": "V"
+     },
+     {
+      "name": "Zoho Books and finance (India)",
+      "short": "Books",
+      "stage": "Growth",
+      "t": 0.4,
+      "note": "India revenue growing ~45% (reported)",
+      "move": "GST and e-invoicing depth",
+      "cls": "V"
+     },
+     {
+      "name": "Zoho Mail and Workplace",
+      "short": "Mail",
+      "stage": "Maturity",
+      "t": 0.66,
+      "note": "Steady; competes with Google and Microsoft",
+      "move": "Privacy positioning",
+      "cls": "C"
+     },
+     {
+      "name": "Arattai messenger",
+      "short": "Arattai",
+      "stage": "Introduction",
+      "note": "Spike in 2025 downloads; retention unknown",
+      "move": "Prove retention before scaling",
+      "cls": "C"
+     },
+     {
+      "name": "Zia AI features",
+      "short": "Zia",
+      "stage": "Introduction",
+      "t": 0.18,
+      "note": "No AI revenue disclosed",
+      "move": "Tie to setup and answers",
+      "cls": "V"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Upstream product management: vision and value alignment, portfolio fit, new product concepts aimed at profit, and the strategic call on what to build and what not to build.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Vision and value alignment",
+    "cls": "C",
+    "quote": "Build long-term software, privately held, with no ads and no selling of customer data, developed largely from India's smaller towns.",
+    "items": [
+     {
+      "head": "Privacy:",
+      "body": "no ad revenue, no data selling (Zoho privacy commitment).",
+      "cls": "V"
+     },
+     {
+      "head": "Profitable growth:",
+      "body": "FY25 revenue ₹12,313 Cr (+17.8%), profit ₹3,191 Cr; margin down from 41% to 25.9% (FY22-25).",
+      "cls": "V"
+     },
+     {
+      "head": "Test for every concept:",
+      "body": "does it help a small business run on one suite with less effort?",
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho privacy pledge and company statements, paraphrased",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio map and fit",
+    "cls": "C",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Line"
+     },
+     {
+      "key": "role",
+      "label": "Role in portfolio"
+     },
+     {
+      "key": "signal",
+      "label": "Latest signal"
+     },
+     {
+      "key": "fit",
+      "label": "Vision fit"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Sales and marketing (CRM, Campaigns)",
+      "role": "Entry point",
+      "signal": "Mature",
+      "fit": "High"
+     },
+     {
+      "label": "Finance (Books, Inventory, Payroll)",
+      "role": "Sticky core",
+      "signal": "Growing in India",
+      "fit": "High"
+     },
+     {
+      "label": "HR (People, Recruit)",
+      "role": "Suite depth",
+      "signal": "Steady",
+      "fit": "High"
+     },
+     {
+      "label": "Collaboration (Mail, Cliq, Workplace)",
+      "role": "Daily use",
+      "signal": "Mature",
+      "fit": "Medium"
+     },
+     {
+      "label": "Zoho One",
+      "role": "Bundle and retention",
+      "signal": "Growing",
+      "fit": "High"
+     },
+     {
+      "label": "Consumer (Arattai, Ulaa)",
+      "role": "Brand and sovereignty",
+      "signal": "Early",
+      "fit": "Medium"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "New product concepts to grow profit",
+    "sub": "Each concept states the profit lever, the evidence and the risk",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Zoho One Guided Setup",
+      "tag": "Lead concept · retention",
+      "body": "Industry templates plus cross-app answers.",
+      "bullets": [
+       "Profit lever: retention and apps per account",
+       "Evidence: 22 of 55 apps used",
+       "Risk: templates too generic"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Partner marketplace for setup",
+      "tag": "Ecosystem",
+      "body": "Certified partners sell fixed-price setup packages inside Zoho.",
+      "bullets": [
+       "Profit lever: faster adoption at no Zoho cost",
+       "Risk: partner quality"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Compliance packs per country",
+      "tag": "International",
+      "body": "GST, VAT, e-invoicing and payroll rules ready out of the box.",
+      "bullets": [
+       "Profit lever: wins in regulated SMB markets",
+       "Risk: maintenance cost"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Zoho for clinics and schools",
+      "tag": "Vertical",
+      "body": "Vertical bundles on the same platform.",
+      "bullets": [
+       "Profit lever: higher price per seat",
+       "Risk: focus dilution"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Strategic decisions: what to build and what not to",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "Build: Guided Setup",
+      "tag": "Build now",
+      "status": "now",
+      "body": "Directly attacks the top complaint and grows Zoho One.",
+      "cls": "H"
+     },
+     {
+      "head": "Build next: compliance packs",
+      "tag": "Next",
+      "status": "next",
+      "body": "Reuses templates; strong in India and the Gulf.",
+      "cls": "H"
+     },
+     {
+      "head": "Don't build: more standalone apps",
+      "tag": "Do not build",
+      "status": "later",
+      "body": "55 apps already; the gap is adoption, not breadth.",
+      "cls": "H"
+     },
+     {
+      "head": "AI decision gate",
+      "tag": "Where AI helps",
+      "status": "later",
+      "body": "Cross-app answers justify AI; templates and import wizards are conventional software.",
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "Downstream product management after development: marketing, sales and channels, delivery to customers, post-launch operations, and the playbook for each life-cycle phase (growth, maturity, decline).",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market, sales and delivery",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "body": "'Your whole business, set up in a week.'",
+      "cls": "H"
+     },
+     {
+      "head": "Marketing",
+      "bullets": [
+       "Webinars and Zoholics events",
+       "SEO for 'best CRM for small business India'",
+       "Partner co-marketing",
+       "Case studies by industry"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Sales channels",
+      "bullets": [
+       "Self-serve trials",
+       "Inside sales for 10+ seats",
+       "Partners and resellers"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Pricing",
+      "body": "Included in Zoho One; paid partner setup optional.",
+      "cls": "H"
+     },
+     {
+      "head": "Delivery",
+      "body": "In-product wizard, onboarding emails, partner handover.",
+      "cls": "H"
+     },
+     {
+      "head": "Post-launch operations",
+      "bullets": [
+       "Template updates per law change",
+       "Support playbooks",
+       "Accuracy dashboard"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Life-cycle playbooks: growth, maturity, decline",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Growth",
+      "tag": "Zoho One, Books India",
+      "status": "now",
+      "bullets": [
+       "Templates and compliance packs",
+       "Partner scale-up"
+      ],
+      "metric": "Net revenue retention",
+      "cls": "H"
+     },
+     {
+      "head": "Maturity",
+      "tag": "CRM, Mail",
+      "status": "next",
+      "bullets": [
+       "Bundle into Zoho One",
+       "Price defence vs Salesforce, HubSpot",
+       "Reduce support cost"
+      ],
+      "metric": "Churn",
+      "cls": "H"
+     },
+     {
+      "head": "Decline",
+      "tag": "Overlapping legacy apps",
+      "status": "later",
+      "bullets": [
+       "Merge features",
+       "Migrate users",
+       "Sunset with notice"
+      ],
+      "metric": "Maintenance cost",
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Post-launch operating rhythm",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Cadence"
+     },
+     {
+      "key": "what",
+      "label": "What is reviewed"
+     },
+     {
+      "key": "who",
+      "label": "Who"
+     },
+     {
+      "key": "out",
+      "label": "Output"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Daily",
+      "what": "Setup failures, import errors",
+      "who": "PM + support",
+      "out": "Fixes"
+     },
+     {
+      "label": "Weekly",
+      "what": "Trial conversion, time to first value",
+      "who": "Squad",
+      "out": "Experiments"
+     },
+     {
+      "label": "Monthly",
+      "what": "G2 reviews, partner feedback, competitor pricing",
+      "who": "Product lead",
+      "out": "Roadmap"
+     },
+     {
+      "label": "Quarterly",
+      "what": "Retention, margin, retire list",
+      "who": "Division heads",
+      "out": "Invest / hold / retire"
+     }
+    ],
+    "source": "Proposed operating model (analyst)",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "Product management covers products used inside Zoho (HRIS, CRM, ERP and other internal tools) as well as the goods and digital services sold to customers. Internal-system notes are hypotheses unless tagged verified: companies rarely disclose their internal stack.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products: HRIS, CRM, ERP",
+    "sub": "Where internal tooling would lift profit or speed",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "HRIS: Zoho People",
+      "tag": "Built and used in-house",
+      "body": "Zoho runs its own business on its own apps (company statements).",
+      "bullets": [
+       "Opportunity: use in-house use as a reference customer story",
+       "Measure: features shipped from internal feedback"
+      ],
+      "cls": "C"
+     },
+     {
+      "head": "CRM: Zoho CRM",
+      "tag": "Internal and external",
+      "body": "The same CRM sells Zoho and is sold to customers.",
+      "bullets": [
+       "Opportunity: account-health score from apps-in-use",
+       "Measure: churn predicted vs actual"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "ERP: Books, Inventory, Finance",
+      "tag": "Internal and external",
+      "body": "Zoho's finance suite competes with Tally and QuickBooks.",
+      "bullets": [
+       "Opportunity: templates make ERP setup faster for SMBs",
+       "Measure: days to first invoice"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Support desk",
+      "tag": "Zoho Desk",
+      "body": "Support is a common G2 complaint.",
+      "bullets": [
+       "Opportunity: setup answers deflect tickets",
+       "Measure: tickets per account"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products: tangible goods and digital services",
+    "cls": "C",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Digital services",
+      "tag": "55+ business apps",
+      "bullets": [
+       "CRM, Books, Desk, People, Mail, Cliq, Projects",
+       "Zoho One bundle",
+       "Zia AI features"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "Consumer apps",
+      "tag": "Free",
+      "bullets": [
+       "Arattai messenger",
+       "Ulaa browser"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "Tangible goods",
+      "tag": "Limited",
+      "bullets": [
+       "Zoho has announced hardware and chip ambitions; not a material revenue line (reported)"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "Product planning starts with the customer: what they need, what the market already offers, and where the gap is. Below are the desk-research findings so far and the primary research plan (surveys, focus groups, interviews, behavioural data). Primary research has not been run yet.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "What customers are telling us (desk research)",
+    "cls": "V",
+    "quote": "It can do everything, but setting it up takes forever.",
+    "items": [
+     {
+      "head": "Under-use:",
+      "body": "Zoho One customers use 22 of 55 apps on average (reported).",
+      "cls": "V"
+     },
+     {
+      "head": "Complaints:",
+      "body": "G2 cons cluster on learning curve, lag, support and integration.",
+      "cls": "C"
+     },
+     {
+      "head": "Customers outpace revenue:",
+      "body": "customers +32% vs revenue +20% (CY25), suggesting smaller, cheaper accounts.",
+      "cls": "C"
+     },
+     {
+      "head": "Opportunity:",
+      "body": "helping small teams adopt more of what they already pay for.",
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Customer needs vs market availability",
+    "sub": "Where the need is unmet is where the product opportunity is",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Customer need"
+     },
+     {
+      "key": "today",
+      "label": "Who serves it today"
+     },
+     {
+      "key": "gap",
+      "label": "Gap"
+     },
+     {
+      "key": "opp",
+      "label": "Product response"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Get set up fast",
+      "today": "Partners, YouTube, help docs",
+      "gap": "Slow and costly for SMBs",
+      "opp": "Industry templates"
+     },
+     {
+      "label": "Answers across apps",
+      "today": "Reports per app",
+      "gap": "No single answer",
+      "opp": "Cross-app answer box"
+     },
+     {
+      "label": "Stay compliant",
+      "today": "Accountants, Tally",
+      "gap": "Manual",
+      "opp": "Compliance packs"
+     },
+     {
+      "label": "Quick support",
+      "today": "Zoho Desk tickets",
+      "gap": "Slow responses (reviews)",
+      "opp": "In-product answers"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Primary research plan",
+    "sub": "Ready to run; results will replace hypotheses in this dashboard",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Survey",
+      "tag": "n ≥ 300 SMB admins",
+      "body": "Email to trial and paid accounts.",
+      "bullets": [
+       "Setup time",
+       "Apps tried vs used",
+       "Reasons for leaving"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Focus groups",
+      "tag": "3 × 6",
+      "body": "Retail, services, agencies.",
+      "cls": "H"
+     },
+     {
+      "head": "Interviews",
+      "tag": "12",
+      "body": "Admins who churned or downgraded in 6 months.",
+      "cls": "H"
+     },
+     {
+      "head": "Behavioural data",
+      "tag": "If shared",
+      "body": "Apps activated per week, setup drop-off steps.",
+      "cls": "H"
+     },
+     {
+      "head": "Review mining",
+      "tag": "Public",
+      "body": "G2, Capterra, Reddit coded by theme.",
+      "cls": "C"
+     }
+    ],
+    "source": "Research plan (analyst); method guidance per Phase 4 kit",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "The one-page product brief for Zoho One Guided Setup: what it is, why it matters, for whom, how and when it launches, and what still needs improving. Then the risk register and the competitor signals we monitor.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Product brief: Zoho One Guided Setup",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "What it is",
+      "body": "Industry templates and a cross-app answer box that set up Zoho One for a small business in days.",
+      "cls": "H"
+     },
+     {
+      "head": "Why it matters",
+      "body": "Customers pay for 55 apps but use 22; adoption drives retention and price power.",
+      "cls": "C"
+     },
+     {
+      "head": "For whom",
+      "body": "Small business owners and admins: Anita, Raj, Fatima.",
+      "cls": "H"
+     },
+     {
+      "head": "How it launches",
+      "body": "India and US trials, partners next, then global; A/B with holdout.",
+      "cls": "H"
+     },
+     {
+      "head": "When",
+      "body": "Research Q1 2027, MVP Q2, test Q3, launch at Zoholics Q4 2027 (proposed).",
+      "cls": "H"
+     },
+     {
+      "head": "Improvements needed",
+      "body": "Data import quality, app speed (lag complaints), support response time.",
+      "cls": "H"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Risk register",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Templates don't fit real businesses",
+      "l": "Medium",
+      "i": "High",
+      "m": "Co-design with partners"
+     },
+     {
+      "label": "AI answers wrong",
+      "l": "Medium",
+      "i": "Medium",
+      "m": "Show sources, admin review"
+     },
+     {
+      "label": "Margin pressure from AI compute",
+      "l": "High",
+      "i": "Medium",
+      "m": "Use small models; cap usage"
+     },
+     {
+      "label": "Big suites bundle AI cheaply",
+      "l": "High",
+      "i": "High",
+      "m": "Compete on price and privacy"
+     }
+    ],
+    "source": "Analyst assessment",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Competition monitoring",
+    "sub": "What we watch, and what would change the plan",
+    "cls": "C",
+    "min": 220,
+    "cards": [
+     {
+      "head": "Salesforce, HubSpot",
+      "tag": "Monthly",
+      "body": "SMB pricing and AI agents.",
+      "cls": "C"
+     },
+     {
+      "head": "Microsoft and Google",
+      "tag": "Quarterly",
+      "body": "Workspace bundles with AI.",
+      "cls": "C"
+     },
+     {
+      "head": "Freshworks",
+      "tag": "Quarterly",
+      "body": "Indian SaaS rival in CRM and support.",
+      "cls": "C"
+     },
+     {
+      "head": "Tally, QuickBooks",
+      "tag": "Quarterly",
+      "body": "SMB accounting in India and abroad.",
+      "cls": "C"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Detailed proto-personas: characteristics, personality, goals, dreams, skill level, the features they consider important and how they judge satisfaction. Built from desk research (reviews, surveys by third parties, company disclosures); validate with the primary research plan before using them for big bets.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Zoho personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Anita Desai",
+      "segment": "Small business owner",
+      "age": "44",
+      "location": "Coimbatore",
+      "occupation": "Runs a textile export firm (25 staff)",
+      "income": "₹6 Cr turnover",
+      "quote": "I bought Zoho One. We use three apps.",
+      "personality": [
+       "Practical",
+       "Cost-conscious",
+       "Hands-on"
+      ],
+      "goals": [
+       "One system for sales, invoices, HR",
+       "GST compliance"
+      ],
+      "dreams": "Double exports in 3 years",
+      "skill": 2,
+      "skillLabel": "Basic",
+      "frustrations": [
+       "Setup takes weeks",
+       "Too many settings"
+      ],
+      "channels": [
+       "WhatsApp",
+       "Partner consultant",
+       "YouTube"
+      ],
+      "features": [
+       "Ready templates",
+       "Tamil and English UI"
+      ],
+      "satisfaction": [
+       "Invoices out on day 1",
+       "No consultant fees"
+      ],
+      "build": [
+       "Guided Setup + compliance packs"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Raj Patel",
+      "segment": "Ops admin at an agency",
+      "age": "32",
+      "location": "Ahmedabad",
+      "occupation": "Operations manager",
+      "income": "₹12 LPA",
+      "quote": "I'm the accidental IT person.",
+      "personality": [
+       "Detail-oriented",
+       "Overloaded",
+       "Self-taught"
+      ],
+      "goals": [
+       "Connect CRM, projects and billing",
+       "Fewer manual reports"
+      ],
+      "dreams": "Move into a product role",
+      "skill": 3,
+      "skillLabel": "Intermediate",
+      "frustrations": [
+       "Integrations break",
+       "Slow support"
+      ],
+      "channels": [
+       "Zoho community",
+       "Reddit",
+       "Email"
+      ],
+      "features": [
+       "Cross-app answers",
+       "Import wizard"
+      ],
+      "satisfaction": [
+       "Monthly report in minutes"
+      ],
+      "build": [
+       "Cross-app answer box"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Fatima Al-Sayed",
+      "segment": "Growing services firm",
+      "age": "38",
+      "location": "Dubai, UAE",
+      "occupation": "Co-founder, interior design studio",
+      "income": "AED 4M revenue",
+      "quote": "I chose Zoho for privacy and price. I need it to just work.",
+      "personality": [
+       "Ambitious",
+       "Design-led",
+       "Privacy-aware"
+      ],
+      "goals": [
+       "VAT-ready invoicing",
+       "Client portal"
+      ],
+      "dreams": "Expand to Riyadh",
+      "skill": 2,
+      "skillLabel": "Basic",
+      "frustrations": [
+       "Generic setup",
+       "Learning curve"
+      ],
+      "channels": [
+       "LinkedIn",
+       "Zoho partner",
+       "Events"
+      ],
+      "features": [
+       "VAT pack",
+       "Arabic support"
+      ],
+      "satisfaction": [
+       "Clients pay faster"
+      ],
+      "build": [
+       "Compliance pack for the Gulf"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Zoho workbook Phases 1-4 (Notion, Dec 2026): Zoho Corp RoC filings FY25 via media, Zoho press releases, G2 reviews, Similarweb",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ }
+]
