@@ -1,0 +1,17 @@
+{
+  "brand": "Zoho",
+  "updated": "6 Dec 2026",
+  "market": null,
+  "marketNote": "Zoho Corporation is privately held, so there is no share price.",
+  "social": [
+    { "platform": "Instagram", "handle": "@zoho", "followers": 232800, "display": "232.8K", "asOf": "6 Dec 2026", "source": "vidIQ public profile" }
+  ],
+  "news": [
+    { "title": "Sridhar Vembu says Zoho Schools will stop new software training, stipends continue", "source": "NewsBytes", "date": "2 Dec 2026", "url": "https://www.newsbytesapp.com/news/business/sridhar-vembu-announces-zoho-schools-ending-software-training-reassures-stipends/tldr" },
+    { "title": "Zoho upgrades Analytics with multi-agent AI and workflow automation", "source": "DQChannels", "date": "2 Nov 2026", "url": "https://www.dqchannels.com/news/zoho-analytics-ai-upgrade-multi-agent-workflows-12774757" },
+    { "title": "Zoho freezes 2026 salary hikes, citing a 4x rise in AI server costs", "source": "The Wire", "date": "15 Oct 2026" },
+    { "title": "Zoho is getting serious about vertical SaaS", "source": "Analytics India Magazine", "date": "5 Oct 2026", "url": "https://analyticsindiamag.com/ai-features/zoho-is-getting-serious-about-vertical-saas" }
+  ],
+  "kpis": {},
+  "blocks": {}
+}
