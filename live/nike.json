@@ -1,0 +1,24 @@
+{
+  "brand": "Nike",
+  "updated": "6 Dec 2026",
+  "market": {
+    "ticker": "NYSE: NKE",
+    "price": 37.32,
+    "display": "$37.32",
+    "changePct": 2.08,
+    "changeDisplay": "+2.08% on the day",
+    "asOf": "close 27 Nov 2026 (latest close available to the refresh)",
+    "source": "stockanalysis.com"
+  },
+  "social": [
+    { "platform": "Instagram", "handle": "@nike", "followers": 289600000, "display": "289.6M", "asOf": "6 Dec 2026", "source": "vidIQ public profile" },
+    { "platform": "TikTok", "handle": "@nike", "followers": 9500000, "display": "9.5M", "asOf": "6 Dec 2026", "source": "vidIQ public profile" }
+  ],
+  "news": [
+    { "title": "Kevin Durant unveils new Nike KD 19 colourways for Holiday 2026", "source": "Sneaker News", "date": "3 Dec 2026", "url": "https://sneakernews.com/2026/12/03/nike-kd-19-holiday-2026-preview" },
+    { "title": "Nike unveils eight 2026 Christmas basketball shoes", "source": "Wisevoter", "date": "1 Dec 2026", "url": "https://wisevoter.com/world/us/2026/12/01/nike-2026-christmas-basketball-shoe-collection" },
+    { "title": "Nike India raises ad spend 11% to Rs 53 crore in FY25", "source": "exchange4media", "date": "23 Nov 2026", "url": "https://www.exchange4media.com/marketing-news/nike-india-raises-ad-spends-11-to-rs-53-crore-in-fy25-160584.html" }
+  ],
+  "kpis": {},
+  "blocks": {}
+}

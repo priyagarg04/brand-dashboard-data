@@ -1,0 +1,25 @@
+{
+  "brand": "Duolingo",
+  "updated": "6 Dec 2026",
+  "market": {
+    "ticker": "NASDAQ: DUOL",
+    "price": 161.30,
+    "display": "$161.30",
+    "changePct": 3.41,
+    "changeDisplay": "+3.41% on the day",
+    "asOf": "close 4 Dec 2026",
+    "source": "stockanalysis.com"
+  },
+  "social": [
+    { "platform": "TikTok", "handle": "@duolingo", "followers": 18700000, "display": "18.7M", "asOf": "6 Dec 2026", "source": "vidIQ public profile" },
+    { "platform": "Instagram", "handle": "@duolingo", "followers": 5500000, "display": "5.5M", "asOf": "6 Dec 2026", "source": "vidIQ public profile" }
+  ],
+  "news": [
+    { "title": "Proposed class action says Duolingo's AI push made the app worse and hurt the stock", "source": "Fast Company", "date": "about 4 Dec 2026" },
+    { "title": "CEO Luis von Ahn says daily active users are growing about 29% a year", "source": "Yahoo Finance", "date": "about 13 Nov 2026" },
+    { "title": "Jefferies raises Duolingo price target to $175 from $145, keeps Hold", "source": "TheFly", "date": "about 9 Nov 2026" },
+    { "title": "Duolingo shares jump about 31% after Q3 results show revenue growth accelerating", "source": "TheFly / Barron's", "date": "4 Nov 2026" }
+  ],
+  "kpis": {},
+  "blocks": {}
+}
