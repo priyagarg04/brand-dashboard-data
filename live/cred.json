@@ -1,0 +1,17 @@
+{
+  "brand": "CRED",
+  "updated": "6 Dec 2026",
+  "market": null,
+  "marketNote": "CRED (Dreamplug Technologies) is privately held, so there is no share price. Last valuation: $4.5B post-money (Meta-led Series H, Jun 2026).",
+  "social": [
+    { "platform": "Instagram", "handle": "@cred_club", "followers": 295100, "display": "295.1K", "asOf": "6 Dec 2026", "source": "vidIQ public profile" }
+  ],
+  "news": [
+    { "title": "Navi overtakes CRED to become India's fourth-largest UPI app by transaction value", "source": "Lapaas Voice (NPCI Oct 2026 data)", "date": "Nov 2026", "url": "https://lapaasvoice.com/navi-overtakes-cred-to-become-indias-fourth-largest-upi-app-by-transaction-value" },
+    { "title": "CRED after Kunal Shah: can the 'walled garden' business model pay for itself?", "source": "Inc42", "date": "31 Jul 2026", "url": "https://inc42.com/features/cred-after-kunal-shah-can-the-walled-garden-business-model-pay-for-itself/" },
+    { "title": "Meta's $900M CRED deal, and why Kunal Shah stepped away", "source": "Inc42", "date": "22 Jun 2026", "url": "https://inc42.com/features/metas-900-mn-cred-deal-and-why-kunal-shah-stepped-away/" },
+    { "title": "Cash by CRED: a new app for the creditworthy to borrow prudently", "source": "CRED newsroom", "date": "9 Jun 2026", "url": "https://newsroom.cred.club/cash-by-cred-a-new-app-for-the-creditworthy-to-borrow-prudently/" }
+  ],
+  "kpis": {},
+  "blocks": {}
+}
