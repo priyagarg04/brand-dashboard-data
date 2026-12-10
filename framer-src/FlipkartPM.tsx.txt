@@ -1,0 +1,1146 @@
+// Product-management lifecycle tabs for Flipkart (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Flipkart or Walmart. Proto-personas and the working concept are hypotheses from desk research until primary research and Phase 5 are run.
+export const FLIPKART_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the working concept Flipkart Sure (concept hypothesis, not a Phase 5 proposal): conceive, plan, develop, test, launch, deliver, retire. Then where each part of Flipkart's portfolio sits on the product life cycle.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Flipkart Sure (hypothesis)",
+    "sub": "Click a stage for activities, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Turn the core problem into a concept. Problem: “I can't be sure what arrives will be genuine, as shown and easy to return”. Working concept (concept hypothesis, not a Phase 5 proposal): Flipkart Sure, a visible guarantee on high-value items: verified genuine, matches the listing, and refund or replacement within 48 hours if not. Built mainly on non-AI operations (seller vetting, open-box delivery, returns SLA); AI only where it adds value, such as checking listing photos against what ships.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "NCH complaints: Flipkart #1 (1.33 lakh)",
+         "Distrust 41% > trust 37%"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "Genuine, as-shown or refunded fast, on electronics first"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey: genuineness or returns fear is a top-3 reason to delay a purchase over ₹10k (n≥400)"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the opportunity, check portfolio fit, write the PRD and roadmap. This is Phase 5-7 work and is not started.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "Electronics ≈ 63-64% of GMV; each 1% less cart abandonment on high-value items is material (to be calculated in Phase 5)"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Protects the core electronics franchise; supports Flipkart Assured"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Seller verification policy",
+         "Refund cost model"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Conversion gain outweighs refund and verification cost"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "later",
+      "what": "Build the smallest version that proves the value.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP scope",
+        "v": [
+         "Guarantee badge on phones and laptops",
+         "Open-box delivery check",
+         "48-hour refund SLA tracker",
+         "Listing-vs-item photo check (AI, assistive)"
+        ]
+       },
+       {
+        "k": "Not in MVP",
+        "v": "Fashion and long-tail categories"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Pilot returns resolved within SLA ≥95%"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "Prove it works for customers and the P&L.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Tests",
+        "v": [
+         "A/B on electronics in 3 cities, 8 weeks",
+         "Seller feedback",
+         "Consumer-protection review"
+        ]
+       },
+       {
+        "k": "Success",
+        "v": "Conversion on items over ₹10k up, complaints down 20%"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Net contribution positive after refund cost"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Stage the rollout against a holdout, timed before a sale event.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Plan",
+        "v": [
+         "Electronics",
+         "Large appliances",
+         "Fashion (Myntra lessons)"
+        ]
+       },
+       {
+        "k": "Marketing",
+        "v": "'Sure, or your money back in 48 hours' for Big Billion Days"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Holdout lift sustained 8 weeks"
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run it as a live product.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Operate",
+        "v": [
+         "Refund SLA monitoring",
+         "Seller strike system",
+         "Fraud checks on refund abuse"
+        ]
+       },
+       {
+        "k": "Grow",
+        "v": "Extend to more categories once unit economics hold"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Decide what to sunset so the portfolio stays focused.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Candidates",
+        "v": [
+         "Overlapping badges (Assured, Plus, brand-authorised) merged into one",
+         "Low-use verticals",
+         "Sponsored slots that drive the most returns"
+        ]
+       },
+       {
+        "k": "Criteria",
+        "v": "Retire if low use and loss-making"
+       },
+       {
+        "k": "Exit plan",
+        "v": "Notify users, fold into core flows"
+       }
+      ]
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Flipkart portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "Electronics marketplace",
+      "short": "Electronics",
+      "stage": "Maturity",
+      "note": "63-64% of GMV",
+      "move": "Defend with trust",
+      "cls": "C"
+     },
+     {
+      "name": "Flipkart Ads",
+      "short": "Ads",
+      "stage": "Growth",
+      "note": "₹9,597 Cr, +30.7%",
+      "move": "Grow without eroding trust",
+      "cls": "V"
+     },
+     {
+      "name": "Logistics (Ekart)",
+      "short": "Ekart",
+      "stage": "Growth",
+      "t": 0.45,
+      "note": "Revenue 2.4x",
+      "move": "Sell to third parties",
+      "cls": "V"
+     },
+     {
+      "name": "Flipkart Minutes",
+      "short": "Minutes",
+      "stage": "Introduction",
+      "note": "~1.1M orders/day, behind Blinkit",
+      "move": "Density in top cities",
+      "cls": "C"
+     },
+     {
+      "name": "Myntra fashion",
+      "short": "Myntra",
+      "stage": "Maturity",
+      "t": 0.3,
+      "note": "Swung to −₹582 Cr loss",
+      "move": "Fix unit economics",
+      "cls": "V"
+     },
+     {
+      "name": "Shopsy value marketplace",
+      "short": "Shopsy",
+      "stage": "Growth",
+      "t": 0.25,
+      "note": "Answer to Meesho",
+      "move": "Keep if margins hold",
+      "cls": "H"
+     },
+     {
+      "name": "Cleartrip travel",
+      "short": "Cleartrip",
+      "stage": "Decline",
+      "note": "Low strategic fit",
+      "move": "Review or scale back",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Upstream product management: vision and value alignment, portfolio fit, concept directions and strategic choices. Concepts are hypotheses until Phase 5.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Vision and value alignment",
+    "cls": "V",
+    "quote": "Value got Flipkart to 500M users. Trust decides whether they spend more.",
+    "items": [
+     {
+      "head": "Access:",
+      "body": "bring the widest selection to every Indian pin code at value prices.",
+      "cls": "V"
+     },
+     {
+      "head": "Profitability:",
+      "body": "Walmart wants EBITDA breakeven in FY27 before an IPO (2028+).",
+      "cls": "V"
+     },
+     {
+      "head": "Trust:",
+      "body": "every product decision should make shoppers more confident in what arrives.",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio map and fit",
+    "cls": "C",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Line"
+     },
+     {
+      "key": "role",
+      "label": "Role in portfolio"
+     },
+     {
+      "key": "signal",
+      "label": "Latest signal"
+     },
+     {
+      "key": "fit",
+      "label": "Vision fit"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Electronics marketplace",
+      "role": "Core GMV engine",
+      "signal": "Mature, 63-64% of GMV",
+      "fit": "High"
+     },
+     {
+      "label": "Flipkart Ads",
+      "role": "Profit engine",
+      "signal": "+30.7%",
+      "fit": "Medium (trust risk)"
+     },
+     {
+      "label": "Ekart logistics",
+      "role": "Infrastructure + 3P revenue",
+      "signal": "2.4x revenue",
+      "fit": "High"
+     },
+     {
+      "label": "Myntra",
+      "role": "Fashion leader",
+      "signal": "Loss −₹582 Cr",
+      "fit": "High"
+     },
+     {
+      "label": "Flipkart Minutes",
+      "role": "Growth bet",
+      "signal": "~1.1M orders/day",
+      "fit": "Medium"
+     },
+     {
+      "label": "super.money / fintech",
+      "role": "Adjacency",
+      "signal": "Early",
+      "fit": "Medium"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Concept directions to grow profit",
+    "cls": "H",
+    "sub": "Each direction states the profit lever, the evidence and the risk; selection happens in Phase 5",
+    "cards": [
+     {
+      "head": "Flipkart Sure",
+      "tag": "Working concept · conversion",
+      "body": "Genuine, as-shown or refunded in 48 hours on high-value items.",
+      "bullets": [
+       "Lever: conversion and fewer returns",
+       "Evidence: NCH complaints, Datum trust gap",
+       "Risk: refund cost"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Honest sponsored results",
+      "tag": "Trust · ads quality",
+      "body": "Clear ad labels and a cap on sponsored slots in top results.",
+      "bullets": [
+       "Lever: long-run retention",
+       "Evidence: ads +30.7%",
+       "Risk: short-term ad revenue"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Exchange value lock",
+      "tag": "Electronics upgrade",
+      "body": "Exchange price fixed at order time, no doorstep cuts.",
+      "bullets": [
+       "Lever: upgrade frequency",
+       "Evidence: doorstep-cut complaints",
+       "Risk: grading cost"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Minutes density",
+      "tag": "Quick commerce",
+      "body": "Win 10 cities on reliability, not 100 on coverage.",
+      "bullets": [
+       "Lever: contribution margin",
+       "Evidence: behind Blinkit 3x",
+       "Risk: losing share elsewhere"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Strategic choices: what to build and what not to",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "Build: trust layer on electronics",
+      "tag": "Build now",
+      "status": "now",
+      "body": "Mostly non-AI operations; AI only to check listing photos.",
+      "cls": "H"
+     },
+     {
+      "head": "Fix: returns SLA",
+      "tag": "Fix",
+      "status": "now",
+      "body": "Refund speed after sale days is the biggest complaint driver.",
+      "cls": "H"
+     },
+     {
+      "head": "Don't build: another shopping chatbot",
+      "tag": "Avoid",
+      "status": "later",
+      "body": "Flipkart AI Mode already exists (Sep 2026); Amazon runs one at 400M+ users.",
+      "cls": "H"
+     },
+     {
+      "head": "Don't chase Meesho on price",
+      "tag": "Avoid",
+      "status": "later",
+      "body": "Shopsy competes; the core app should win on confidence, not cheapness.",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "Downstream product management after development: marketing, seller and channel management, delivery and post-launch operations.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market, sales and delivery",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "body": "'Sure, or your money back in 48 hours.' Confidence on big purchases, not just low prices.",
+      "cls": "H"
+     },
+     {
+      "head": "Launch moment",
+      "body": "Big Billion Days: highest traffic and the highest complaint risk.",
+      "cls": "H"
+     },
+     {
+      "head": "Sellers",
+      "body": "Brand-authorised and top-rated sellers first; guarantee cost shared with sellers who cause returns.",
+      "cls": "H"
+     },
+     {
+      "head": "Channels",
+      "body": "App home, product page badge, push before sale events, Flipkart Ads partner messaging.",
+      "cls": "H"
+     },
+     {
+      "head": "Delivery",
+      "body": "Open-box checks on phones and laptops via Ekart.",
+      "cls": "H"
+     },
+     {
+      "head": "Support",
+      "body": "Refund tracker with a clock; escalation to a human after 24 hours.",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Life-cycle playbooks: growth, maturity, decline",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Growth",
+      "status": "now",
+      "body": "Ads, Ekart 3P, Minutes",
+      "bullets": [
+       "Grow ad yield with relevance caps",
+       "Sell logistics to D2C brands"
+      ],
+      "metric": "Contribution margin",
+      "cls": "H"
+     },
+     {
+      "head": "Maturity",
+      "status": "next",
+      "body": "Electronics, Myntra",
+      "bullets": [
+       "Defend with trust and exchange value",
+       "Cut return cost"
+      ],
+      "metric": "Repeat rate on high-value buyers",
+      "cls": "H"
+     },
+     {
+      "head": "Decline",
+      "status": "later",
+      "body": "Cleartrip, overlapping badges",
+      "bullets": [
+       "Merge or scale back",
+       "Free up capital for breakeven"
+      ],
+      "metric": "Losses removed",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Post-launch operating rhythm",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Cadence"
+     },
+     {
+      "key": "what",
+      "label": "What is reviewed"
+     },
+     {
+      "key": "who",
+      "label": "Who"
+     },
+     {
+      "key": "out",
+      "label": "Output"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Daily",
+      "what": "Refund SLA, fraud flags, seller strikes",
+      "who": "PM + ops",
+      "out": "Fixes"
+     },
+     {
+      "label": "Weekly",
+      "what": "Conversion vs holdout on guaranteed items",
+      "who": "PM + analytics",
+      "out": "Go/no-go on expansion"
+     },
+     {
+      "label": "Monthly",
+      "what": "Refund cost vs margin gained",
+      "who": "PM + finance",
+      "out": "Unit economics"
+     },
+     {
+      "label": "Quarterly",
+      "what": "NCH complaint rank, trust survey",
+      "who": "Leadership",
+      "out": "Roadmap changes"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "Product management covers products used inside Flipkart (HRIS, CRM, ERP and other internal tools) as well as what customers and sellers use.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products: HRIS, CRM, ERP",
+    "cls": "H",
+    "sub": "Where internal tooling would lift profit or speed",
+    "min": 240,
+    "cards": [
+     {
+      "head": "HRIS and workforce",
+      "tag": "People + seasonal fleet",
+      "body": "Large seasonal hiring for sale events and Ekart.",
+      "bullets": [
+       "Opportunity: faster onboarding and safety tracking for 1 lakh+ seasonal workers",
+       "Measure: time to productive"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Seller CRM",
+      "tag": "Seller success",
+      "body": "1.4M sellers need account health, strikes and growth advice.",
+      "bullets": [
+       "Opportunity: one seller-quality score linked to the guarantee",
+       "Measure: return rate by seller"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "ERP and finance",
+      "tag": "Finance",
+      "body": "Refund liabilities and ad revenue recognition across entities.",
+      "bullets": [
+       "Opportunity: real-time refund cost per category",
+       "Measure: close time"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Customer support tooling",
+      "tag": "CX ops",
+      "body": "Complaints spike after sale days.",
+      "bullets": [
+       "Opportunity: refund clock visible to agents and customers",
+       "Measure: NCH complaint volume"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products: tangible goods and digital services",
+    "cls": "V",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Marketplace",
+      "tag": "Goods",
+      "body": "Electronics, fashion, home, grocery",
+      "bullets": [
+       "Flipkart app and web",
+       "Shopsy",
+       "Myntra"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "Services",
+      "tag": "B2B",
+      "body": "Logistics and ads",
+      "bullets": [
+       "Ekart",
+       "Flipkart Ads"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "Digital and fintech",
+      "tag": "Digital",
+      "body": "Payments and travel",
+      "bullets": [
+       "super.money",
+       "Cleartrip",
+       "Flipkart Pay Later"
+      ],
+      "cls": "V"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "Product planning starts with the customer: what they need, what the market already offers and where the gaps are. Primary research has not been run yet.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "What customers are telling us (desk research)",
+    "cls": "V",
+    "quote": "I can't be sure what arrives will be genuine, as shown and easy to return.",
+    "items": [
+     {
+      "head": "Complaints:",
+      "body": "Flipkart #1 on the National Consumer Helpline in 2025 (1.33 lakh).",
+      "cls": "V"
+     },
+     {
+      "head": "Trust:",
+      "body": "41% distrust vs 37% trust (Datum).",
+      "cls": "V"
+     },
+     {
+      "head": "Returns:",
+      "body": "~6 in 10 festive shoppers had return issues (LocalCircles).",
+      "cls": "V"
+     },
+     {
+      "head": "Hypothesis:",
+      "body": "trust, not price, limits high-value spend.",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Customer needs vs market availability",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "sub": "Where the need is unmet is where the product opportunity is",
+    "cols": [
+     {
+      "key": "label",
+      "label": "Customer need"
+     },
+     {
+      "key": "today",
+      "label": "Who serves it today"
+     },
+     {
+      "key": "gap",
+      "label": "Gap"
+     },
+     {
+      "key": "opp",
+      "label": "Product response"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Know the item is genuine",
+      "today": "Brand stores, Croma, Amazon",
+      "gap": "Marketplace sellers vary",
+      "opp": "Verified-genuine badge"
+     },
+     {
+      "label": "Item matches the listing",
+      "today": "Partly: ratings",
+      "gap": "Photos and reality differ",
+      "opp": "Listing-vs-item check"
+     },
+     {
+      "label": "Fast, fair returns",
+      "today": "Myntra, Amazon",
+      "gap": "Refund delays after sales",
+      "opp": "48-hour refund SLA"
+     },
+     {
+      "label": "Fair exchange value",
+      "today": "Brand exchange programmes",
+      "gap": "Doorstep cuts",
+      "opp": "Exchange value lock"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Primary research plan",
+    "cls": "H",
+    "sub": "Ready to run; results will replace hypotheses in this dashboard",
+    "cards": [
+     {
+      "head": "Survey",
+      "tag": "n ≥ 400",
+      "body": "In-app and panel.",
+      "bullets": [
+       "Purchase hesitation over ₹10k",
+       "Trust drivers",
+       "Return experience"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Interviews",
+      "tag": "n = 12",
+      "body": "Tier 2+ and metro buyers.",
+      "bullets": [
+       "Last big purchase",
+       "Fake or not-as-shown stories"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Review mining",
+      "tag": "10k reviews",
+      "body": "Play Store and social.",
+      "bullets": [
+       "Complaint themes by category"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Seller interviews",
+      "tag": "n = 8",
+      "body": "Top and problem sellers.",
+      "bullets": [
+       "Cost of a guarantee"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Usability test",
+      "tag": "n = 8",
+      "body": "Badge and refund tracker prototype.",
+      "bullets": [
+       "Comprehension",
+       "Trust lift"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "The one-page brief for the working concept Flipkart Sure (concept hypothesis, not a Phase 5 proposal): what it is, why it matters, for whom, how and when, plus the risks and what we watch.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Product brief: Flipkart Sure (hypothesis)",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "What it is",
+      "body": "A guarantee on high-value items: verified genuine, matches the listing, refund or replacement within 48 hours.",
+      "cls": "H"
+     },
+     {
+      "head": "Why it matters",
+      "body": "Electronics drives most GMV, and trust is the main brake on big purchases.",
+      "cls": "H"
+     },
+     {
+      "head": "For whom",
+      "body": "Tier 2+ first-time phone buyers and metro upgraders (see personas).",
+      "cls": "H"
+     },
+     {
+      "head": "How it launches",
+      "body": "Electronics in 3 cities, then nationwide before Big Billion Days.",
+      "cls": "H"
+     },
+     {
+      "head": "When",
+      "body": "Research Q1 2027, Phase 5 decision, then MVP Q2 and test Q3 2027 (proposed).",
+      "cls": "H"
+     },
+     {
+      "head": "Improvements needed",
+      "body": "Seller verification data, open-box process, refund fraud controls.",
+      "cls": "H"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Risk register",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Refund cost exceeds margin gained",
+      "l": "Medium",
+      "i": "High",
+      "m": "Seller cost-sharing; start with brand-authorised sellers"
+     },
+     {
+      "label": "Refund abuse by buyers",
+      "l": "Medium",
+      "i": "Medium",
+      "m": "Open-box checks, account-level limits"
+     },
+     {
+      "label": "Leadership change delays decisions",
+      "l": "High",
+      "i": "Medium",
+      "m": "Small pilot with a clear metric"
+     },
+     {
+      "label": "Breakeven pressure cuts the budget",
+      "l": "High",
+      "i": "High",
+      "m": "Frame as return-cost reduction"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Competition monitoring",
+    "cls": "C",
+    "sub": "What we watch, and what would change the plan",
+    "min": 220,
+    "cards": [
+     {
+      "head": "Amazon India",
+      "tag": "Weekly",
+      "body": "Returns policy, Alexa for Shopping, ad load.",
+      "cls": "C"
+     },
+     {
+      "head": "Meesho",
+      "tag": "Quarterly",
+      "body": "Users, AOV, category expansion.",
+      "cls": "C"
+     },
+     {
+      "head": "Quick commerce",
+      "tag": "Monthly",
+      "body": "Dark-store counts and orders per day.",
+      "cls": "C"
+     },
+     {
+      "head": "Regulators",
+      "tag": "As needed",
+      "body": "Dark-pattern and e-commerce rules.",
+      "cls": "C"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Proto-personas built from desk research: characteristics, goals, frustrations, the features they value and what to build for them. To be validated with primary research.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Flipkart personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Ravi Kumar",
+      "segment": "First smartphone upgrade, Tier 3 town",
+      "age": "24",
+      "location": "Bhagalpur, Bihar",
+      "occupation": "Shop assistant",
+      "income": "₹2.4 LPA",
+      "quote": "Will the phone that comes be the real one, sealed?",
+      "personality": [
+       "Careful",
+       "Price-driven",
+       "Relies on friends' advice"
+      ],
+      "goals": [
+       "Best phone under ₹15k on EMI",
+       "No fake product"
+      ],
+      "dreams": "Start his own mobile repair shop",
+      "skill": 2,
+      "skillLabel": "New to online shopping",
+      "frustrations": [
+       "Fear of fakes",
+       "Confusing return rules"
+      ],
+      "channels": [
+       "YouTube reviews",
+       "WhatsApp",
+       "Flipkart app"
+      ],
+      "features": [
+       "Verified genuine badge",
+       "Open-box delivery",
+       "No-cost EMI"
+      ],
+      "satisfaction": [
+       "Sealed genuine phone",
+       "Easy EMI"
+      ],
+      "build": [
+       "Flipkart Sure on phones"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Ananya Iyer",
+      "segment": "Metro electronics upgrader",
+      "age": "33",
+      "location": "Bengaluru",
+      "occupation": "Product designer",
+      "income": "₹28 LPA",
+      "quote": "The exchange value they quoted dropped at my door.",
+      "personality": [
+       "Research-heavy",
+       "Time-poor",
+       "Brand-aware"
+      ],
+      "goals": [
+       "Upgrade laptop with exchange",
+       "Fast delivery"
+      ],
+      "dreams": "A home studio setup",
+      "skill": 5,
+      "skillLabel": "Power user",
+      "frustrations": [
+       "Doorstep exchange cuts",
+       "Slow refunds"
+      ],
+      "channels": [
+       "Reddit",
+       "Twitter/X",
+       "Flipkart and Amazon"
+      ],
+      "features": [
+       "Exchange value lock",
+       "48-hour refund"
+      ],
+      "satisfaction": [
+       "Price as quoted",
+       "Item matches listing"
+      ],
+      "build": [
+       "Exchange value lock"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Pooja Sharma",
+      "segment": "Value fashion and home shopper",
+      "age": "29",
+      "location": "Jaipur",
+      "occupation": "Homemaker and part-time tutor",
+      "income": "₹4 LPA household share",
+      "quote": "The kurta looked different in the photo, and the return took two weeks.",
+      "personality": [
+       "Deal-seeker",
+       "Social shopper",
+       "Patient"
+      ],
+      "goals": [
+       "Affordable trendy clothes",
+       "Easy returns"
+      ],
+      "dreams": "Run a small online boutique",
+      "skill": 3,
+      "skillLabel": "Regular user",
+      "frustrations": [
+       "Not as shown",
+       "Slow refunds"
+      ],
+      "channels": [
+       "Instagram",
+       "Meesho",
+       "Flipkart"
+      ],
+      "features": [
+       "Real photos from buyers",
+       "Quick refunds"
+      ],
+      "satisfaction": [
+       "Matches the photo",
+       "Refund in days"
+      ],
+      "build": [
+       "Listing-vs-item check"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ }
+]

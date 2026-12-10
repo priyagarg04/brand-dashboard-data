@@ -1,0 +1,615 @@
+// Flipkart base dashboard data (generated). V verified, C calculated, S simulated, H hypothesis, O opinion.
+export const FLIPKART: any = {
+ "name": "Flipkart",
+ "focus": "E-commerce marketplace, fashion (Myntra), quick commerce (Minutes) and fintech (super.money)",
+ "accent": "#2874F0",
+ "liveSlug": "flipkart",
+ "theme": {
+  "fontImport": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap",
+  "headFont": "'Roboto', system-ui, sans-serif",
+  "bodyFont": "'Roboto', system-ui, sans-serif",
+  "colors": {
+   "cream": "#F1F3F6",
+   "paper": "#FFFFFF",
+   "sand": "#E3E8F0",
+   "forest": "#172337",
+   "deep": "#0E1A2B",
+   "terra": "#2874F0",
+   "terraL": "#8DB6F9",
+   "sage": "#5B6577",
+   "rule": "#DDE3EC",
+   "calc": "#5A6B8C",
+   "faint": "#EAF1FE",
+   "heatRgb": "40,116,240",
+   "side": "#172337"
+  },
+  "palette": [
+   "#2874F0",
+   "#FFE11B",
+   "#172337",
+   "#FB641B",
+   "#388E3C",
+   "#8DB6F9",
+   "#878787",
+   "#5A6B8C"
+  ],
+  "wordmark": {
+   "text": "Flipkart",
+   "font": "'Roboto', system-ui, sans-serif",
+   "weight": 900,
+   "italic": true,
+   "upper": false,
+   "tracking": "-0.01em",
+   "sideColor": "#FFE11B",
+   "bg": "#2874F0",
+   "color": "#FFFFFF",
+   "size": 46
+  },
+  "tagline": "India's homegrown marketplace, now chasing profit",
+  "sideAccent": "#FFE11B",
+  "swatches": [
+   {
+    "name": "Flipkart Blue",
+    "hex": "#2874F0"
+   },
+   {
+    "name": "Flipkart Yellow",
+    "hex": "#FFE11B"
+   },
+   {
+    "name": "Navy (footer)",
+    "hex": "#172337"
+   },
+   {
+    "name": "Buy-now Orange",
+    "hex": "#FB641B"
+   },
+   {
+    "name": "Assured Green",
+    "hex": "#388E3C"
+   },
+   {
+    "name": "Page Grey",
+    "hex": "#F1F3F6"
+   }
+  ],
+  "type": [
+   {
+    "role": "Headlines",
+    "css": "'Roboto', system-ui, sans-serif",
+    "weight": 900,
+    "size": 30,
+    "sample": "Big Billion Days",
+    "note": "Roboto is a free stand-in close to Flipkart's app and web UI type."
+   },
+   {
+    "role": "Body",
+    "css": "'Roboto', system-ui, sans-serif",
+    "weight": 400,
+    "size": 16,
+    "sample": "Flipkart Assured · Free delivery",
+    "note": "Same family for UI text."
+   }
+  ],
+  "identity": [
+   "Logo: yellow shopping bag with a blue 'f', beside the italic Flipkart wordmark.",
+   "Colour: Flipkart blue header on light grey pages, yellow for the brand mark, orange for 'Buy now'.",
+   "Voice: value-led, festive, mass-market ('Big Billion Days').",
+   "Hex values are approximations from Flipkart's public app and site, not official specifications."
+  ]
+ },
+ "asOf": "10 Dec 2026",
+ "entities": [
+  "Flipkart",
+  "Amazon India",
+  "Meesho",
+  "Reliance (JioMart, Ajio)",
+  "Tata (Croma, Tata CLiQ, BigBasket)",
+  "Blinkit",
+  "Zepto",
+  "Swiggy Instamart",
+  "Nykaa"
+ ],
+ "disclosure": "Independent case study by Priya Garg. Not affiliated with, endorsed by or based on confidential information from Flipkart or Walmart. Figures marked Verified come from public sources named under each chart. No AI backend is connected to this dashboard; nothing here is AI-generated at runtime.",
+ "tabs": [
+  {
+   "id": "overview",
+   "label": "Executive Overview",
+   "status": "ready",
+   "intro": "Flipkart is India's largest e-commerce marketplace by GMV and still loss-making, under a Walmart deadline to reach EBITDA breakeven in FY27 ahead of an IPO no earlier than 2028. Revenue grew 18% in FY26, driven by logistics and ads rather than the marketplace. Phases 1-4 point to one customer problem: post-purchase trust.",
+   "blocks": [
+    {
+     "type": "brandkit",
+     "span": 2,
+     "title": "Brand kit",
+     "sub": "Colours and type approximated from public brand touchpoints",
+     "cls": "C",
+     "source": "Public website and app (Dec 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Group revenue (FY26)",
+       "cls": "V",
+       "value": "₹1,45,880 Cr",
+       "note": "+18.2% YoY",
+       "tone": "good",
+       "source": "Flipkart group FY26 consolidated filings (via Tofler/Entrackr, Nov 2026)"
+      },
+      {
+       "label": "Net loss (FY26)",
+       "cls": "V",
+       "value": "₹8,468 Cr",
+       "note": "Group, consolidated",
+       "tone": "bad",
+       "source": "Flipkart group FY26 consolidated filings (via Tofler/Entrackr, Nov 2026)"
+      },
+      {
+       "label": "EBITDA margin",
+       "cls": "C",
+       "value": "−4.04%",
+       "note": "EBITDA loss ₹5,891 Cr",
+       "tone": "bad",
+       "source": "Flipkart group FY26 consolidated filings (via Tofler/Entrackr, Nov 2026)"
+      },
+      {
+       "label": "Ad revenue",
+       "cls": "V",
+       "value": "₹9,597 Cr",
+       "note": "+30.7% YoY",
+       "tone": "good",
+       "source": "Flipkart group FY26 consolidated filings (via Tofler/Entrackr, Nov 2026)"
+      },
+      {
+       "label": "GMV share (India e-retail)",
+       "cls": "C",
+       "value": "50–60%",
+       "note": "Analyst estimate",
+       "source": "ICICI Securities estimate (2026)"
+      },
+      {
+       "label": "Electronics share of GMV",
+       "cls": "C",
+       "value": "63–64%",
+       "note": "Phones + appliances",
+       "source": "Industry estimates compiled in workbook P2 (2026)"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Key findings (Phases 1-4)",
+     "cls": "V",
+     "quote": "I can't be sure what arrives will be genuine, as shown and easy to return, so I hold back on big purchases or buy elsewhere.",
+     "items": [
+      {
+       "head": "Trust gap:",
+       "body": "Flipkart drew the most e-commerce complaints to the National Consumer Helpline in 2025 (1.33 lakh vs Amazon 91,248).",
+       "cls": "V"
+      },
+      {
+       "head": "Distrust beats trust:",
+       "body": "41% of surveyed shoppers distrust Flipkart vs 37% who trust it (Datum Intelligence).",
+       "cls": "V"
+      },
+      {
+       "head": "Revenue mix shift:",
+       "body": "ads +30.7% and logistics revenue 2.4x, while marketplace revenue fell 43.9%.",
+       "cls": "V"
+      },
+      {
+       "head": "Category concentration:",
+       "body": "electronics and appliances are ~63-64% of GMV; Meesho owns the low-AOV long tail (~₹158 per order).",
+       "cls": "C"
+      },
+      {
+       "head": "Leadership change:",
+       "body": "CEO Kalyan Krishnamurthy left on 4 Dec 2026; Rohit Bhagat takes over as Exec Chair & CEO from late Feb 2027.",
+       "cls": "V"
+      }
+     ],
+     "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Executive recommendation",
+     "cls": "H",
+     "paras": [
+      "Fix post-purchase trust before adding discovery features: genuine products, listings that match what arrives, and returns that resolve fast. This protects the electronics franchise that drives most of GMV.",
+      "Treat ads as a profit lever with a ceiling: sponsored results that erode trust work against the core problem. Product proposals follow in Phase 5."
+     ],
+     "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "label": "Market & Competitors",
+   "status": "ready",
+   "intro": "India e-retail is ~$65–66B (2025) and Bain expects $170–180B by 2030. Flipkart leads on GMV, Amazon is shrinking its losses, Meesho wins on value, and quick commerce is the fastest-growing format. Revenue figures are company-reported; GMV shares are analyst estimates.",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "India e-retail market size (US$ B)",
+     "cls": "V",
+     "unit": "$ B",
+     "rows": [
+      {
+       "label": "2025",
+       "value": 65.5
+      },
+      {
+       "label": "2030E (midpoint)",
+       "value": 175
+      }
+     ],
+     "source": "Bain & Company, How India Shops Online 2025",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Quick-commerce orders per day (millions)",
+     "cls": "C",
+     "unit": "M/day",
+     "rows": [
+      {
+       "label": "Blinkit",
+       "value": 3.5
+      },
+      {
+       "label": "Zepto",
+       "value": 2.5
+      },
+      {
+       "label": "Swiggy Instamart",
+       "value": 1.4
+      },
+      {
+       "label": "Flipkart Minutes",
+       "value": 1.15
+      }
+     ],
+     "source": "Company statements and press estimates compiled in workbook P3 (Oct–Nov 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Market sizing for Flipkart (US$ B, 2025)",
+     "cls": "C",
+     "unit": "$ B",
+     "rows": [
+      {
+       "label": "TAM: India e-retail",
+       "value": 65
+      },
+      {
+       "label": "SAM: non-grocery + QC reach",
+       "value": 55
+      },
+      {
+       "label": "SOM: Flipkart group GMV (est.)",
+       "value": 36
+      }
+     ],
+     "source": "Workbook P2 calculation from Bain 2025 and ICICI share estimate (SOM midpoint of $33–39B)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "FY26 revenue, India e-commerce players (₹ Cr)",
+     "cls": "V",
+     "unit": "₹ Cr",
+     "rows": [
+      {
+       "label": "Flipkart group",
+       "value": 145880
+      },
+      {
+       "label": "Amazon India (marketplace)",
+       "value": 39144
+      },
+      {
+       "label": "Meesho (annualised Q2)",
+       "value": 16528
+      }
+     ],
+     "source": "Flipkart and Amazon India FY26 filings (Tofler/Entrackr); Meesho Q2 FY27 results ×4 (calculated)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "FY26 net loss (₹ Cr)",
+     "cls": "V",
+     "unit": "₹ Cr",
+     "rows": [
+      {
+       "label": "Flipkart group",
+       "value": 8468
+      },
+      {
+       "label": "Amazon India",
+       "value": 2793
+      }
+     ],
+     "source": "FY26 filings via Tofler/Entrackr (Nov 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Festive fashion order share 2026 (%)",
+     "cls": "V",
+     "unit": "%",
+     "rows": [
+      {
+       "label": "Myntra",
+       "value": 40.4
+      },
+      {
+       "label": "Flipkart",
+       "value": 36.4
+      },
+      {
+       "label": "Others",
+       "value": 23.2
+      }
+     ],
+     "source": "Festive sales analysis cited in workbook P3 (Oct 2026); combined share down from 89%",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Competitive landscape",
+     "cls": "C",
+     "items": [
+      {
+       "head": "Amazon India:",
+       "body": "the main rival in electronics and premium; smaller and still loss-making (₹2,793 Cr).",
+       "cls": "V"
+      },
+      {
+       "head": "Meesho:",
+       "body": "284M annual transacting users and ~₹158 orders; wins value shoppers without needing brand trust.",
+       "cls": "V"
+      },
+      {
+       "head": "Reliance and Tata:",
+       "body": "omnichannel retail and private labels (Ajio, JioMart, Croma, BigBasket).",
+       "cls": "C"
+      },
+      {
+       "head": "Quick commerce:",
+       "body": "Blinkit, Zepto and Instamart are ahead of Flipkart Minutes on daily orders.",
+       "cls": "C"
+      },
+      {
+       "head": "Regulation:",
+       "body": "FDI rules bar inventory-led selling, and dark-pattern and drip-pricing guidelines now apply.",
+       "cls": "V"
+      }
+     ],
+     "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "customer",
+   "label": "Customers & Digital",
+   "status": "ready",
+   "intro": "Who buys on Flipkart, what they complain about, and how its digital estate performs. Complaint data and trust surveys are public; segment descriptions are hypotheses until primary research is run.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Registered users",
+       "cls": "V",
+       "value": "500M+",
+       "source": "Flipkart company statements (2026)"
+      },
+      {
+       "label": "Monthly active users",
+       "cls": "C",
+       "value": "~220M",
+       "note": "Estimate",
+       "source": "Press estimates compiled in workbook P1 (2026)"
+      },
+      {
+       "label": "Sellers",
+       "cls": "V",
+       "value": "1.4M",
+       "source": "Flipkart company statements (2026)"
+      },
+      {
+       "label": "BBD 2026 buyers from Tier 2+",
+       "cls": "V",
+       "value": "~60%",
+       "note": "Orders +20–22%",
+       "source": "Flipkart Big Billion Days 2026 statements (Oct 2026)"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "E-commerce complaints to the National Consumer Helpline, 2025",
+     "cls": "V",
+     "unit": "complaints",
+     "rows": [
+      {
+       "label": "Flipkart",
+       "value": 133000
+      },
+      {
+       "label": "Amazon",
+       "value": 91248
+      },
+      {
+       "label": "Meesho",
+       "value": 29284
+      },
+      {
+       "label": "Myntra",
+       "value": 25384
+      }
+     ],
+     "source": "NCH / Department of Consumer Affairs data reported in 2026",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Shopper sentiment towards Flipkart (%)",
+     "cls": "V",
+     "unit": "%",
+     "rows": [
+      {
+       "label": "Distrust",
+       "value": 41
+      },
+      {
+       "label": "Trust",
+       "value": 37
+      }
+     ],
+     "source": "Datum Intelligence consumer survey (2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "What customers say (desk research)",
+     "cls": "C",
+     "quote": "I can't be sure what arrives will be genuine, as shown and easy to return.",
+     "items": [
+      {
+       "head": "Returns:",
+       "body": "~6 in 10 festive shoppers reported return or refund problems.",
+       "cls": "V"
+      },
+      {
+       "head": "Genuineness:",
+       "body": "fake or used items and 'not as shown' listings recur in complaints and app reviews.",
+       "cls": "C"
+      },
+      {
+       "head": "Delivery:",
+       "body": "cancellations and delayed refunds after big sale days.",
+       "cls": "C"
+      },
+      {
+       "head": "Core problem:",
+       "body": "post-purchase trust holds back high-value purchases.",
+       "cls": "H"
+      }
+     ],
+     "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "Customer segments (proto)",
+     "cls": "H",
+     "search": false,
+     "sub": "Hypotheses from desk research; validate with the Phase 4 survey",
+     "cols": [
+      {
+       "key": "label",
+       "label": "Segment"
+      },
+      {
+       "key": "job",
+       "label": "Main job"
+      },
+      {
+       "key": "pain",
+       "label": "Main pain"
+      },
+      {
+       "key": "size",
+       "label": "Signal"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Tier 2+ first-time smartphone buyer",
+       "job": "Buy a phone on EMI at the best price",
+       "pain": "Fear of a fake or refurbished unit",
+       "size": "~60% of BBD buyers from Tier 2+"
+      },
+      {
+       "label": "Metro electronics upgrader",
+       "job": "Upgrade laptop/TV with exchange",
+       "pain": "Exchange value cut at doorstep",
+       "size": "Electronics 63–64% of GMV"
+      },
+      {
+       "label": "Value fashion shopper",
+       "job": "Cheap, trendy clothes",
+       "pain": "Size and quality mismatch, slow returns",
+       "size": "Losing share to Meesho"
+      },
+      {
+       "label": "Quick-commerce top-up shopper",
+       "job": "Groceries in minutes",
+       "pain": "Fewer dark stores than rivals",
+       "size": "~1.1M orders/day"
+      }
+     ],
+     "source": "Flipkart workbook Phases 1-4 (Notion, Dec 2026): Flipkart group FY26 filings via Tofler/Entrackr (Nov 2026), ICICI Securities, Bain How India Shops Online 2025, NCH/DoCA data, Datum Intelligence, LocalCircles",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "autopsy",
+   "label": "Brand Autopsy",
+   "status": "ready",
+   "intro": "Priya's opinionated verdict, from the full Brand Autopsy in Notion.",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Verdict and hot takes",
+     "cls": "O",
+     "span": 2,
+     "quote": "6.4 / 10. India's default marketplace, with a trust deficit it can no longer discount its way past.",
+     "items": [
+      {
+       "head": "Moat:",
+       "body": "moderate (3.5/5): logistics network, seller base and brand reach, but low switching costs for shoppers.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "everyone knows Flipkart, but more people distrust it than trust it.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "it is a phone shop with a marketplace attached.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "Meesho won by not needing your trust: ₹158 orders don't need a guarantee.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "its fastest-growing customers are brands buying ads.",
+       "cls": "O"
+      },
+      {
+       "head": "UAmore relevance:",
+       "body": "★★★★: post-purchase trust (genuine, as shown, easy returns) is the same battle for any D2C brand.",
+       "cls": "O"
+      }
+     ],
+     "source": "Flipkart Brand Autopsy (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  }
+ ]
+}
