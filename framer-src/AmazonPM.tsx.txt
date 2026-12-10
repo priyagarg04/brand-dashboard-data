@@ -1,0 +1,990 @@
+// Product-management lifecycle tabs for Amazon (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Amazon. Concepts and proto-personas are hypotheses from desk research until Phase 5 and primary research are run.
+export const AMAZON_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the working concept, Amazon Clear Pick (a hypothesis until Phase 5 scoring): conceive, plan, develop, test, launch, deliver, retire. Then where each part of Amazon's portfolio sits on the product life cycle.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Amazon Clear Pick",
+    "sub": "Click a stage for activities, owners, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Turn the core problem into a concept. Problem: “I can't tell whether the product shown first is the best one for me or just the one that paid.” Concept: Clear Pick: one explained 'best for you' pick per search, ranked without ad spend, with sponsored results clearly grouped. The non-AI foundation ships first: a visible 'Sponsored' grouping and a 'sort by best match, no ads' option.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "~54% of top-25 results sponsored (Checkbook 2024)",
+         "88% doubt reviews; 15% trust AI summaries"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "Explained, ad-independent pick with clear sponsored grouping"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey: 'can't tell if first result is best' is a top-3 frustration (n≥400, US + India)"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the opportunity, test the ads trade-off and write the PRD.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "Ads ~$78B TTM (calculated): any ad-load change must be modelled before launch"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Protects Prime habit and conversion; risk to ads yield"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Ad-yield impact model",
+         "Ranking-fairness spec"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Conversion and return-rate gains offset ad-yield loss in the model"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "next",
+      "what": "Build the smallest version that proves trust gains: 1 PM, 1 designer, 6 engineers, 1 applied scientist, 1 policy lead.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP scope",
+        "v": [
+         "One Clear Pick card on top 500 query categories",
+         "Reasons from structured data: specs, verified reviews, return rate",
+         "Sponsored group (non-AI)"
+        ]
+       },
+       {
+        "k": "Not in MVP",
+        "v": "Changes to seller ad auctions"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Offline: Clear Pick has lower return rate than current #1 result"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "Prove it for shoppers, sellers and the P&L.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Tests",
+        "v": [
+         "A/B in 2 categories, 6 weeks (US) + 1 in India",
+         "Seller council feedback",
+         "Legal review (FTC, EU DMA ranking rules)"
+        ]
+       },
+       {
+        "k": "Success",
+        "v": "Return rate −5%, search-to-purchase time down, trust score +10 pts"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Net revenue impact within agreed band"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Staged rollout with a holdout.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Plan",
+        "v": [
+         "Prime members, electronics + home",
+         "All categories US",
+         "India with seller-fairness messaging"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "8-week holdout lift"
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run it as a live product.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Operate",
+        "v": [
+         "Ranking audits",
+         "Review-fraud signals",
+         "Category coverage"
+        ]
+       },
+       {
+        "k": "Grow",
+        "v": "Extend to Alexa for Shopping answers"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Retire or fold in when the pattern becomes default search behaviour.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Trigger",
+        "v": "Clear Pick logic merged into core ranking"
+       },
+       {
+        "k": "Exit",
+        "v": "Archive reasons model; keep audit trail"
+       }
+      ]
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Amazon portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "US online stores",
+      "short": "Stores",
+      "stage": "Maturity",
+      "note": "Low-margin core, NA margin 7.7% (Q3 2026)",
+      "move": "Defend trust and speed",
+      "cls": "V"
+     },
+     {
+      "name": "Advertising",
+      "short": "Ads",
+      "stage": "Growth",
+      "t": 0.75,
+      "note": "~$78B TTM, growth slowed to +11%",
+      "move": "Grow off-site, not on-search load",
+      "cls": "C"
+     },
+     {
+      "name": "AWS",
+      "short": "AWS",
+      "stage": "Growth",
+      "t": 0.6,
+      "note": "+39%, 63% of op income",
+      "move": "Win AI workloads (Bedrock)",
+      "cls": "V"
+     },
+     {
+      "name": "Prime subscriptions",
+      "short": "Prime",
+      "stage": "Maturity",
+      "note": "Subs $14.0B Q3 2026",
+      "move": "Keep value visible; fix cancellation",
+      "cls": "V"
+     },
+     {
+      "name": "Amazon Now (India quick commerce)",
+      "short": "Now",
+      "stage": "Introduction",
+      "note": "360 dark stores vs Blinkit 2,243",
+      "move": "Density in top cities",
+      "cls": "V"
+     },
+     {
+      "name": "Rufus shopping assistant",
+      "short": "Rufus",
+      "stage": "Decline",
+      "note": "Retired 13 May 2026 → Alexa for Shopping",
+      "move": "Retired",
+      "cls": "V"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Upstream product management: where to play, which bets to fund and how the concept fits the portfolio.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Strategic frame",
+    "cls": "H",
+    "items": [
+     {
+      "head": "Where to play:",
+      "body": "search and discovery trust in the US store; seller fairness in India.",
+      "cls": "H"
+     },
+     {
+      "head": "How to win:",
+      "body": "use first-party purchase and return data that no rival has, without adding ad load.",
+      "cls": "H"
+     },
+     {
+      "head": "What not to do:",
+      "body": "another general shopping chatbot.",
+      "cls": "C"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio role",
+    "cls": "C",
+    "span": null,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Business"
+     },
+     {
+      "key": "role",
+      "label": "Role"
+     },
+     {
+      "key": "kpi",
+      "label": "KPI to watch"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Stores",
+      "role": "Traffic and habit",
+      "kpi": "Conversion, return rate"
+     },
+     {
+      "label": "Ads",
+      "role": "Retail profit",
+      "kpi": "Ad revenue per search vs trust score"
+     },
+     {
+      "label": "AWS",
+      "role": "Group profit and AI capacity",
+      "kpi": "Backlog, margin"
+     },
+     {
+      "label": "Prime",
+      "role": "Retention",
+      "kpi": "Renewal rate"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "New product concepts to grow profit",
+    "sub": "Each states the profit lever, evidence and risk",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Clear Pick",
+      "tag": "Lead concept · trust",
+      "body": "One explained, ad-independent pick per search; sponsored results grouped.",
+      "bullets": [
+       "Lever: conversion, fewer returns",
+       "Evidence: ~54% sponsored top-25",
+       "Risk: ad yield"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Seller Fair Rank (India)",
+      "tag": "India · sellers",
+      "body": "Shows sellers why they rank where they do and what non-ad actions help.",
+      "bullets": [
+       "Lever: seller retention vs Flipkart",
+       "Risk: gaming"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Verified-buyer review digest",
+      "tag": "Reviews",
+      "body": "Highlights only verified-purchase, return-aware reviews.",
+      "bullets": [
+       "Lever: trust",
+       "Note: deterministic first, AI optional"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Prime one-tap cancel",
+      "tag": "Non-AI fix",
+      "body": "Clear cancellation after the FTC $2.5B settlement.",
+      "bullets": [
+       "Lever: trust, regulatory risk"
+      ],
+      "cls": "C"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Does it need AI?",
+    "sub": "Decision gate for each concept",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Sponsored grouping",
+      "tag": "No AI",
+      "body": "Pure UI and policy change.",
+      "bullets": [
+       "Ship first"
+      ],
+      "cls": "H",
+      "status": "done"
+     },
+     {
+      "head": "Clear Pick reasons",
+      "tag": "Some AI",
+      "body": "Ranking from structured data; an LLM only phrases the reason.",
+      "bullets": [
+       "LLM out of the hot path"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Seller Fair Rank",
+      "tag": "Mostly rules",
+      "body": "Explainable rules on listing quality and price.",
+      "bullets": [
+       "AI for listing tips only"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "Downstream product management: launch, positioning, pricing, sales enablement and operations for Clear Pick.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "tag": "Message",
+      "body": "'The best pick for you, not the highest bidder.'",
+      "bullets": [
+       "Proof: return-rate badge",
+       "Channel: search results page"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Pricing",
+      "tag": "Free",
+      "body": "Free for all shoppers; no change to Prime price.",
+      "bullets": [
+       "Monetisation via conversion and lower returns"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Launch",
+      "tag": "Staged",
+      "body": "Prime members → all US → India.",
+      "bullets": [
+       "Holdout throughout"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Sales and seller enablement",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Seller Central",
+      "tag": "Enablement",
+      "body": "Explain how Clear Pick is chosen; no pay-to-win.",
+      "bullets": [
+       "FAQ, webinars, India seller councils"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Ads sales",
+      "tag": "Guardrail",
+      "body": "Brief ad account teams on sponsored grouping and expected yield shifts.",
+      "bullets": [
+       "New ad formats beside, not above, the pick"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Operations runbook",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Area"
+     },
+     {
+      "key": "own",
+      "label": "Owner"
+     },
+     {
+      "key": "m",
+      "label": "Metric"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Ranking audits",
+      "own": "Search science",
+      "m": "Monthly fairness report"
+     },
+     {
+      "label": "Review fraud",
+      "own": "Trust & safety",
+      "m": "Fake-review takedowns"
+     },
+     {
+      "label": "Support",
+      "own": "CS",
+      "m": "Contacts about 'why this pick'"
+     },
+     {
+      "label": "Regulatory",
+      "own": "Legal/policy",
+      "m": "FTC/DMA findings: zero"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "The internal systems (HRIS, CRM, ERP) and external platforms the concept depends on. Names are public or generic; Amazon's internal stack is not disclosed, so mappings are hypotheses.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "HRIS",
+      "tag": "People",
+      "body": "Squad staffing, hiring for applied science and policy roles.",
+      "bullets": [
+       "~1.64M employees; ~30k corporate layoffs (2025-26)"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "CRM",
+      "tag": "Customers and sellers",
+      "body": "Seller Central cases, customer service contacts and Prime status.",
+      "bullets": [
+       "Feeds 'why this pick' support"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "ERP",
+      "tag": "Finance and supply",
+      "body": "Returns cost, inventory and ad-revenue reconciliation.",
+      "bullets": [
+       "Measures return-rate savings"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products and platforms",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Seller Central",
+      "tag": "Sellers",
+      "body": "Where Seller Fair Rank would live.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Amazon Ads console",
+      "tag": "Advertisers",
+      "body": "Sponsored grouping changes surface here.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Alexa for Shopping",
+      "tag": "Shoppers",
+      "body": "400M+ users; future channel for Clear Pick reasons.",
+      "bullets": [],
+      "cls": "V"
+     },
+     {
+      "head": "AWS Bedrock",
+      "tag": "Infra",
+      "body": "Hosts the reason-phrasing model.",
+      "bullets": [],
+      "cls": "V"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "What shoppers and sellers say today (desk evidence), and the research plan that will confirm or kill the concept.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "What we hear",
+    "cls": "V",
+    "items": [
+     {
+      "head": "Shoppers:",
+      "body": "88% doubt online reviews; 15% trust AI review summaries.",
+      "cls": "V"
+     },
+     {
+      "head": "Search:",
+      "body": "~54% of top-25 results sponsored (Checkbook 2024).",
+      "cls": "V"
+     },
+     {
+      "head": "India sellers:",
+      "body": "ad spend feels mandatory to rank (hypothesis from seller forums).",
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Research plan (not yet run)",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Method"
+     },
+     {
+      "key": "n",
+      "label": "Sample"
+     },
+     {
+      "key": "q",
+      "label": "Key question"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Survey",
+      "n": "400 (US + India)",
+      "q": "How often do you doubt the first result?"
+     },
+     {
+      "label": "Interviews",
+      "n": "12",
+      "q": "Walk me through your last regretted purchase"
+     },
+     {
+      "label": "Ad-load audit",
+      "n": "100 queries",
+      "q": "Share of sponsored slots above the fold"
+     },
+     {
+      "label": "Seller interviews (India)",
+      "n": "6",
+      "q": "What decides your ad spend?"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Hypotheses to validate",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "H1",
+      "tag": "Problem",
+      "body": "Shoppers can't tell best from paid.",
+      "bullets": [
+       "Kill if <30% report it"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "H2",
+      "tag": "Value",
+      "body": "An explained pick reduces returns.",
+      "bullets": [
+       "Kill if no return-rate difference"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "H3",
+      "tag": "Business",
+      "body": "Trust gains offset ad-yield loss.",
+      "bullets": [
+       "Kill if net revenue falls beyond band"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "One-page roadmap brief and risk register for Clear Pick. Everything here is a plan, not a result.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Roadmap brief",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Now (0-3 months)",
+      "tag": "Discover",
+      "body": "Run survey, interviews and ad-load audit.",
+      "bullets": [
+       "Ship sponsored grouping test"
+      ],
+      "cls": "H",
+      "status": "now"
+     },
+     {
+      "head": "Next (3-9 months)",
+      "tag": "Build",
+      "body": "Clear Pick MVP in 2 categories.",
+      "bullets": [
+       "Seller Fair Rank pilot in India"
+      ],
+      "cls": "H",
+      "status": "next"
+     },
+     {
+      "head": "Later (9-18 months)",
+      "tag": "Scale",
+      "body": "All categories; Alexa for Shopping integration.",
+      "bullets": [],
+      "cls": "H",
+      "status": "later"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Risk register",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Ad revenue falls",
+      "l": "High",
+      "i": "High",
+      "m": "Cap test scope; model yield; new ad formats beside the pick"
+     },
+     {
+      "label": "Sellers game the pick",
+      "l": "Medium",
+      "i": "Medium",
+      "m": "Return-rate and verified-review signals; audits"
+     },
+     {
+      "label": "Regulatory scrutiny of ranking",
+      "l": "Medium",
+      "i": "High",
+      "m": "Publish ranking principles; DMA review"
+     },
+     {
+      "label": "AI reasons wrong or misleading",
+      "l": "Low",
+      "i": "High",
+      "m": "Reasons from structured data only; human-reviewed templates"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Trade-offs documented",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Trust vs ad yield",
+      "tag": "Core trade-off",
+      "body": "Short-term ad revenue may dip for long-term conversion.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Global vs India",
+      "tag": "Focus",
+      "body": "US first for data; India for seller fairness.",
+      "bullets": [],
+      "cls": "H"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Proto-personas from desk research. Names are illustrative; they will be rebuilt from survey and interview data.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Amazon personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Rachel Moore",
+      "segment": "US Prime family shopper",
+      "age": "38",
+      "location": "Columbus, Ohio",
+      "occupation": "Nurse",
+      "income": "$85k household",
+      "quote": "I just want the good one, not the one that paid to be first.",
+      "personality": [
+       "Busy",
+       "Practical"
+      ],
+      "goals": [
+       "Fast, right purchase",
+       "Fewer returns"
+      ],
+      "dreams": "Weekends without errands",
+      "skill": 4,
+      "skillLabel": "Frequent user",
+      "frustrations": [
+       "Sponsored clutter",
+       "Fake-looking reviews"
+      ],
+      "channels": [
+       "Amazon app",
+       "Alexa"
+      ],
+      "features": [
+       "Clear Pick",
+       "Return-rate badge"
+      ],
+      "satisfaction": [
+       "Bought once, kept it"
+      ],
+      "build": [
+       "Clear Pick + sponsored grouping"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Arjun Mehta",
+      "segment": "India value seeker",
+      "age": "26",
+      "location": "Pune",
+      "occupation": "Software engineer",
+      "income": "₹12 LPA",
+      "quote": "I check Flipkart and quick-commerce apps before I buy anything here.",
+      "personality": [
+       "Deal-savvy",
+       "Sceptical"
+      ],
+      "goals": [
+       "Best price",
+       "Genuine product"
+      ],
+      "dreams": "Upgrade his phone every 2 years",
+      "skill": 4,
+      "skillLabel": "Power user",
+      "frustrations": [
+       "Price differences",
+       "Look-alike listings"
+      ],
+      "channels": [
+       "Amazon app",
+       "YouTube reviews"
+      ],
+      "features": [
+       "Price-trust signals",
+       "Clear Pick"
+      ],
+      "satisfaction": [
+       "Fair price, genuine item"
+      ],
+      "build": [
+       "Clear Pick India + price history"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Sunita Rao",
+      "segment": "Small India seller",
+      "age": "44",
+      "location": "Jaipur",
+      "occupation": "Handicraft seller",
+      "income": "₹40 lakh annual sales",
+      "quote": "If I don't pay for ads, nobody sees my products.",
+      "personality": [
+       "Resilient",
+       "Cost-conscious"
+      ],
+      "goals": [
+       "Visibility without ad tax",
+       "Predictable fees"
+      ],
+      "dreams": "Export to the US",
+      "skill": 2,
+      "skillLabel": "Learning",
+      "frustrations": [
+       "Ad costs",
+       "Opaque ranking"
+      ],
+      "channels": [
+       "Seller Central",
+       "WhatsApp seller groups"
+      ],
+      "features": [
+       "Seller Fair Rank"
+      ],
+      "satisfaction": [
+       "Orders without ad spend"
+      ],
+      "build": [
+       "Seller Fair Rank pilot"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026): Amazon 10-K FY2025, Q1-Q3 2026 releases, industry reports",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ }
+]

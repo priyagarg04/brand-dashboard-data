@@ -1,0 +1,1040 @@
+// Amazon dashboard data (generated). V verified, C calculated, S simulated, H hypothesis, O opinion.
+// Source: Amazon Product Intelligence Workbook in Notion (Phases 1-4, Data Register) and Amazon Brand Autopsy (Dec 2026).
+export const AMAZON: any = {
+ "name": "Amazon",
+ "focus": "Global e-commerce, advertising and cloud (with an India lens)",
+ "accent": "#FF9900",
+ "theme": {
+  "fontImport": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+  "headFont": "'Inter', system-ui, sans-serif",
+  "bodyFont": "'Inter', system-ui, sans-serif",
+  "colors": {
+   "cream": "#F7F8F8",
+   "paper": "#FFFFFF",
+   "sand": "#EAEDED",
+   "forest": "#232F3E",
+   "deep": "#131921",
+   "terra": "#FF9900",
+   "terraL": "#FFC266",
+   "sage": "#565959",
+   "rule": "#DDE1E1",
+   "calc": "#007185",
+   "faint": "#FFF4E0",
+   "heatRgb": "255,153,0",
+   "side": "#131921"
+  },
+  "palette": [
+   "#FF9900",
+   "#232F3E",
+   "#007185",
+   "#37475A",
+   "#C45500",
+   "#FFC266",
+   "#8D9696",
+   "#131921"
+  ],
+  "wordmark": {
+   "text": "amazon",
+   "font": "'Inter', system-ui, sans-serif",
+   "weight": 800,
+   "italic": false,
+   "upper": false,
+   "tracking": "-0.02em",
+   "sideColor": "#FF9900",
+   "bg": "#232F3E",
+   "color": "#FFFFFF",
+   "size": 46
+  },
+  "tagline": "Earth's most customer-centric company",
+  "sideAccent": "#FF9900",
+  "swatches": [
+   {
+    "name": "Amazon Orange",
+    "hex": "#FF9900"
+   },
+   {
+    "name": "Squid Ink",
+    "hex": "#232F3E"
+   },
+   {
+    "name": "Nav Ink",
+    "hex": "#131921"
+   },
+   {
+    "name": "Link Teal",
+    "hex": "#007185"
+   },
+   {
+    "name": "Slate",
+    "hex": "#37475A"
+   },
+   {
+    "name": "Light Grey",
+    "hex": "#EAEDED"
+   }
+  ],
+  "type": [
+   {
+    "role": "Headlines",
+    "css": "'Inter', system-ui, sans-serif",
+    "weight": 800,
+    "size": 30,
+    "sample": "Work hard. Have fun. Make history.",
+    "note": "Inter is a free lookalike for Amazon Ember, which is licensed."
+   },
+   {
+    "role": "Body",
+    "css": "'Inter', system-ui, sans-serif",
+    "weight": 400,
+    "size": 16,
+    "sample": "Arrives tomorrow with Prime",
+    "note": "Same family for UI text."
+   }
+  ],
+  "identity": [
+   "Logo: lowercase wordmark with the a-to-z smile arrow.",
+   "Colour: orange accent on squid-ink navy and white.",
+   "Voice: plain, customer-first, utilitarian.",
+   "Hex values are approximations from Amazon's public site, not official specifications."
+  ]
+ },
+ "asOf": "10 Dec 2026",
+ "entities": [
+  "Amazon",
+  "Walmart",
+  "Flipkart",
+  "Temu",
+  "Shopify",
+  "Microsoft Azure",
+  "Google Cloud",
+  "Blinkit"
+ ],
+ "disclosure": "Independent case study by Priya Garg. Not affiliated with, endorsed by or based on confidential information from Amazon.com, Inc. Figures marked Verified come from public sources named under each chart. No AI backend is connected to this dashboard; nothing here is AI-generated at runtime.",
+ "tabs": [
+  {
+   "id": "overview",
+   "label": "Executive Overview",
+   "status": "ready",
+   "intro": "Amazon is three businesses sharing one balance sheet: a low-margin store, a high-margin ads machine riding on it, and AWS, which earns most of the profit. Phases 1-4 point to one customer problem: shoppers can't tell whether the first result is best for them or just the one that paid.",
+   "blocks": [
+    {
+     "type": "brandkit",
+     "span": 2,
+     "title": "Brand kit",
+     "sub": "Colours and type approximated from public brand touchpoints",
+     "cls": "C",
+     "source": "Public website and app (Dec 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Net sales FY2025",
+       "cls": "V",
+       "value": "$716.9B",
+       "source": "Amazon FY2025 Form 10-K (Feb 2026)",
+       "note": "+12% YoY",
+       "tone": "good"
+      },
+      {
+       "label": "Net sales Q3 2026",
+       "cls": "V",
+       "value": "$201.9B",
+       "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+       "note": "+12% YoY"
+      },
+      {
+       "label": "Operating income Q3 2026",
+       "cls": "V",
+       "value": "$28.1B",
+       "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+       "note": "13.9% margin",
+       "tone": "good"
+      },
+      {
+       "label": "AWS revenue Q3 2026",
+       "cls": "V",
+       "value": "$46.0B",
+       "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+       "note": "+39% YoY",
+       "tone": "good"
+      },
+      {
+       "label": "AWS share of operating income",
+       "cls": "C",
+       "value": "63%",
+       "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+       "note": "Q3 2026"
+      },
+      {
+       "label": "Advertising, trailing 12 months",
+       "cls": "C",
+       "value": "~$78B",
+       "source": "Amazon Q1-Q3 2026 earnings releases",
+       "note": "sum of 4 quarters"
+      },
+      {
+       "label": "Free cash flow, TTM",
+       "cls": "V",
+       "value": "−$42.4B",
+       "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+       "note": "capex $210.7B",
+       "tone": "bad"
+      },
+      {
+       "label": "India loss FY26 (group)",
+       "cls": "V",
+       "value": "₹2,793 Cr",
+       "source": "RoC filings via Tofler/Entrackr (Nov 2026)",
+       "note": "+48% YoY",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Key findings (Phases 1-4)",
+     "cls": "V",
+     "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "items": [
+      {
+       "head": "Profit engine:",
+       "body": "AWS made 63% of Q3 2026 operating income on 23% of sales; the store makes thin margins.",
+       "cls": "C"
+      },
+      {
+       "head": "Ads:",
+       "body": "advertising grew from $68.6B (FY25) to ~$78B TTM and is the highest-margin retail line, but growth slowed to +11% in Q3.",
+       "cls": "C"
+      },
+      {
+       "head": "Cash:",
+       "body": "TTM capex of $210.7B (mostly AI data centres) pushed free cash flow to −$42.4B.",
+       "cls": "V"
+      },
+      {
+       "head": "Trust gap:",
+       "body": "~54% of top-25 search results were sponsored (Checkbook 2024); 88% of shoppers doubt online reviews.",
+       "cls": "V"
+      },
+      {
+       "head": "India:",
+       "body": "losses widened 48% in FY26 while Flipkart's MAU lead grew from 9 to 17 points.",
+       "cls": "V"
+      }
+     ],
+     "quote": "I can't tell whether the product Amazon shows me first is the best one for me or just the one that paid."
+    },
+    {
+     "type": "text",
+     "title": "Executive recommendation (pre-Phase 5)",
+     "cls": "H",
+     "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "paras": [
+      "The opportunity space is confident, ad-transparent decisions: help shoppers trust the first result without breaking the ads engine.",
+      "Do not build another shopping chatbot: Alexa for Shopping already reaches 400M+ users. In India, the sharper angle is seller fairness and price trust.",
+      "Primary research (survey n=400, 12 interviews, ad-load audit) is designed but not yet run, so these are hypotheses."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "label": "Market Intelligence",
+   "status": "ready",
+   "intro": "Amazon competes in three very different markets: US e-commerce (leader), India e-retail (challenger) and cloud (leader under pressure). Market sizes come from third-party estimates and are labelled as such.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "US e-commerce market",
+       "cls": "V",
+       "value": "~$1.2T",
+       "source": "US Census / eMarketer (2026)",
+       "note": "2025"
+      },
+      {
+       "label": "Amazon US e-commerce share",
+       "cls": "V",
+       "value": "35.7%",
+       "source": "eMarketer (2026)"
+      },
+      {
+       "label": "India e-retail 2025",
+       "cls": "V",
+       "value": "$65-66B",
+       "source": "Bain/Flipkart 'How India Shops Online' (2025)",
+       "note": "→ $170-180B by 2030"
+      },
+      {
+       "label": "India quick commerce",
+       "cls": "V",
+       "value": "$10-11B",
+       "source": "Industry reports (2026)"
+      },
+      {
+       "label": "Cloud infra spend per quarter",
+       "cls": "V",
+       "value": "$168B",
+       "source": "Synergy Research (Q3 2026)"
+      },
+      {
+       "label": "AWS cloud share",
+       "cls": "V",
+       "value": "26%",
+       "source": "Synergy Research (Q3 2026)",
+       "note": "Azure 19%, Google 16%"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "Cloud infrastructure share, Q3 2026",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "AWS",
+       "value": 26
+      },
+      {
+       "label": "Microsoft Azure",
+       "value": 19
+      },
+      {
+       "label": "Google Cloud",
+       "value": 16
+      },
+      {
+       "label": "Others",
+       "value": 39
+      }
+     ],
+     "unit": "%",
+     "source": "Synergy Research (Q3 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "US e-commerce share, 2025",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "Amazon",
+       "value": 35.7
+      },
+      {
+       "label": "Shopify merchants (GMV basis)",
+       "value": 14
+      }
+     ],
+     "unit": "%",
+     "source": "eMarketer (2026); Shopify filings",
+     "updated": "10 Dec 2026",
+     "limits": "Shopify GMV share is not directly comparable to retailer share."
+    },
+    {
+     "type": "table",
+     "title": "Market map",
+     "cls": "V",
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Market"
+      },
+      {
+       "key": "size",
+       "label": "Size"
+      },
+      {
+       "key": "pos",
+       "label": "Amazon position"
+      },
+      {
+       "key": "s",
+       "label": "Source"
+      }
+     ],
+     "rows": [
+      {
+       "label": "US e-commerce",
+       "size": "~$1.2T (2025)",
+       "pos": "#1, 35.7% share",
+       "s": "eMarketer 2026"
+      },
+      {
+       "label": "India e-retail",
+       "size": "$65-66B → $170-180B (2030)",
+       "pos": "#2 behind Flipkart",
+       "s": "Bain 2025"
+      },
+      {
+       "label": "India quick commerce",
+       "size": "$10-11B",
+       "pos": "Late entrant (Amazon Now, 360 dark stores)",
+       "s": "Company / press, May 2026"
+      },
+      {
+       "label": "Cloud infrastructure",
+       "size": "$168B per quarter",
+       "pos": "#1, 26%, share drifting down",
+       "s": "Synergy Q3 2026"
+      }
+     ],
+     "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "span": 2,
+     "limits": "Third-party market sizes vary by method; treat as ranges."
+    }
+   ]
+  },
+  {
+   "id": "competitors",
+   "label": "Competitor Analysis",
+   "status": "ready",
+   "intro": "Competition differs by arena: Walmart and Temu/Shein in US retail, Flipkart and quick-commerce apps in India, Microsoft and Google in cloud. Facts are public; the grouping is analyst judgement.",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "India quick-commerce dark stores",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "Blinkit",
+       "value": 2243
+      },
+      {
+       "label": "Instamart",
+       "value": 1143
+      },
+      {
+       "label": "Amazon Now",
+       "value": 360
+      }
+     ],
+     "unit": "stores",
+     "source": "Company disclosures and press (May-Oct 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "India group revenue FY26",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "Flipkart group",
+       "value": 145000
+      },
+      {
+       "label": "Amazon India group",
+       "value": 39144
+      }
+     ],
+     "unit": "₹ Cr",
+     "source": "RoC filings via Tofler/Entrackr (Nov 2026)",
+     "updated": "10 Dec 2026",
+     "limits": "Different entity structures; indicative only."
+    },
+    {
+     "type": "table",
+     "title": "Competitor benchmarks",
+     "cls": "V",
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Competitor"
+      },
+      {
+       "key": "arena",
+       "label": "Arena"
+      },
+      {
+       "key": "signal",
+       "label": "Latest signal"
+      },
+      {
+       "key": "s",
+       "label": "Source"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Walmart",
+       "arena": "US omnichannel",
+       "signal": "US e-commerce +23%, ads +36%",
+       "s": "Walmart Q3 FY27"
+      },
+      {
+       "label": "Temu / Shein",
+       "arena": "Cross-border discount",
+       "signal": "Temu US DAU −52% after de minimis end",
+       "s": "Sensor Tower 2026"
+      },
+      {
+       "label": "Shopify",
+       "arena": "Merchant platform",
+       "signal": "~14% of US e-commerce GMV",
+       "s": "Shopify filings"
+      },
+      {
+       "label": "Flipkart",
+       "arena": "India e-retail",
+       "signal": "MAU lead over Amazon 9 → 17 pts",
+       "s": "Data Register, Phase 3"
+      },
+      {
+       "label": "Blinkit / Instamart / Zepto",
+       "arena": "India quick commerce",
+       "signal": "2,243 / 1,143 stores vs Amazon Now 360",
+       "s": "Company, 2026"
+      },
+      {
+       "label": "Microsoft Azure",
+       "arena": "Cloud",
+       "signal": "19% share, AI-led growth",
+       "s": "Synergy Q3 2026"
+      },
+      {
+       "label": "Google Cloud",
+       "arena": "Cloud",
+       "signal": "16% share",
+       "s": "Synergy Q3 2026"
+      }
+     ],
+     "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "span": 2
+    },
+    {
+     "type": "swot",
+     "title": "Amazon SWOT",
+     "cls": "H",
+     "span": 2,
+     "s": [
+      "Logistics network and Prime (~201M US members, est.)",
+      "AWS scale and margin (38.7% Q3)",
+      "~$78B ads business on first-party intent data"
+     ],
+     "w": [
+      "Store margins thin (Intl 3.7%)",
+      "Search crowded with ads; review trust low",
+      "India losses widening"
+     ],
+     "o": [
+      "Ad-transparent decision tools",
+      "AI infrastructure demand (Bedrock)",
+      "India seller tools and fair ranking"
+     ],
+     "t": [
+      "FTC and EU regulation (FTC $2.5B Prime settlement)",
+      "Walmart ads + omnichannel",
+      "Capex returns on AI (FCF −$42.4B TTM)"
+     ],
+     "source": "Phase 1 and 3 reports (Notion, Dec 2026)",
+     "method": "Facts are public data; the grouping is analyst judgement."
+    }
+   ]
+  },
+  {
+   "id": "customers",
+   "label": "Customer Analytics",
+   "status": "partial",
+   "intro": "Desk evidence only. The survey (n=400, US + India), 12 interviews and an ad-load audit are designed but not yet run, so personas and pain scores are hypotheses.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "ACSI score",
+       "cls": "V",
+       "value": "82",
+       "source": "ACSI Retail 2026"
+      },
+      {
+       "label": "Top-25 results that are sponsored",
+       "cls": "V",
+       "value": "~54%",
+       "source": "Consumers' Checkbook (2024)"
+      },
+      {
+       "label": "Shoppers who doubt online reviews",
+       "cls": "V",
+       "value": "88%",
+       "source": "Amazon Data Register, Phase 4 (Notion; original survey cited per row)",
+       "tone": "bad"
+      },
+      {
+       "label": "Trust AI review summaries",
+       "cls": "V",
+       "value": "15%",
+       "source": "Amazon Data Register, Phase 4 (Notion; original survey cited per row)",
+       "tone": "bad"
+      },
+      {
+       "label": "Trust AI product recommendations",
+       "cls": "V",
+       "value": "35.4%",
+       "source": "Amazon Data Register, Phase 4 (Notion; original survey cited per row)"
+      },
+      {
+       "label": "FTC Prime settlement",
+       "cls": "V",
+       "value": "$2.5B",
+       "source": "FTC (Sep 2025)",
+       "note": "Sep 2025"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "Pain point scores (hypothesis, 1-5)",
+     "cls": "H",
+     "rows": [
+      {
+       "label": "Bought it, later found it wasn't the best",
+       "value": 4.5
+      },
+      {
+       "label": "Seller ad tax (sellers)",
+       "value": 4.3
+      },
+      {
+       "label": "Can't trust reviews",
+       "value": 4.2
+      },
+      {
+       "label": "Listing noise / near-duplicates",
+       "value": 3.9
+      },
+      {
+       "label": "India: cheaper elsewhere",
+       "value": 3.8
+      },
+      {
+       "label": "Prime cancellation friction",
+       "value": 3.0
+      }
+     ],
+     "unit": "score",
+     "source": "Phase 4 desk synthesis (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "method": "Analyst scores from desk evidence; to be replaced by survey data."
+    },
+    {
+     "type": "heatmap",
+     "title": "Journey doubt curve (hypothesis)",
+     "cls": "H",
+     "span": 2,
+     "rowHead": "Stage",
+     "cols": [
+      "Doubt (1-3)"
+     ],
+     "rowLabels": [
+      "Search",
+      "Scan results (ads mixed in)",
+      "Compare near-duplicates",
+      "Read reviews",
+      "Checkout",
+      "Post-purchase price check"
+     ],
+     "values": [
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       3
+      ],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "method": "Hypothesised scores from the Phase 4 journey map."
+    },
+    {
+     "type": "text",
+     "title": "Core problem and opportunity space",
+     "cls": "H",
+     "source": "Amazon workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "items": [
+      {
+       "head": "Core problem:",
+       "body": "shoppers can't tell whether the first result is best for them or just paid.",
+       "cls": "H"
+      },
+      {
+       "head": "Opportunity:",
+       "body": "confident, ad-transparent decisions.",
+       "cls": "H"
+      },
+      {
+       "head": "India angle:",
+       "body": "seller fairness and price trust versus Flipkart and quick commerce.",
+       "cls": "H"
+      },
+      {
+       "head": "Not this:",
+       "body": "a generic shopping chatbot (already shipped at 400M+ users).",
+       "cls": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "label": "Product Strategy",
+   "status": "planned",
+   "intro": "Opportunity scoring and the product pick (Phases 5-6).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Opportunity scoring and the product pick (Phases 5-6). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "label": "Product Roadmap",
+   "status": "planned",
+   "intro": "PRD, RICE backlog and phased roadmap (Phase 7).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "PRD, RICE backlog and phased roadmap (Phase 7). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI Architecture",
+   "status": "planned",
+   "intro": "Architecture, evals and responsible-AI guardrails, only where AI adds value (Phase 8).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Architecture, evals and responsible-AI guardrails, only where AI adds value (Phase 8). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "financial",
+   "label": "Financial Model",
+   "status": "partial",
+   "intro": "Reported financials from Amazon's 10-K and 2026 quarterly releases. The business case for a new product arrives in Phase 6.",
+   "blocks": [
+    {
+     "type": "xy",
+     "kind": "column",
+     "title": "Net sales and operating income",
+     "cls": "V",
+     "sub": "USD billions",
+     "labels": [
+      "FY23",
+      "FY24",
+      "FY25"
+     ],
+     "series": [
+      {
+       "name": "Net sales",
+       "values": [
+        574.8,
+        638.0,
+        716.9
+       ]
+      },
+      {
+       "name": "Operating income",
+       "values": [
+        36.9,
+        68.6,
+        80.0
+       ]
+      }
+     ],
+     "prefix": "$",
+     "unit": "B",
+     "digits": 1,
+     "source": "Amazon FY2025 Form 10-K (Feb 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "xy",
+     "title": "2026 quarterly growth (YoY)",
+     "cls": "V",
+     "labels": [
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+     ],
+     "series": [
+      {
+       "name": "Net sales %",
+       "values": [
+        17,
+        20,
+        12
+       ]
+      },
+      {
+       "name": "AWS %",
+       "values": [
+        28,
+        37,
+        39
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": "Amazon Q1-Q3 2026 earnings releases",
+     "updated": "10 Dec 2026",
+     "limits": "Q3 slowdown is sharp versus Q2; re-check against the 10-Q."
+    },
+    {
+     "type": "bars",
+     "title": "Q3 2026 operating margin by segment",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "AWS",
+       "value": 38.7
+      },
+      {
+       "label": "North America",
+       "value": 7.7
+      },
+      {
+       "label": "International",
+       "value": 3.7
+      }
+     ],
+     "unit": "%",
+     "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "FY2025 segments",
+     "cls": "V",
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Segment"
+      },
+      {
+       "key": "rev",
+       "label": "Revenue"
+      },
+      {
+       "key": "op",
+       "label": "Operating income"
+      },
+      {
+       "key": "m",
+       "label": "Margin"
+      }
+     ],
+     "rows": [
+      {
+       "label": "North America",
+       "rev": "$426.3B",
+       "op": "$29.6B",
+       "m": "6.9%"
+      },
+      {
+       "label": "International",
+       "rev": "$161.9B",
+       "op": "$4.7B",
+       "m": "2.9%"
+      },
+      {
+       "label": "AWS",
+       "rev": "$128.7B",
+       "op": "$45.6B",
+       "m": "35.4%"
+      }
+     ],
+     "source": "Amazon FY2025 Form 10-K (Feb 2026)",
+     "updated": "10 Dec 2026",
+     "limits": "Margins calculated from reported figures."
+    },
+    {
+     "type": "table",
+     "title": "Cash and capex",
+     "cls": "V",
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Measure"
+      },
+      {
+       "key": "v",
+       "label": "Value"
+      },
+      {
+       "key": "s",
+       "label": "Source"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Capex FY2025",
+       "v": "$131.8B",
+       "s": "10-K"
+      },
+      {
+       "label": "FCF FY2025",
+       "v": "$11.2B",
+       "s": "10-K"
+      },
+      {
+       "label": "Capex TTM Q3 2026",
+       "v": "$210.7B",
+       "s": "Q3 2026 release"
+      },
+      {
+       "label": "Operating cash flow TTM",
+       "v": "$168.3B",
+       "s": "Q3 2026 release"
+      },
+      {
+       "label": "Free cash flow TTM",
+       "v": "−$42.4B",
+       "s": "Q3 2026 release"
+      },
+      {
+       "label": "Q4 2026 sales guide",
+       "v": "$240-247B",
+       "s": "Q3 2026 release"
+      }
+     ],
+     "source": "Amazon Q3 2026 earnings release (Oct 2026)",
+     "updated": "10 Dec 2026",
+     "span": 2
+    }
+   ]
+  },
+  {
+   "id": "analytics",
+   "label": "Product Analytics",
+   "status": "planned",
+   "intro": "North Star, KPI tree and experiment design (Phase 11).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "North Star, KPI tree and experiment design (Phase 11). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "recs",
+   "label": "Recommendations",
+   "status": "planned",
+   "intro": "Executive recommendations and trade-offs (Phase 12).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Executive recommendations and trade-offs (Phase 12). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "autopsy",
+   "label": "Brand Autopsy",
+   "status": "ready",
+   "intro": "Priya's opinionated verdict, from the full Brand Autopsy in Notion.",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Verdict and hot takes",
+     "cls": "O",
+     "source": "Brand Autopsy (Notion, Dec 2026)",
+     "updated": "10 Dec 2026",
+     "items": [
+      {
+       "head": "Moat:",
+       "body": "5/5: logistics, Prime habit, AWS and first-party ad data reinforce each other.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "Amazon's search page is now an ad marketplace with a store attached; trust is the bill that comes due.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "AWS pays for everything, so retail can afford to stay thin; that's the real moat.",
+       "cls": "O"
+      },
+      {
+       "head": "UAmore relevance:",
+       "body": "★★★★☆: marketplace ads and review trust shape how a D2C brand gets found.",
+       "cls": "O"
+      }
+     ],
+     "span": 2,
+     "quote": "8.1 / 10. The best-built machine in commerce, now spending its customers' trust to feed the ads engine."
+    },
+    {
+     "type": "bars",
+     "title": "Autopsy scorecard",
+     "cls": "O",
+     "rows": [
+      {
+       "label": "Brand",
+       "value": 9
+      },
+      {
+       "label": "Innovation",
+       "value": 8
+      },
+      {
+       "label": "Marketing",
+       "value": 7
+      },
+      {
+       "label": "Business model",
+       "value": 9
+      },
+      {
+       "label": "Moat",
+       "value": 9
+      },
+      {
+       "label": "Scalability",
+       "value": 8
+      },
+      {
+       "label": "Execution",
+       "value": 7
+      }
+     ],
+     "unit": "/10",
+     "source": "Brand Autopsy (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  }
+ ]
+}
