@@ -1,0 +1,873 @@
+// Temple dashboard data (generated). V verified, C calculated, S simulated, H hypothesis, O opinion.
+// Source: Temple Product Intelligence Workbook in Notion (Phases 1-4, Data Register) and Temple Brand Autopsy (Dec 2026).
+export const TEMPLE: any = {
+ "name": "Temple",
+ "focus": "Consumer health wearables (Deepinder Goyal's post-Zomato venture)",
+ "accent": "#B8925A",
+ "theme": {
+  "fontImport": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap",
+  "headFont": "'Inter', system-ui, sans-serif",
+  "bodyFont": "'Inter', system-ui, sans-serif",
+  "colors": {
+   "cream": "#F6F3EE",
+   "paper": "#FFFFFF",
+   "sand": "#ECE6DC",
+   "forest": "#111111",
+   "deep": "#0A0A0A",
+   "terra": "#B8925A",
+   "terraL": "#D9BF94",
+   "sage": "#5E5A55",
+   "rule": "#DDD6CB",
+   "calc": "#2F5D73",
+   "faint": "#F4ECDF",
+   "heatRgb": "184,146,90",
+   "side": "#0A0A0A"
+  },
+  "palette": [
+   "#B8925A",
+   "#111111",
+   "#2F5D73",
+   "#6B4E8F",
+   "#2E6B57",
+   "#D9BF94",
+   "#8C8780",
+   "#0A0A0A"
+  ],
+  "wordmark": {
+   "text": "TEMPLE",
+   "font": "'Inter', system-ui, sans-serif",
+   "weight": 600,
+   "italic": false,
+   "upper": true,
+   "tracking": "0.32em",
+   "sideColor": "#B8925A",
+   "bg": "#0A0A0A",
+   "color": "#F6F3EE",
+   "size": 34
+  },
+  "tagline": "A wearable for blood flow to the brain",
+  "sideAccent": "#B8925A",
+  "swatches": [
+   {
+    "name": "Black Mirror",
+    "hex": "#0A0A0A"
+   },
+   {
+    "name": "True Gold",
+    "hex": "#B8925A"
+   },
+   {
+    "name": "Real Jade",
+    "hex": "#2E6B57"
+   },
+   {
+    "name": "Deep Blue",
+    "hex": "#2F5D73"
+   },
+   {
+    "name": "Purple Funk",
+    "hex": "#6B4E8F"
+   },
+   {
+    "name": "Bone",
+    "hex": "#F6F3EE"
+   }
+  ],
+  "type": [
+   {
+    "role": "Headlines",
+    "css": "'Inter', system-ui, sans-serif",
+    "weight": 600,
+    "size": 30,
+    "sample": "Know your state, live.",
+    "note": "Temple's own typeface is not disclosed; Inter is the analyst's stand-in."
+   },
+   {
+    "role": "Body",
+    "css": "'Inter', system-ui, sans-serif",
+    "weight": 400,
+    "size": 16,
+    "sample": "Entropy 142 · refreshed every second",
+    "note": "Same family for UI text."
+   }
+  ],
+  "identity": [
+   "Product: Temple 01, a <2 g sensor worn at the temple.",
+   "Finishes named after the six launch colours (True Gold, Rose Gold, Black Mirror, Real Jade, Deep Blue, Purple Funk).",
+   "Voice: founder-led, bold, contrarian.",
+   "Hex values are analyst approximations of the colour names, not official specifications."
+  ]
+ },
+ "asOf": "10 Dec 2026",
+ "entities": [
+  "Temple",
+  "Whoop",
+  "Oura",
+  "Ultrahuman",
+  "Apple Watch",
+  "Eternal"
+ ],
+ "disclosure": "Independent case study by Priya Garg. Not affiliated with, endorsed by or based on confidential information from Temple Private Limited, Deepinder Goyal or Eternal Limited. Not medical advice or a finding on whether the device works. Figures marked Verified come from public sources named under each chart. No AI backend is connected to this dashboard.",
+ "tabs": [
+  {
+   "id": "overview",
+   "label": "Executive Overview",
+   "status": "ready",
+   "intro": "Deepinder Goyal's post-Zomato hardware bet: a forehead wearable that claims to read blood flow to the brain. Pre-revenue, pre-shipping, heavily funded.",
+   "blocks": [
+    {
+     "type": "brandkit",
+     "span": 2,
+     "title": "Brand kit",
+     "sub": "Colours from the six launch finishes; type is a stand-in",
+     "cls": "C",
+     "source": "Temple launch coverage (Nov 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Seed round",
+       "value": "$54M",
+       "cls": "V",
+       "source": "TechCrunch (27 Feb 2026)",
+       "note": "at ~$190M post-money"
+      },
+      {
+       "label": "Reported valuation",
+       "value": "$375M",
+       "cls": "V",
+       "source": "Moneycontrol via Inc42 (27 Jul 2026)",
+       "note": "ESOP buyback; 1.97x in 5 months",
+       "tone": "good"
+      },
+      {
+       "label": "Launch price",
+       "value": "₹85,000",
+       "cls": "V",
+       "source": "Reuters (11 Nov 2026)",
+       "note": "~$907, no subscription"
+      },
+      {
+       "label": "Countries with orders",
+       "value": "62+",
+       "cls": "V",
+       "source": "Reuters, company-reported (11 Nov 2026)",
+       "note": "in first 10 days",
+       "tone": "good"
+      },
+      {
+       "label": "Team",
+       "value": "~200-220",
+       "cls": "V",
+       "source": "Inc42 (27 Jul 2026)",
+       "note": "30+ invested at seed"
+      },
+      {
+       "label": "Validation study",
+       "value": "n = 23",
+       "cls": "V",
+       "source": "ThePrint (8 Sep 2026)",
+       "note": "preprint, not peer-reviewed",
+       "tone": "bad"
+      },
+      {
+       "label": "Expected India share of units",
+       "value": "≤1%",
+       "cls": "V",
+       "source": "Founder statement via Business Today (8 Nov 2026)"
+      },
+      {
+       "label": "Price vs India smartwatch ASP",
+       "value": "34x",
+       "cls": "C",
+       "source": "IDC (2 Mar 2026) and Reuters",
+       "note": "₹85k vs $26.5 ASP"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Key findings (Phases 1-4)",
+     "cls": "V",
+     "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+     "items": [
+      {
+       "head": "Hype ahead of proof:",
+       "body": "valuation doubled to $375M in five months with no disclosed revenue or shipments.",
+       "cls": "C"
+      },
+      {
+       "head": "Evidence gap:",
+       "body": "the only public validation is a 23-person, non-peer-reviewed preprint in healthy 18-30-year-olds; named doctors call the claims a 'gimmick'.",
+       "cls": "V"
+      },
+      {
+       "head": "Wrong home market by design:",
+       "body": "India's wearable market is cheap and shrinking (114.2M units, −4%; smartwatch ASP $26.5), so Temple sells globally.",
+       "cls": "V"
+      },
+      {
+       "head": "Pricing as the wedge:",
+       "body": "over three years Temple ($907) costs less than Whoop Life ($1,077) but more than Oura ($565).",
+       "cls": "C"
+      }
+     ],
+     "quote": "I can see my heart rate and sleep, but not my state right now, and I can't tell whether a new number like Entropy is real or what to do about it.",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Executive read (pre-Phase 5)",
+     "cls": "H",
+     "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+     "paras": [
+      "The opportunity space is trust and actionability: turning a new, contested metric into something buyers believe and act on.",
+      "Temple's constraint is credibility, not demand. Independent validation is the gating item for every later phase.",
+      "Primary research (buyer survey, athlete interviews) has not been run, so customer findings are hypotheses."
+     ],
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "label": "Market Intelligence",
+   "status": "ready",
+   "intro": "India's wearable market is shrinking and cheap; the money is in global premium subscription wearables.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "India wearables 2025",
+       "value": "114.2M",
+       "cls": "V",
+       "source": "IDC (2 Mar 2026)",
+       "note": "−4.0% YoY",
+       "tone": "bad"
+      },
+      {
+       "label": "India smartwatches 2025",
+       "value": "28.9M",
+       "cls": "V",
+       "source": "IDC (2 Mar 2026)",
+       "note": "−17.6% YoY",
+       "tone": "bad"
+      },
+      {
+       "label": "India smart ring ASP",
+       "value": "$159.7",
+       "cls": "V",
+       "source": "IDC (2 Mar 2026)",
+       "note": "rings −30.6% units"
+      },
+      {
+       "label": "Whoop + Oura revenue",
+       "value": "~$2.1B+",
+       "cls": "C",
+       "source": "Whoop run-rate, Oura 2025 guidance",
+       "note": "TAM anchor"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "India wearable category growth, 2025",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "Smart glasses",
+       "value": 1541
+      },
+      {
+       "label": "All wearables",
+       "value": -4.0
+      },
+      {
+       "label": "Smartwatches",
+       "value": -17.6
+      },
+      {
+       "label": "Smart rings",
+       "value": -30.6
+      }
+     ],
+     "unit": "%",
+     "source": "IDC India wearables (2 Mar 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Price vs India average selling price",
+     "cls": "C",
+     "rows": [
+      {
+       "label": "Temple 01",
+       "value": 907
+      },
+      {
+       "label": "Smart ring ASP",
+       "value": 159.7
+      },
+      {
+       "label": "Smartwatch ASP",
+       "value": 26.5
+      }
+     ],
+     "unit": " $",
+     "source": "IDC (2 Mar 2026); Reuters (11 Nov 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "Market sizing",
+     "cls": "C",
+     "span": 2,
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Layer"
+      },
+      {
+       "key": "size",
+       "label": "Size"
+      },
+      {
+       "key": "cls",
+       "label": "Tag"
+      },
+      {
+       "key": "s",
+       "label": "Basis"
+      }
+     ],
+     "rows": [
+      {
+       "label": "TAM anchor",
+       "size": "~$2.1B+ (Whoop + Oura revenue, 2025)",
+       "cls": "Calculated",
+       "s": "Company/press figures"
+      },
+      {
+       "label": "SAM",
+       "size": "Low single-digit millions of buyers paying >$500",
+       "cls": "Hypothesis",
+       "s": "Analyst judgement"
+      },
+      {
+       "label": "SOM 2027",
+       "size": "5k-50k units ($4.5M-$45.4M)",
+       "cls": "Simulated",
+       "s": "Illustrative scenarios"
+      }
+     ],
+     "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+     "limits": "Temple discloses no units or revenue; SOM is illustrative only.",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "competitors",
+   "label": "Competitor Analysis",
+   "status": "ready",
+   "intro": "Premium wearables win with familiar metrics plus a subscription. Temple tries the opposite.",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "3-year cost of ownership",
+     "cls": "C",
+     "rows": [
+      {
+       "label": "Whoop Life",
+       "value": 1077
+      },
+      {
+       "label": "Temple 01",
+       "value": 907
+      },
+      {
+       "label": "Whoop One",
+       "value": 597
+      },
+      {
+       "label": "Oura",
+       "value": 565
+      }
+     ],
+     "unit": " $",
+     "source": "Whoop, Oura price pages (2026); Reuters (11 Nov 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Valuation",
+     "cls": "V",
+     "rows": [
+      {
+       "label": "Oura (Sep 2025)",
+       "value": 10.9
+      },
+      {
+       "label": "Whoop (Mar 2026)",
+       "value": 10.1
+      },
+      {
+       "label": "Temple (Jul 2026)",
+       "value": 0.375
+      }
+     ],
+     "unit": " $B",
+     "source": "Fortune (23 Sep 2025); Yahoo Finance (31 Mar 2026); Inc42 (27 Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "Competitor landscape",
+     "cls": "V",
+     "span": 2,
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Brand"
+      },
+      {
+       "key": "form",
+       "label": "Form"
+      },
+      {
+       "key": "price",
+       "label": "Price"
+      },
+      {
+       "key": "scale",
+       "label": "Scale"
+      },
+      {
+       "key": "s",
+       "label": "Source"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Temple 01",
+       "form": "Forehead sensor, <2 g",
+       "price": "₹85,000 / ~$907, no subscription",
+       "scale": "Pre-orders, 62+ countries",
+       "s": "Reuters Nov 2026"
+      },
+      {
+       "label": "Whoop",
+       "form": "Wrist strap",
+       "price": "$199-359/yr",
+       "scale": "2.5M+ members, $1.1B run-rate",
+       "s": "Yahoo Finance Mar 2026"
+      },
+      {
+       "label": "Oura",
+       "form": "Ring",
+       "price": "$349 + $5.99/mo",
+       "scale": "5.5M rings, >$1B revenue",
+       "s": "Fortune Sep 2025"
+      },
+      {
+       "label": "Ultrahuman",
+       "form": "Ring",
+       "price": "Hardware, no subscription",
+       "scale": "₹565 Cr FY25, 2.7% India",
+       "s": "Entrackr Sep 2025"
+      }
+     ],
+     "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "swot",
+     "title": "Temple SWOT",
+     "cls": "H",
+     "span": 2,
+     "s": [
+      "Founder reach and launch speed",
+      "No-subscription pricing",
+      "$54M capital, $375M valuation"
+     ],
+     "w": [
+      "One 23-person preprint",
+      "Specs (battery, warranty) undisclosed",
+      "No recurring revenue"
+     ],
+     "o": [
+      "Validated head-site metrics as a new category",
+      "Team/coach dashboards",
+      "Research-device programme"
+     ],
+     "t": [
+      "Doctors' public criticism and regulator calls",
+      "Whoop/Oura adding a 'state' score",
+      "Medical-clearance timelines"
+     ],
+     "source": "Phase 1 and 3 pages (Notion, Dec 2026)",
+     "method": "Facts are public data; the grouping is analyst judgement.",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "customers",
+   "label": "Customer Analytics",
+   "status": "partial",
+   "intro": "Desk evidence only. Survey and interviews are designed but not run.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Public doctor critics (Reuters)",
+       "value": "3",
+       "cls": "V",
+       "source": "Reuters (11 Nov 2026)",
+       "note": "largest has 328K followers",
+       "tone": "bad"
+      },
+      {
+       "label": "Athletes seen wearing",
+       "value": "Gill, Sindhu",
+       "cls": "V",
+       "source": "Reuters (11 Nov 2026)"
+      },
+      {
+       "label": "Primary research run",
+       "value": "None",
+       "cls": "V",
+       "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+       "note": "hypotheses only",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "heatmap",
+     "title": "Buyer doubt curve (hypothesis)",
+     "cls": "H",
+     "span": 2,
+     "rowHead": "Stage",
+     "cols": [
+      "Doubt (1-3)"
+     ],
+     "rowLabels": [
+      "See it on X / athlete",
+      "Read doctors' criticism",
+      "Pre-order at ₹85k",
+      "Wait up to 3 months",
+      "First week of wear",
+      "Week 4: does Entropy change what I do?"
+     ],
+     "values": [
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ],
+     "method": "Hypothesised scores from the Phase 4 journey map.",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Segments (proto, hypothesis)",
+     "cls": "H",
+     "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+     "items": [
+      {
+       "head": "Elite athletes with a coach:",
+       "body": "want overload and recovery signals; most likely to keep wearing.",
+       "cls": "H"
+      },
+      {
+       "head": "Quantified-self buyers:",
+       "body": "already own Whoop or Oura; buy for the new metric, churn if it doesn't drive decisions.",
+       "cls": "H"
+      },
+      {
+       "head": "Status and gift buyers:",
+       "body": "buy the founder story; lowest expected retention.",
+       "cls": "H"
+      }
+     ],
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "label": "Product Strategy",
+   "status": "planned",
+   "intro": "Opportunity scoring and the product pick (Phases 5-6).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Opportunity scoring and the product pick (Phases 5-6). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "label": "Product Roadmap",
+   "status": "planned",
+   "intro": "PRD and roadmap (Phase 7).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "PRD and roadmap (Phase 7). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI Architecture",
+   "status": "planned",
+   "intro": "Whether and where AI is needed (Phase 8).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Whether and where AI is needed (Phase 8). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "financial",
+   "label": "Financial Model",
+   "status": "partial",
+   "intro": "Funding is public; units and revenue are not. Scenarios are simulated.",
+   "blocks": [
+    {
+     "type": "xy",
+     "kind": "column",
+     "title": "Valuation path",
+     "cls": "V",
+     "sub": "USD millions",
+     "labels": [
+      "Seed (Feb 2026)",
+      "Buyback (Jul 2026)",
+      "Interest, unconfirmed"
+     ],
+     "series": [
+      {
+       "name": "Valuation",
+       "values": [
+        190,
+        375,
+        500
+       ]
+      }
+     ],
+     "prefix": "$",
+     "unit": "M",
+     "digits": 0,
+     "source": "TechCrunch (27 Feb 2026); Inc42 (27 Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "SIM 2027 shipment scenarios (revenue)",
+     "cls": "S",
+     "rows": [
+      {
+       "label": "Low · 5k units",
+       "value": 4.5
+      },
+      {
+       "label": "Base · 20k units",
+       "value": 18.1
+      },
+      {
+       "label": "High · 50k units",
+       "value": 45.4
+      }
+     ],
+     "unit": " $M",
+     "source": "Simulated at $907/unit (7 Dec 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "Unit economics (hypothesis)",
+     "cls": "H",
+     "span": 2,
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Line"
+      },
+      {
+       "key": "v",
+       "label": "Value"
+      },
+      {
+       "key": "t",
+       "label": "Tag"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Price",
+       "v": "~$907",
+       "t": "Verified"
+      },
+      {
+       "label": "Recurring revenue",
+       "v": "$0 (lifetime software)",
+       "t": "Verified"
+      },
+      {
+       "label": "Hardware COGS",
+       "v": "$80-150",
+       "t": "Hypothesis"
+      },
+      {
+       "label": "Software, grips, onboarding over 3 yrs",
+       "v": "$100-250",
+       "t": "Hypothesis"
+      },
+      {
+       "label": "Units/yr to justify $375M at 5x revenue",
+       "v": "~82,700",
+       "t": "Calculated"
+      }
+     ],
+     "source": "Temple Brand Autopsy (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "analytics",
+   "label": "Product Analytics",
+   "status": "planned",
+   "intro": "North Star, experiment design and metrics (Phase 11).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "North Star, experiment design and metrics (Phase 11). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "recs",
+   "label": "Recommendations",
+   "status": "planned",
+   "intro": "Executive recommendation (Phase 12).",
+   "blocks": [
+    {
+     "type": "planned",
+     "title": "Planned for Phases 5-12",
+     "text": "Executive recommendation (Phase 12). This tab fills in after Priya reviews Phases 1-4."
+    }
+   ]
+  },
+  {
+   "id": "autopsy",
+   "label": "Brand Autopsy",
+   "status": "ready",
+   "intro": "Priya's opinionated verdict, from the full Brand Autopsy in Notion.",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Verdict and hot takes",
+     "cls": "O",
+     "source": "Temple Brand Autopsy (Notion, Dec 2026)",
+     "span": 2,
+     "items": [
+      {
+       "head": "Moat:",
+       "body": "2/5: validated science and data are the only durable moat available, and neither exists yet.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "Temple has sold the founder before it has proven the sensor. That works exactly once.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "'Lifetime software, no subscription' is a great launch promise and a terrible business model.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "Temple doubled its valuation without shipping a device. The next round will price the reviews, not the founder.",
+       "cls": "O"
+      },
+      {
+       "head": "UAmore relevance:",
+       "body": "★★★☆☆: waitlist drops and founder voice transfer; claims discipline is the big lesson.",
+       "cls": "O"
+      }
+     ],
+     "quote": "5.9 / 10. A brilliant launch of an unproven product.",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Autopsy scorecard",
+     "cls": "O",
+     "rows": [
+      {
+       "label": "Brand clarity",
+       "value": 6
+      },
+      {
+       "label": "Innovation",
+       "value": 9
+      },
+      {
+       "label": "Marketing",
+       "value": 8
+      },
+      {
+       "label": "Business model",
+       "value": 4
+      },
+      {
+       "label": "Moat",
+       "value": 3
+      },
+      {
+       "label": "Scalability",
+       "value": 6
+      },
+      {
+       "label": "Execution",
+       "value": 5
+      }
+     ],
+     "unit": "/10",
+     "source": "Temple Brand Autopsy (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  }
+ ]
+}

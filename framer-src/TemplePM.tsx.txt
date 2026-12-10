@@ -1,0 +1,283 @@
+// Product-management tabs for Temple (generated, lean). Independent case study by Priya Garg. Not affiliated with Temple. Proto-personas and concepts are hypotheses until Phase 5 and primary research.
+export const TEMPLE_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "Where each part of Goyal's health portfolio sits on the product life cycle. No product pick until Phase 5.",
+  "blocks": [
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Temple portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement; hover a dot for the move",
+    "cls": "H",
+    "items": [
+     {
+      "name": "Temple 01 (Batch 01)",
+      "short": "T01",
+      "stage": "Introduction",
+      "t": 0.4,
+      "note": "Pre-orders from 62+ countries; ships early 2027",
+      "move": "Deliver on time; publish validation",
+      "cls": "V"
+     },
+     {
+      "name": "Entropy / BrainFlow software",
+      "short": "App",
+      "stage": "Introduction",
+      "t": 0.2,
+      "note": "Lifetime software, no subscription",
+      "move": "Turn the score into one action",
+      "cls": "H"
+     },
+     {
+      "name": "Continue Research (longevity lab)",
+      "short": "Lab",
+      "stage": "Introduction",
+      "t": 0.1,
+      "note": "$25M commitment (Oct 2025)",
+      "move": "Feed peer-reviewed studies",
+      "cls": "V"
+     },
+     {
+      "name": "Team / coach dashboard (concept)",
+      "short": "Team",
+      "stage": "Introduction",
+      "t": 0.0,
+      "note": "Not announced",
+      "move": "Recurring revenue without consumer subscription",
+      "cls": "H"
+     }
+    ],
+    "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "partial",
+  "intro": "Public voices so far, and the research still to run.",
+  "blocks": [
+   {
+    "type": "table",
+    "title": "Public voices (desk research)",
+    "cls": "V",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Voice"
+     },
+     {
+      "key": "says",
+      "label": "What they say"
+     },
+     {
+      "key": "s",
+      "label": "Source"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Doctors (Philips, Bagai, Philip)",
+      "says": "'Biggest health scam', 'gimmick'; optical sensor reads the scalp artery, not the brain",
+      "s": "Reuters, 11 Nov 2026"
+     },
+     {
+      "label": "Company",
+      "says": "Now 'a fitness tracker and wellness device' with 'emerging science'",
+      "s": "Reuters, 11 Nov 2026"
+     },
+     {
+      "label": "Buyers",
+      "says": "Orders from 62+ countries in 10 days",
+      "s": "Reuters (company-reported)"
+     }
+    ],
+    "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Research plan (not yet run)",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Buyer survey",
+      "tag": "n≥300 premium wearable owners",
+      "body": "Is evidence a bigger barrier than price?",
+      "bullets": [
+       "Exit: top-3 barrier ranking"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Athlete and coach interviews",
+      "tag": "12 interviews",
+      "body": "Which decisions would a live state score change?",
+      "bullets": [
+       "Exit: 3+ repeatable decisions"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Early-wearer diary",
+      "tag": "After Batch 01 ships",
+      "body": "Week 1-4 wear and action logs.",
+      "bullets": [
+       "Exit: week-4 wear rate"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "partial",
+  "intro": "Proto-personas from desk research. Not validated.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Temple proto-personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Kabir S.",
+      "segment": "Elite athlete with a coach",
+      "age": "24",
+      "location": "Bengaluru / training abroad",
+      "occupation": "Professional cricketer",
+      "income": "High",
+      "quote": "Tell me when I'm overloaded before my coach has to.",
+      "personality": [
+       "Driven",
+       "Data-curious"
+      ],
+      "goals": [
+       "Avoid overtraining",
+       "Recover faster"
+      ],
+      "dreams": "Play every match of the season",
+      "skill": 3,
+      "skillLabel": "Owns a Whoop",
+      "frustrations": [
+       "Too many numbers",
+       "No clear action"
+      ],
+      "channels": [
+       "Coach",
+       "Instagram",
+       "X"
+      ],
+      "features": [
+       "Overload alert",
+       "Coach view"
+      ],
+      "satisfaction": [
+       "One clear prompt a day"
+      ],
+      "build": [
+       "Action per state"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Maya R.",
+      "segment": "Quantified-self early adopter",
+      "age": "34",
+      "location": "London",
+      "occupation": "Product lead",
+      "income": "£95k",
+      "quote": "I'll try any new metric once. I keep the ones I trust.",
+      "personality": [
+       "Sceptical",
+       "Early adopter"
+      ],
+      "goals": [
+       "Understand stress and focus"
+      ],
+      "dreams": "Never burn out again",
+      "skill": 5,
+      "skillLabel": "Owns Oura and Whoop",
+      "frustrations": [
+       "Unproven claims",
+       "Subscriptions"
+      ],
+      "channels": [
+       "Reddit",
+       "Podcasts"
+      ],
+      "features": [
+       "Published validation",
+       "Data export"
+      ],
+      "satisfaction": [
+       "Evidence she can read"
+      ],
+      "build": [
+       "Public 'can and can't measure' page"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Rohan G.",
+      "segment": "Status / gift buyer",
+      "age": "41",
+      "location": "Dubai",
+      "occupation": "Founder",
+      "income": "Very high",
+      "quote": "If Deepinder built it, I want one.",
+      "personality": [
+       "Founder-fan",
+       "Impulsive"
+      ],
+      "goals": [
+       "Be early"
+      ],
+      "dreams": "Peak performance at work",
+      "skill": 2,
+      "skillLabel": "Light user",
+      "frustrations": [
+       "Adhesive comfort",
+       "Waiting months"
+      ],
+      "channels": [
+       "X",
+       "WhatsApp groups"
+      ],
+      "features": [
+       "Design finishes",
+       "Simple daily summary"
+      ],
+      "satisfaction": [
+       "Looks good, easy to read"
+      ],
+      "build": [
+       "Weekly summary"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Temple workbook Phases 1-4 (Notion, Dec 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ }
+]
