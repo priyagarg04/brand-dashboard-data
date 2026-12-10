@@ -211,6 +211,7 @@ export const AMAZON_PM: any[] = [
       "name": "Prime subscriptions",
       "short": "Prime",
       "stage": "Maturity",
+      "t": 0.75,
       "note": "Subs $14.0B Q3 2026",
       "move": "Keep value visible; fix cancellation",
       "cls": "V"

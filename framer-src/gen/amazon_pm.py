@@ -31,7 +31,7 @@ PM=[
    {"name":"US online stores","short":"Stores","stage":"Maturity","note":"Low-margin core, NA margin 7.7% (Q3 2026)","move":"Defend trust and speed","cls":"V"},
    {"name":"Advertising","short":"Ads","stage":"Growth","note":"~$78B TTM, growth slowed to +11%","move":"Grow off-site, not on-search load","cls":"C"},
    {"name":"AWS","short":"AWS","stage":"Growth","t":0.3,"note":"+39%, 63% of op income","move":"Win AI workloads (Bedrock)","cls":"V"},
-   {"name":"Prime subscriptions","short":"Prime","stage":"Maturity","note":"Subs $14.0B Q3 2026","move":"Keep value visible; fix cancellation","cls":"V"},
+   {"name":"Prime subscriptions","short":"Prime","stage":"Maturity","t":0.75,"note":"Subs $14.0B Q3 2026","move":"Keep value visible; fix cancellation","cls":"V"},
    {"name":"Amazon Now (India quick commerce)","short":"Now","stage":"Introduction","note":"360 dark stores vs Blinkit 2,243","move":"Density in top cities","cls":"V"},
    {"name":"Rufus shopping assistant","short":"Rufus","stage":"Decline","note":"Retired 13 May 2026 → Alexa for Shopping","move":"Retired","cls":"V"}])]},
 {"id":"pm-upstream","group":"Product management","label":"Portfolio & Upstream Strategy","status":"ready",
