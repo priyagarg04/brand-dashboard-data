@@ -1,0 +1,1113 @@
+// Product-management lifecycle tabs for Sephora (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Sephora. Proto-personas and concepts are hypotheses from desk research until primary research is run.
+export const SEPHORA_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the lead recommendation, Sephora Match-to-Me: conceive, plan, develop, test, launch, deliver, retire. Then where each part of Sephora's portfolio sits on the product life cycle (introduction, growth, maturity, decline) and what to do about it.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Sephora Match-to-Me",
+    "sub": "Click a stage for activities, owners, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Turn the core customer problem into a product concept. Problem: “I can't tell which product will suit my skin, my shade and my routine before I buy”. Concept: Match-to-Me: a shade and routine matcher that uses past purchases, Color iQ store scans and 14M reviews filtered by people like me, with an explained 'why this suits you'.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "80M+ Beauty Insider members, 14M reviews (company)",
+         "Shade and skin-type mismatch drives returns and hesitation"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "Explained shade and routine match across online, app and store"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey confirms 'will it suit me' is the top barrier online (n≥400)"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the opportunity, check portfolio fit and write the PRD and roadmap for Sephora Match-to-Me.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "E-commerce ~1/3 of sales (company); conversion and returns uplift modelled in Financial Model"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Strengthens Beauty Insider and omnichannel advice"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Shade data spec",
+         "Inclusive-shade test plan"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Uplift exceeds data and tooling cost"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "next",
+      "what": "Build the smallest version that proves the value, with a squad of 1 PM, 1 designer, 5 engineers, 1 data scientist and a beauty-advisor lead.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP scope",
+        "v": [
+         "Shade profile from Color iQ or selfie (opt-in)",
+         "Reviews filtered by skin type and tone",
+         "Routine builder (3 steps)",
+         "Explanation card"
+        ]
+       },
+       {
+        "k": "Not in MVP",
+        "v": "Generic beauty chatbot (ChatGPT app already exists, US)"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Shade match accuracy beats current finder across all skin tones"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "Prove it works for customers and for the P&L before scaling.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Tests",
+        "v": [
+         "Inclusive testing across Fitzpatrick types",
+         "A/B on foundation category",
+         "Privacy review for face data"
+        ]
+       },
+       {
+        "k": "Success",
+        "v": "Foundation returns -15%, conversion +5%"
+       },
+       {
+        "k": "Exit gate",
+        "v": "No accuracy gap across skin tones"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Go to market in stages, measured against a holdout.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Plan",
+        "v": [
+         "US app first",
+         "Stores via advisor tablets",
+         "UK, then other markets"
+        ]
+       },
+       {
+        "k": "Marketing",
+        "v": "Creator tutorials: 'my match, explained'"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Holdout lift held 8 weeks"
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run it as a live product: operations, support, iteration and growth.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Operate",
+        "v": [
+         "Shade data updates per new launch",
+         "Advisor training",
+         "Model fairness audits"
+        ]
+       },
+       {
+        "k": "Grow",
+        "v": "Skincare routines, fragrance finder"
+       },
+       {
+        "k": "Metrics",
+        "v": "Returns, conversion, basket size, member NPS"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Decide what to sunset so the portfolio stays focused, and how to exit cleanly.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Candidates",
+        "v": [
+         "Older virtual try-on tools replaced by Match-to-Me",
+         "Low-performing private-label SKUs",
+         "Partnerships that dilute the brand"
+        ]
+       },
+       {
+        "k": "Precedent",
+        "v": "Sephora ended its JCPenney shop-in-shops in 2023 and moved to Kohl's (reported)"
+       },
+       {
+        "k": "Exit plan",
+        "v": "Migrate users, notify members, keep saved shades"
+       }
+      ]
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Sephora portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "Sephora stores (~3,400)",
+      "short": "Stores",
+      "stage": "Maturity",
+      "note": "Core experience",
+      "move": "Advisors use Match-to-Me",
+      "cls": "V"
+     },
+     {
+      "name": "Beauty Insider loyalty",
+      "short": "Loyalty",
+      "stage": "Maturity",
+      "t": 0.65,
+      "note": "80M+ members",
+      "move": "Personalise rewards",
+      "cls": "V"
+     },
+     {
+      "name": "App and e-commerce",
+      "short": "Online",
+      "stage": "Growth",
+      "note": "~1/3 of sales",
+      "move": "Lead with matching",
+      "cls": "C"
+     },
+     {
+      "name": "Sephora at Kohl's (US)",
+      "short": "Kohl's",
+      "stage": "Growth",
+      "t": 0.36,
+      "note": "Shop-in-shops",
+      "move": "Measure incrementality",
+      "cls": "C"
+     },
+     {
+      "name": "ChatGPT app and AI shopping",
+      "short": "AI",
+      "stage": "Introduction",
+      "note": "US, Mar 2026",
+      "move": "Feed it explained matches",
+      "cls": "V"
+     },
+     {
+      "name": "Sephora at JCPenney",
+      "short": "JCPenney",
+      "stage": "Decline",
+      "t": 0.95,
+      "note": "Ended 2023",
+      "move": "Retired",
+      "cls": "C"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Upstream product management: vision and value alignment, portfolio fit, new product concepts aimed at profit, and the strategic call on what to build and what not to build.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Vision and value alignment",
+    "cls": "C",
+    "quote": "We Belong to Something Beautiful: inclusive beauty for everyone.",
+    "items": [
+     {
+      "head": "Inclusion:",
+      "body": "products and tools must work for every skin tone.",
+      "cls": "C"
+     },
+     {
+      "head": "Financial proxy:",
+      "body": "LVMH Selective Retailing FY25 €18.35B (+4% organic), profit €1.78B; Sephora not disclosed separately.",
+      "cls": "V"
+     },
+     {
+      "head": "Test for every concept:",
+      "body": "does it help a client choose with confidence?",
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora purpose statement (sephora.com/about)",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio map and fit",
+    "cls": "C",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Line"
+     },
+     {
+      "key": "role",
+      "label": "Role in portfolio"
+     },
+     {
+      "key": "signal",
+      "label": "Latest signal"
+     },
+     {
+      "key": "fit",
+      "label": "Vision fit"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Prestige brands (third-party)",
+      "role": "Traffic",
+      "signal": "Core",
+      "fit": "High"
+     },
+     {
+      "label": "Sephora Collection",
+      "role": "Margin",
+      "signal": "Steady",
+      "fit": "Medium"
+     },
+     {
+      "label": "Beauty Insider",
+      "role": "Loyalty",
+      "signal": "80M+ members",
+      "fit": "High"
+     },
+     {
+      "label": "Services (makeovers, skincare)",
+      "role": "Experience",
+      "signal": "Store-led",
+      "fit": "High"
+     },
+     {
+      "label": "India (with Reliance)",
+      "role": "Growth market",
+      "signal": "Reliance also owns Tira",
+      "fit": "Medium"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "New product concepts to grow profit",
+    "sub": "Each concept states the profit lever, the evidence and the risk",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Match-to-Me",
+      "tag": "Lead concept · conversion",
+      "body": "Explained shade and routine match.",
+      "bullets": [
+       "Profit lever: conversion up, returns down",
+       "Evidence: core desk problem",
+       "Risk: bias across tones"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Refill and replenish",
+      "tag": "Retention",
+      "body": "Reminders when products run out.",
+      "bullets": [
+       "Profit lever: repeat purchase",
+       "Risk: annoyance"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Paid premium membership",
+      "tag": "Loyalty",
+      "body": "Fee-based tier with free shipping and services.",
+      "bullets": [
+       "Profit lever: fee revenue",
+       "Risk: alienating free members"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Brand incubator data",
+      "tag": "B2B",
+      "body": "Sell anonymised trend insights to emerging brands.",
+      "bullets": [
+       "Profit lever: insight fees",
+       "Risk: privacy"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Strategic decisions: what to build and what not to",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "Build: Match-to-Me",
+      "tag": "Build now",
+      "status": "now",
+      "body": "Biggest barrier to buying online.",
+      "cls": "H"
+     },
+     {
+      "head": "Build next: replenish",
+      "tag": "Next",
+      "status": "next",
+      "body": "Uses the same profile.",
+      "cls": "H"
+     },
+     {
+      "head": "Don't build: another generic chatbot",
+      "tag": "Do not build",
+      "status": "later",
+      "body": "ChatGPT app already covers general questions.",
+      "cls": "V"
+     },
+     {
+      "head": "AI decision gate",
+      "tag": "Where AI helps",
+      "status": "later",
+      "body": "Shade matching and review filtering justify AI; replenish reminders are conventional.",
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "Downstream product management after development: marketing, sales and channels, delivery to customers, post-launch operations, and the playbook for each life-cycle phase (growth, maturity, decline).",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market, sales and delivery",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "body": "'Your match, explained.'",
+      "cls": "H"
+     },
+     {
+      "head": "Marketing",
+      "bullets": [
+       "Creators across skin tones",
+       "Beauty Insider emails",
+       "SEO: 'foundation shade for olive skin'"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Sales channels",
+      "bullets": [
+       "App and web",
+       "Stores",
+       "Kohl's"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Pricing",
+      "body": "Free for members.",
+      "cls": "H"
+     },
+     {
+      "head": "Delivery",
+      "body": "Samples with orders for top matches.",
+      "cls": "H"
+     },
+     {
+      "head": "Post-launch operations",
+      "bullets": [
+       "Shade data per launch",
+       "Advisor training",
+       "Fairness audits"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Life-cycle playbooks: growth, maturity, decline",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Growth",
+      "tag": "Online, Kohl's",
+      "status": "now",
+      "bullets": [
+       "Matching",
+       "More markets"
+      ],
+      "metric": "Online conversion",
+      "cls": "H"
+     },
+     {
+      "head": "Maturity",
+      "tag": "Stores, loyalty",
+      "status": "next",
+      "bullets": [
+       "Services",
+       "Personal rewards"
+      ],
+      "metric": "Visit frequency",
+      "cls": "H"
+     },
+     {
+      "head": "Decline",
+      "tag": "Old tools, weak SKUs",
+      "status": "later",
+      "bullets": [
+       "Sunset",
+       "Migrate"
+      ],
+      "metric": "Cost to serve",
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Post-launch operating rhythm",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Cadence"
+     },
+     {
+      "key": "what",
+      "label": "What is reviewed"
+     },
+     {
+      "key": "who",
+      "label": "Who"
+     },
+     {
+      "key": "out",
+      "label": "Output"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Daily",
+      "what": "Match errors, returns",
+      "who": "PM + data",
+      "out": "Fixes"
+     },
+     {
+      "label": "Weekly",
+      "what": "Conversion vs holdout",
+      "who": "Squad",
+      "out": "Experiments"
+     },
+     {
+      "label": "Monthly",
+      "what": "Reviews, competitor tools",
+      "who": "Product lead",
+      "out": "Roadmap"
+     },
+     {
+      "label": "Quarterly",
+      "what": "P&L, retire list",
+      "who": "Leadership",
+      "out": "Invest / hold / retire"
+     }
+    ],
+    "source": "Proposed operating model (analyst)",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "Product management covers products used inside Sephora (HRIS, CRM, ERP and other internal tools) as well as the goods and digital services sold to customers. Internal-system notes are hypotheses unless tagged verified: companies rarely disclose their internal stack.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products: HRIS, CRM, ERP",
+    "sub": "Where internal tooling would lift profit or speed",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "HRIS",
+      "tag": "Beauty advisors",
+      "body": "Thousands of store advisors need product training.",
+      "bullets": [
+       "Opportunity: training linked to Match-to-Me",
+       "Measure: advisor certification"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "CRM: Beauty Insider",
+      "tag": "Loyalty",
+      "body": "80M+ members.",
+      "bullets": [
+       "Opportunity: shade and routine in member profile",
+       "Measure: repeat rate"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "ERP and inventory",
+      "tag": "Merchandising",
+      "body": "Shade-level stock matters.",
+      "bullets": [
+       "Opportunity: shade-level demand forecasting",
+       "Measure: stock-outs"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Reviews platform",
+      "tag": "Internal product",
+      "body": "14M reviews are an asset.",
+      "bullets": [
+       "Opportunity: filter by skin type and tone",
+       "Measure: review use before purchase"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products: tangible goods and digital services",
+    "cls": "C",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Tangible goods",
+      "tag": "Beauty products",
+      "bullets": [
+       "Makeup, skincare, fragrance, hair",
+       "Sephora Collection"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "Digital services",
+      "tag": "App",
+      "bullets": [
+       "App and web",
+       "Virtual try-on",
+       "ChatGPT app (US)"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "In-store services",
+      "tag": "Experience",
+      "bullets": [
+       "Makeovers",
+       "Color iQ shade scan",
+       "Skincare consultations"
+      ],
+      "cls": "V"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "Product planning starts with the customer: what they need, what the market already offers, and where the gap is. Below are the desk-research findings so far and the primary research plan (surveys, focus groups, interviews, behavioural data). Primary research has not been run yet.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "What customers are telling us (desk research)",
+    "cls": "V",
+    "quote": "I've bought three foundations this year. None matched.",
+    "items": [
+     {
+      "head": "Scale:",
+      "body": "80M+ members, 14M reviews.",
+      "cls": "V"
+     },
+     {
+      "head": "Barrier:",
+      "body": "shade and skin-type uncertainty online.",
+      "cls": "C"
+     },
+     {
+      "head": "India:",
+      "body": "competition from Nykaa (313 stores) and Reliance's own Tira.",
+      "cls": "V"
+     },
+     {
+      "head": "Opportunity:",
+      "body": "explained matching across channels.",
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Customer needs vs market availability",
+    "sub": "Where the need is unmet is where the product opportunity is",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Customer need"
+     },
+     {
+      "key": "today",
+      "label": "Who serves it today"
+     },
+     {
+      "key": "gap",
+      "label": "Gap"
+     },
+     {
+      "key": "opp",
+      "label": "Product response"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Find my exact shade",
+      "today": "Store Color iQ, shade finders",
+      "gap": "Not portable, not explained",
+      "opp": "Match-to-Me"
+     },
+     {
+      "label": "Reviews from people like me",
+      "today": "Star ratings",
+      "gap": "Hard to filter",
+      "opp": "Filtered reviews"
+     },
+     {
+      "label": "A routine that works",
+      "today": "Advisors, creators",
+      "gap": "Inconsistent",
+      "opp": "Routine builder"
+     },
+     {
+      "label": "Never run out",
+      "today": "Reorder manually",
+      "gap": "Friction",
+      "opp": "Replenish"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Primary research plan",
+    "sub": "Ready to run; results will replace hypotheses in this dashboard",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Survey",
+      "tag": "n ≥ 400 members",
+      "body": "Email.",
+      "bullets": [
+       "Returns reasons",
+       "Trust in shade tools"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Focus groups",
+      "tag": "4 × 6",
+      "body": "Across skin tones and ages.",
+      "cls": "H"
+     },
+     {
+      "head": "Interviews",
+      "tag": "12",
+      "body": "Members who returned foundation.",
+      "cls": "H"
+     },
+     {
+      "head": "Store observation",
+      "tag": "6 stores",
+      "body": "How advisors match shades.",
+      "cls": "H"
+     },
+     {
+      "head": "Review mining",
+      "tag": "Public",
+      "body": "'Too orange / too light' mentions.",
+      "cls": "C"
+     }
+    ],
+    "source": "Research plan (analyst); method guidance per Phase 4 kit",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "The one-page product brief for Sephora Match-to-Me: what it is, why it matters, for whom, how and when it launches, and what still needs improving. Then the risk register and the competitor signals we monitor.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Product brief: Sephora Match-to-Me",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "What it is",
+      "body": "An explained shade and routine matcher across app, web and stores.",
+      "cls": "H"
+     },
+     {
+      "head": "Why it matters",
+      "body": "Uncertainty blocks online sales and drives returns.",
+      "cls": "H"
+     },
+     {
+      "head": "For whom",
+      "body": "Jasmine, Aisha, Claire.",
+      "cls": "H"
+     },
+     {
+      "head": "How it launches",
+      "body": "US app, stores, then UK and more.",
+      "cls": "H"
+     },
+     {
+      "head": "When",
+      "body": "Research Q1 2027, MVP Q2, test Q3, launch Q4 2027 (proposed).",
+      "cls": "H"
+     },
+     {
+      "head": "Improvements needed",
+      "body": "Shade data from brands, inclusive testing, face-data consent.",
+      "cls": "H"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "table",
+    "span": 2,
+    "title": "Risk register",
+    "cls": "H",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Bias across skin tones",
+      "l": "Medium",
+      "i": "High",
+      "m": "Inclusive testing gate"
+     },
+     {
+      "label": "Face-data privacy",
+      "l": "Medium",
+      "i": "High",
+      "m": "On-device, opt-in"
+     },
+     {
+      "label": "Brands won't share shade data",
+      "l": "Medium",
+      "i": "Medium",
+      "m": "Sephora's own scans"
+     },
+     {
+      "label": "Ulta and Amazon match tools",
+      "l": "High",
+      "i": "Medium",
+      "m": "Use member data scale"
+     }
+    ],
+    "source": "Analyst assessment",
+    "updated": "6 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Competition monitoring",
+    "sub": "What we watch, and what would change the plan",
+    "cls": "C",
+    "min": 220,
+    "cards": [
+     {
+      "head": "Ulta Beauty",
+      "tag": "Monthly",
+      "body": "Loyalty and AI tools (US).",
+      "cls": "C"
+     },
+     {
+      "head": "Amazon Beauty",
+      "tag": "Quarterly",
+      "body": "Virtual try-on.",
+      "cls": "C"
+     },
+     {
+      "head": "Nykaa, Tira",
+      "tag": "Monthly",
+      "body": "India omnichannel.",
+      "cls": "C"
+     },
+     {
+      "head": "Brand DTC sites",
+      "tag": "Quarterly",
+      "body": "Shade finders by brands.",
+      "cls": "C"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Detailed proto-personas: characteristics, personality, goals, dreams, skill level, the features they consider important and how they judge satisfaction. Built from desk research (reviews, surveys by third parties, company disclosures); validate with the primary research plan before using them for big bets.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Sephora personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Jasmine Lee",
+      "segment": "Makeup enthusiast",
+      "age": "24",
+      "location": "Los Angeles",
+      "occupation": "Content creator",
+      "income": "$55K",
+      "quote": "I want new launches, but I need to know they'll suit me.",
+      "personality": [
+       "Trend-led",
+       "Social",
+       "Experimental"
+      ],
+      "goals": [
+       "Try new launches"
+      ],
+      "dreams": "Launch her own brand",
+      "skill": 5,
+      "skillLabel": "Expert",
+      "frustrations": [
+       "Shade mismatch online"
+      ],
+      "channels": [
+       "TikTok",
+       "Sephora app"
+      ],
+      "features": [
+       "Shade match",
+       "Reviews by tone"
+      ],
+      "satisfaction": [
+       "Perfect match first time"
+      ],
+      "build": [
+       "Match-to-Me"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Aisha Khan",
+      "segment": "Skincare-first",
+      "age": "33",
+      "location": "London",
+      "occupation": "Lawyer",
+      "income": "£75K",
+      "quote": "I don't have time to research ten serums.",
+      "personality": [
+       "Efficient",
+       "Ingredient-aware",
+       "Loyal"
+      ],
+      "goals": [
+       "Simple routine that works"
+      ],
+      "dreams": "Clear skin without fuss",
+      "skill": 3,
+      "skillLabel": "Intermediate",
+      "frustrations": [
+       "Overwhelming choice"
+      ],
+      "channels": [
+       "Instagram",
+       "Email"
+      ],
+      "features": [
+       "Routine builder",
+       "Replenish"
+      ],
+      "satisfaction": [
+       "Skin improves in 6 weeks"
+      ],
+      "build": [
+       "Routine builder"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Claire Dubois",
+      "segment": "Mature, value-seeking",
+      "age": "51",
+      "location": "Lyon, France",
+      "occupation": "Pharmacist",
+      "income": "€48K",
+      "quote": "My skin changed. The products I used don't work any more.",
+      "personality": [
+       "Practical",
+       "Sceptical of hype"
+      ],
+      "goals": [
+       "Products for mature skin"
+      ],
+      "dreams": "Feel confident without heavy makeup",
+      "skill": 2,
+      "skillLabel": "Basic",
+      "frustrations": [
+       "Marketing aimed at young people"
+      ],
+      "channels": [
+       "Stores",
+       "Email"
+      ],
+      "features": [
+       "Advisor-backed match",
+       "Filtered reviews"
+      ],
+      "satisfaction": [
+       "Honest advice"
+      ],
+      "build": [
+       "Store advisor tablet"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Sephora workbook Phases 1-4 (Notion, Dec 2026): LVMH 2025 annual results and Q3 2026 revenue release (Selective Retailing as proxy), Sephora corporate site, press",
+    "updated": "6 Dec 2026"
+   }
+  ]
+ }
+]
