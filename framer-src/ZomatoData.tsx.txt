@@ -1,0 +1,655 @@
+// Zomato base dashboard data (generated). V verified, C calculated, S simulated, H hypothesis, O opinion.
+export const ZOMATO: any = {
+ "name": "Zomato",
+ "focus": "Food delivery inside Eternal Ltd (with Blinkit, District and Hyperpure)",
+ "accent": "#E23744",
+ "liveSlug": "zomato",
+ "theme": {
+  "fontImport": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap",
+  "headFont": "'Poppins', system-ui, sans-serif",
+  "bodyFont": "'Poppins', system-ui, sans-serif",
+  "colors": {
+   "cream": "#FFF5F6",
+   "paper": "#FFFFFF",
+   "sand": "#F8E1E4",
+   "forest": "#1C1C1C",
+   "deep": "#111111",
+   "terra": "#E23744",
+   "terraL": "#F59AA3",
+   "sage": "#5E5E5E",
+   "rule": "#EEDADD",
+   "calc": "#7A4A50",
+   "faint": "#FDECEE",
+   "heatRgb": "226,55,68",
+   "side": "#1C1C1C"
+  },
+  "palette": [
+   "#E23744",
+   "#1C1C1C",
+   "#F8C51C",
+   "#257E3E",
+   "#F59AA3",
+   "#8C8C8C",
+   "#7A4A50",
+   "#2B6CB0"
+  ],
+  "wordmark": {
+   "text": "zomato",
+   "font": "'Poppins', system-ui, sans-serif",
+   "weight": 800,
+   "italic": true,
+   "upper": false,
+   "tracking": "-0.02em",
+   "sideColor": "#E23744",
+   "bg": "#E23744",
+   "color": "#FFFFFF",
+   "size": 46
+  },
+  "tagline": "India's food delivery leader, inside a quick-commerce company",
+  "sideAccent": "#E23744",
+  "swatches": [
+   {
+    "name": "Zomato Red",
+    "hex": "#E23744"
+   },
+   {
+    "name": "Ink",
+    "hex": "#1C1C1C"
+   },
+   {
+    "name": "Rating Green",
+    "hex": "#257E3E"
+   },
+   {
+    "name": "Gold Yellow",
+    "hex": "#F8C51C"
+   },
+   {
+    "name": "Blush",
+    "hex": "#FDECEE"
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF"
+   }
+  ],
+  "type": [
+   {
+    "role": "Headlines",
+    "css": "'Poppins', system-ui, sans-serif",
+    "weight": 800,
+    "size": 30,
+    "sample": "Better food for more people",
+    "note": "Poppins is a free stand-in; Zomato's own typefaces are not used here."
+   },
+   {
+    "role": "Body",
+    "css": "'Poppins', system-ui, sans-serif",
+    "weight": 400,
+    "size": 16,
+    "sample": "Order now · 30 min · ₹14.90 platform fee",
+    "note": "Same family for UI text."
+   }
+  ],
+  "identity": [
+   "Logo: lowercase italic 'zomato' wordmark, usually white on red or red on white.",
+   "Colour: red-led, with green rating badges and gold for the Gold programme.",
+   "Voice: witty, meme-aware push notifications and social posts.",
+   "Hex values are approximations from Zomato's public app and site, not official specifications."
+  ]
+ },
+ "asOf": "10 Dec 2026",
+ "entities": [
+  "Zomato",
+  "Eternal Ltd",
+  "Blinkit",
+  "District",
+  "Hyperpure",
+  "Swiggy",
+  "Ownly",
+  "Rapido",
+  "ONDC"
+ ],
+ "disclosure": "Independent case study by Priya Garg. Not affiliated with, endorsed by or based on confidential information from Zomato or Eternal Ltd. Figures marked Verified come from public sources named under each chart. No AI backend is connected to this dashboard; nothing here is AI-generated at runtime.",
+ "tabs": [
+  {
+   "id": "overview",
+   "label": "Executive Overview",
+   "status": "ready",
+   "intro": "Zomato is India's food delivery leader and now the smaller half of Eternal Ltd: Blinkit's order value is 1.83x food's. Food is profitable (5.5% adjusted EBITDA margin on order value) and growing 21.5%, but its growth now leans on fees and frequency. Phases 1-4 point to one customer problem: post-order trust.",
+   "blocks": [
+    {
+     "type": "brandkit",
+     "span": 2,
+     "title": "Brand kit",
+     "sub": "Colours and type approximated from public brand touchpoints",
+     "cls": "C",
+     "source": "Public website and app (Dec 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Food NOV (Q2 FY27)",
+       "cls": "V",
+       "value": "₹11,445 Cr",
+       "note": "+21.5% YoY",
+       "source": "Eternal Q2 FY27 shareholder letter (NSE filing, 21 Oct 2026)",
+       "tone": "good"
+      },
+      {
+       "label": "Food adj. EBITDA",
+       "cls": "V",
+       "value": "₹627 Cr",
+       "note": "5.5% of NOV",
+       "source": "Eternal Q2 FY27 shareholder letter (NSE filing, 21 Oct 2026)",
+       "tone": "good"
+      },
+      {
+       "label": "Monthly transacting customers",
+       "cls": "V",
+       "value": "28.0M",
+       "note": "+16% YoY (food)",
+       "source": "Eternal Q2 FY27 shareholder letter (NSE filing, 21 Oct 2026)",
+       "tone": "good"
+      },
+      {
+       "label": "Blinkit NOV",
+       "cls": "V",
+       "value": "₹20,940 Cr",
+       "note": "1.83x food, +79.3%",
+       "source": "Eternal Q2 FY27 shareholder letter (NSE filing, 21 Oct 2026)"
+      },
+      {
+       "label": "Group PAT (Q2 FY27)",
+       "cls": "V",
+       "value": "₹125 Cr",
+       "note": "vs consensus ₹271 Cr",
+       "source": "Finology (22 Oct 2026)",
+       "tone": "bad"
+      },
+      {
+       "label": "Platform fee",
+       "cls": "V",
+       "value": "₹14.90",
+       "note": "from ₹3 in 2023 (Mar 2026)",
+       "source": "Business Today (20 Mar 2026)"
+      },
+      {
+       "label": "Food revenue share vs Swiggy",
+       "cls": "C",
+       "value": "61.6%",
+       "note": "Q1 FY27 revenue, two players only",
+       "source": "Calculated from company filings"
+      },
+      {
+       "label": "NOV per MTC per quarter",
+       "cls": "C",
+       "value": "₹4,088",
+       "note": "≈ ₹1,362 a month",
+       "source": "Calculated from shareholder letter"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Key findings (Phases 1-4)",
+     "cls": "V",
+     "quote": "I don't know the real total until checkout, and if the food arrives wrong, getting it fixed is a fight.",
+     "items": [
+      {
+       "head": "Food is the cash engine:",
+       "body": "₹627 Cr adjusted EBITDA in Q2 FY27 funds Blinkit's expansion (2,751 stores).",
+       "cls": "V"
+      },
+      {
+       "head": "Fees are doing the work:",
+       "body": "the platform fee went from ₹3 to ₹14.90; 55% of users think app prices are above menu prices (LocalCircles).",
+       "cls": "V"
+      },
+      {
+       "head": "Quality after the order:",
+       "body": "56% of surveyed users received damaged or poor food; issues split packaging 27%, quality 25%, temperature 25%.",
+       "cls": "V"
+      },
+      {
+       "head": "New pressure:",
+       "body": "restaurant-owned and zero-commission apps (Ownly ~20k restaurants in Bengaluru) and Rapido's entry target restaurants' commission pain.",
+       "cls": "V"
+      },
+      {
+       "head": "Core problem:",
+       "body": "post-order trust (real total price, food arriving right, support that fixes it). Swiggy's case study led on discovery instead.",
+       "cls": "H"
+      }
+     ],
+     "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Executive recommendation",
+     "cls": "H",
+     "items": [
+      {
+       "head": "Protect food's margin with trust, not more fees:",
+       "body": "show the all-in price on the menu and make 'arrives right or fixed in minutes' a visible promise.",
+       "cls": "H"
+      },
+      {
+       "head": "Use AI only where it helps:",
+       "body": "photo-based refunds for damaged or wrong orders, and packaging feedback to restaurants.",
+       "cls": "H"
+      },
+      {
+       "head": "Next step:",
+       "body": "run the primary research plan (survey n≥400, 12 interviews) before Phase 5 picks a product.",
+       "cls": "H"
+      }
+     ],
+     "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "label": "Market Intelligence",
+   "status": "ready",
+   "intro": "India's food services market is about $90B and moving online slowly. Zomato and Swiggy split delivery between them, while Blinkit has already passed food inside Eternal.",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "India food services market (US$ B)",
+     "cls": "V",
+     "unit": "$ B",
+     "rows": [
+      {
+       "label": "2025",
+       "value": 90
+      },
+      {
+       "label": "2030E",
+       "value": 150
+      }
+     ],
+     "source": "Redseer via Business Today (4 Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Online share of food services (%)",
+     "cls": "V",
+     "unit": "%",
+     "rows": [
+      {
+       "label": "2025",
+       "value": 11
+      },
+      {
+       "label": "2030E",
+       "value": 18
+      }
+     ],
+     "source": "Redseer via Business Today (4 Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Online food delivery SAM (US$ B)",
+     "cls": "C",
+     "unit": "$ B",
+     "rows": [
+      {
+       "label": "2025",
+       "value": 9.9
+      },
+      {
+       "label": "2030E",
+       "value": 27
+      }
+     ],
+     "source": "Calculated: market size × online share",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Eternal Q2 FY27 order value by business (₹ Cr)",
+     "cls": "V",
+     "unit": "₹ Cr",
+     "rows": [
+      {
+       "label": "Blinkit",
+       "value": 20940
+      },
+      {
+       "label": "Food delivery",
+       "value": 11445
+      },
+      {
+       "label": "District",
+       "value": 3259
+      }
+     ],
+     "source": "Eternal Q2 FY27 shareholder letter (NSE filing, 21 Oct 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Eternal Q2 FY27 adjusted EBITDA by segment (₹ Cr)",
+     "cls": "V",
+     "unit": "₹ Cr",
+     "rows": [
+      {
+       "label": "Food delivery",
+       "value": 627
+      },
+      {
+       "label": "Blinkit",
+       "value": 184
+      },
+      {
+       "label": "Hyperpure",
+       "value": 10
+      },
+      {
+       "label": "District",
+       "value": -64
+      },
+      {
+       "label": "Others",
+       "value": -91
+      }
+     ],
+     "source": "Finology (22 Oct 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Food delivery revenue, Q1 FY27 (₹ Cr)",
+     "cls": "V",
+     "unit": "₹ Cr",
+     "rows": [
+      {
+       "label": "Zomato",
+       "value": 3537
+      },
+      {
+       "label": "Swiggy",
+       "value": 2208
+      }
+     ],
+     "source": "Company filings Q1 FY27",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Platform fee per order (₹)",
+     "cls": "V",
+     "unit": "₹",
+     "rows": [
+      {
+       "label": "Zomato 2023",
+       "value": 3
+      },
+      {
+       "label": "Zomato Mar 2026",
+       "value": 14.9
+      },
+      {
+       "label": "Swiggy 2026",
+       "value": 17.58
+      }
+     ],
+     "source": "Business Today (20 Mar 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "Competitive landscape",
+     "cls": "C",
+     "items": [
+      {
+       "head": "Swiggy:",
+       "body": "the only scaled rival in food; behind on revenue and margin, leads with Instamart in quick commerce.",
+       "cls": "V"
+      },
+      {
+       "head": "Restaurant-owned apps:",
+       "body": "Ownly (~20k restaurants, ~50k orders a day in Bengaluru) and ONDC-based apps pitch zero commission.",
+       "cls": "V"
+      },
+      {
+       "head": "Rapido and new entrants:",
+       "body": "testing food delivery with lower commissions (Inc42, Oct 2026).",
+       "cls": "V"
+      },
+      {
+       "head": "Blinkit cannibalisation:",
+       "body": "ready-to-eat and Bistro-style formats blur the line between food and quick commerce.",
+       "cls": "C"
+      },
+      {
+       "head": "Regulation:",
+       "body": "CCI scrutiny of platform practices and pressure on hidden fees.",
+       "cls": "C"
+      }
+     ],
+     "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "customer",
+   "label": "Customer & Trust",
+   "status": "ready",
+   "intro": "Desk research (no primary research run yet). Users like the choice and speed but distrust the final price and what happens when an order goes wrong.",
+   "blocks": [
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "label": "Use food delivery apps",
+       "cls": "V",
+       "value": "75%",
+       "note": "of surveyed urban households",
+       "source": "LocalCircles (6 Jan 2026)"
+      },
+      {
+       "label": "Think app prices > menu",
+       "cls": "V",
+       "value": "55%",
+       "note": "price trust gap",
+       "source": "LocalCircles (6 Jan 2026)",
+       "tone": "bad"
+      },
+      {
+       "label": "Want both prices shown",
+       "cls": "V",
+       "value": "87%",
+       "note": "app and restaurant price",
+       "source": "LocalCircles (6 Jan 2026)"
+      },
+      {
+       "label": "Got damaged or poor food",
+       "cls": "V",
+       "value": "56%",
+       "note": "in the past year",
+       "source": "LocalCircles (6 Jan 2026)",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "What went wrong with the food (% of issues)",
+     "cls": "V",
+     "unit": "%",
+     "rows": [
+      {
+       "label": "Packaging",
+       "value": 27
+      },
+      {
+       "label": "Quality",
+       "value": 25
+      },
+      {
+       "label": "Temperature",
+       "value": 25
+      }
+     ],
+     "source": "LocalCircles (6 Jan 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "bars",
+     "title": "Shoppers who got little benefit from discounts (%)",
+     "cls": "V",
+     "unit": "%",
+     "rows": [
+      {
+       "label": "Little or no benefit",
+       "value": 45
+      }
+     ],
+     "source": "LocalCircles (6 Jan 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "text",
+     "title": "What customers say (desk research)",
+     "cls": "C",
+     "quote": "I don't know the real total until checkout, and if the food arrives wrong, getting it fixed is a fight.",
+     "items": [
+      {
+       "head": "Price:",
+       "body": "fees (platform, packaging, small-order, rain) appear late; menu prices differ from the restaurant's.",
+       "cls": "V"
+      },
+      {
+       "head": "Arrival:",
+       "body": "spilled, cold or wrong items recur in app reviews and social complaints.",
+       "cls": "C"
+      },
+      {
+       "head": "Support:",
+       "body": "bot-first refunds feel arbitrary; users screenshot and escalate on X.",
+       "cls": "C"
+      },
+      {
+       "head": "Core problem:",
+       "body": "post-order trust: real total price, food arriving right, support that fixes it.",
+       "cls": "H"
+      }
+     ],
+     "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+     "updated": "10 Dec 2026"
+    },
+    {
+     "type": "table",
+     "title": "Customer segments (proto)",
+     "cls": "H",
+     "search": false,
+     "cols": [
+      {
+       "key": "label",
+       "label": "Segment"
+      },
+      {
+       "key": "need",
+       "label": "Main need"
+      },
+      {
+       "key": "pain",
+       "label": "Main pain"
+      },
+      {
+       "key": "lever",
+       "label": "Lever"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Metro weekday regulars",
+       "need": "Reliable lunch and dinner",
+       "pain": "Fees add up",
+       "lever": "Gold, all-in price"
+      },
+      {
+       "label": "Family weekend orderers",
+       "need": "Big orders that arrive right",
+       "pain": "Missing or spilled items",
+       "lever": "Arrives-right promise"
+      },
+      {
+       "label": "Students and first jobbers",
+       "need": "Value",
+       "pain": "Discounts that don't help",
+       "lever": "Honest deals"
+      },
+      {
+       "label": "Tier 2 newcomers",
+       "need": "Trust in the app",
+       "pain": "Refund uncertainty",
+       "lever": "Fast, visible fixes"
+      }
+     ],
+     "source": "Proto-segments from desk research (hypothesis)",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "autopsy",
+   "label": "Brand Autopsy",
+   "status": "ready",
+   "intro": "Priya's opinionated verdict, from the full Brand Autopsy in Notion.",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Verdict and hot takes",
+     "cls": "O",
+     "span": 2,
+     "quote": "7.4 / 10. Won food delivery, then made it the funding arm for Blinkit.",
+     "items": [
+      {
+       "head": "Moat:",
+       "body": "strong in food (4/5): restaurant network, delivery density and habit; weaker against zero-commission models.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "Zomato is now a quick-commerce company with a food app attached.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "the platform fee is the most profitable product Zomato has shipped.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "the next threat is restaurants leaving, not Swiggy.",
+       "cls": "O"
+      },
+      {
+       "head": "Hot take:",
+       "body": "trust after the order is worth more than speed before it.",
+       "cls": "O"
+      },
+      {
+       "head": "UAmore relevance:",
+       "body": "★★★★: a hidden total and a hard refund kill repeat purchase for any D2C brand.",
+       "cls": "O"
+      }
+     ],
+     "source": "Zomato Brand Autopsy (Notion, Dec 2026), hot takes HT106-HT110",
+     "updated": "10 Dec 2026"
+    }
+   ]
+  }
+ ]
+}

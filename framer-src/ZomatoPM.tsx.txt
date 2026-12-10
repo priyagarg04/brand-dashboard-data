@@ -1,0 +1,1036 @@
+// Product-management lifecycle tabs for Zomato (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Zomato or Eternal Ltd. Proto-personas and the working concept are hypotheses from desk research until primary research and Phase 5 are run.
+export const ZOMATO_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the working concept Order Right (concept hypothesis, not a Phase 5 proposal): conceive, plan, develop, test, launch, deliver, retire. Then where each part of Eternal's portfolio sits on the product life cycle.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Order Right (hypothesis)",
+    "sub": "Click a stage for activities, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Problem: “I don't know the real total, and if food arrives wrong, fixing it is a fight”. Working concept: Order Right, an all-in price on the menu plus a promise that a wrong, spilled or cold order is fixed or refunded within minutes from a photo. Mostly non-AI (pricing display, refund policy); AI checks the photo and routes the claim.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "LocalCircles: 55% see higher app prices",
+         "56% got damaged or poor food"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "All-in price + arrives-right promise"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey: price surprise or bad-order fear is a top-3 reason to order less (n≥400)"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the opportunity, check portfolio fit, write the PRD. Phase 5-7 work, not started.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "Frequency gain × 28.0M MTC vs refund cost (to be calculated in Phase 5)"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Protects food's margin, Eternal's cash engine"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Refund policy and cost model",
+         "Restaurant packaging scorecard"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Frequency and retention gain beats refund cost"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "later",
+      "what": "Build the smallest version that proves value.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP",
+        "v": [
+         "All-in price on menu in one city",
+         "Photo claim with instant decision under ₹300"
+        ]
+       },
+       {
+        "k": "AI scope",
+        "v": "Image check for spill or wrong item; human review above threshold"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Claim decision in under 2 minutes for 90% of claims"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "A/B test in two cities.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Metrics",
+        "v": [
+         "Order frequency per MTC",
+         "Refund cost per order",
+         "Complaint rate",
+         "CSAT after a claim"
+        ]
+       },
+       {
+        "k": "Guardrails",
+        "v": "Fraud rate under 1% of claims"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Statistically significant frequency lift"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Roll out with a clear promise in the app and in marketing.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Moment",
+        "v": "Before IPL season ordering peaks"
+       },
+       {
+        "k": "Channels",
+        "v": [
+         "Menu badge",
+         "Push",
+         "Order tracking screen"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run and improve.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Ops",
+        "v": [
+         "Restaurant packaging scores",
+         "Refund cost charged back to repeat offenders"
+        ]
+       },
+       {
+        "k": "Review",
+        "v": "Monthly trust dashboard"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Decide what to sunset so the app stays focused.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Candidates",
+        "v": [
+         "Fee lines merged into one all-in price",
+         "Low-use add-on programmes"
+        ]
+       },
+       {
+        "k": "Criteria",
+        "v": "Low use and loss-making"
+       }
+      ]
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Eternal portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "Food delivery",
+      "short": "Food",
+      "stage": "Maturity",
+      "note": "NOV +21.5%, 5.5% margin",
+      "move": "Defend with trust",
+      "cls": "C"
+     },
+     {
+      "name": "Blinkit",
+      "short": "Blinkit",
+      "stage": "Growth",
+      "note": "NOV +79.3%, 2,751 stores",
+      "move": "Scale to profit",
+      "cls": "V"
+     },
+     {
+      "name": "District (going out)",
+      "short": "District",
+      "stage": "Introduction",
+      "note": "EBITDA −₹64 Cr",
+      "move": "Prove unit economics",
+      "cls": "V"
+     },
+     {
+      "name": "Hyperpure (B2B supplies)",
+      "short": "Hyperpure",
+      "stage": "Maturity",
+      "t": 0.3,
+      "note": "Revenue ₹1,154 Cr",
+      "move": "Serve restaurants, low margin",
+      "cls": "V"
+     },
+     {
+      "name": "Zomato Gold",
+      "short": "Gold",
+      "stage": "Growth",
+      "t": 0.7,
+      "note": "Loyalty, frequency",
+      "move": "Tie to the promise",
+      "cls": "H"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Vision, portfolio fit and the strategic choices that frame Phase 5.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Vision and value alignment",
+    "cls": "V",
+    "quote": "Speed won the first decade. Trust decides the next one.",
+    "items": [
+     {
+      "head": "Mission:",
+      "body": "“Better food for more people” (Zomato).",
+      "cls": "V"
+     },
+     {
+      "head": "Group:",
+      "body": "Eternal funds Blinkit's growth from food's profit.",
+      "cls": "V"
+     },
+     {
+      "head": "Trust:",
+      "body": "every product decision should make the total price and the outcome predictable.",
+      "cls": "H"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio map and fit",
+    "cls": "C",
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Line"
+     },
+     {
+      "key": "role",
+      "label": "Role"
+     },
+     {
+      "key": "signal",
+      "label": "Latest signal"
+     },
+     {
+      "key": "fit",
+      "label": "Fit"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Food delivery",
+      "role": "Cash engine",
+      "signal": "₹627 Cr EBITDA",
+      "fit": "High"
+     },
+     {
+      "label": "Blinkit",
+      "role": "Growth engine",
+      "signal": "1.83x food NOV",
+      "fit": "High"
+     },
+     {
+      "label": "District",
+      "role": "Bet",
+      "signal": "Loss-making",
+      "fit": "Medium"
+     },
+     {
+      "label": "Hyperpure",
+      "role": "Restaurant supply",
+      "signal": "Small EBITDA",
+      "fit": "Medium"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Concept directions",
+    "cls": "H",
+    "sub": "Each states the lever, the evidence and the risk; selection happens in Phase 5",
+    "cards": [
+     {
+      "head": "Order Right",
+      "body": "All-in price plus arrives-right or fixed promise.",
+      "cls": "H",
+      "tag": "Working concept · trust",
+      "bullets": [
+       "Lever: frequency and retention",
+       "Evidence: LocalCircles price and quality data",
+       "Risk: refund cost and fraud"
+      ]
+     },
+     {
+      "head": "Packaging scorecard",
+      "body": "Rate restaurants on spill and temperature; nudge better packaging.",
+      "cls": "H",
+      "tag": "Quality",
+      "bullets": [
+       "Lever: fewer bad orders",
+       "Evidence: 27% of issues are packaging",
+       "Risk: restaurant pushback"
+      ]
+     },
+     {
+      "head": "Restaurant retention kit",
+      "body": "Lower effective commission for top-rated partners.",
+      "cls": "H",
+      "tag": "Supply defence",
+      "bullets": [
+       "Lever: keep restaurants from Ownly/ONDC",
+       "Evidence: Ownly ~20k restaurants",
+       "Risk: take rate"
+      ]
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Strategic choices: what to build and what not to",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "Build: all-in price",
+      "body": "Mostly a display and policy change.",
+      "cls": "H",
+      "tag": "Build now",
+      "status": "now"
+     },
+     {
+      "head": "Fix: refund flow",
+      "body": "Photo claim, instant decision for small amounts.",
+      "cls": "H",
+      "tag": "Fix",
+      "status": "now"
+     },
+     {
+      "head": "Don't build: another ordering chatbot",
+      "body": "Voice and AI ordering pilots already exist (Jul 2026).",
+      "cls": "H",
+      "tag": "Avoid",
+      "status": "later"
+     },
+     {
+      "head": "Don't raise fees again",
+      "body": "Fee trust is the weakest point.",
+      "cls": "H",
+      "tag": "Avoid",
+      "status": "later"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "How the working concept would reach customers and restaurants.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market, sales and delivery",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "body": "'The price you see is the price you pay. Wrong order? Fixed in minutes.'",
+      "cls": "H"
+     },
+     {
+      "head": "Launch moment",
+      "body": "IPL season and festive weekends: high volume, high complaint risk.",
+      "cls": "H"
+     },
+     {
+      "head": "Restaurants",
+      "body": "Top-rated partners first; refund cost charged back to repeat offenders.",
+      "cls": "H"
+     },
+     {
+      "head": "Channels",
+      "body": "Menu badge, cart screen, push, social with Zomato's witty voice.",
+      "cls": "H"
+     },
+     {
+      "head": "Delivery",
+      "body": "Sealed bags and temperature checks on long-distance orders.",
+      "cls": "H"
+     },
+     {
+      "head": "Support",
+      "body": "Photo claim in two taps; human agent for disputes.",
+      "cls": "H"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Life-cycle playbooks",
+    "cls": "H",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Growth",
+      "body": "Blinkit, Gold",
+      "cls": "H",
+      "status": "now",
+      "bullets": [
+       "Store density",
+       "Gold tied to the promise"
+      ],
+      "metric": "Contribution margin"
+     },
+     {
+      "head": "Maturity",
+      "body": "Food delivery",
+      "cls": "H",
+      "status": "next",
+      "bullets": [
+       "Defend with trust",
+       "Cut bad-order cost"
+      ],
+      "metric": "Orders per MTC"
+     },
+     {
+      "head": "Decline",
+      "body": "Overlapping fee lines, low-use features",
+      "cls": "H",
+      "status": "later",
+      "bullets": [
+       "Merge into all-in price"
+      ],
+      "metric": "Complaint rate"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Launch metrics",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Metric"
+     },
+     {
+      "key": "t",
+      "label": "Target (proposed)"
+     },
+     {
+      "key": "w",
+      "label": "Why"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Orders per MTC per month",
+      "t": "+3% in test cities",
+      "w": "Trust should raise frequency"
+     },
+     {
+      "label": "Refund cost per order",
+      "t": "≤ ₹2",
+      "w": "Must stay below the margin gain"
+     },
+     {
+      "label": "Claim decision time",
+      "t": "< 2 min for 90%",
+      "w": "The promise is speed"
+     },
+     {
+      "label": "Price complaints",
+      "t": "−30%",
+      "w": "All-in price removes surprises"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "Internal tools (HRIS, CRM, ERP) and the external products Eternal sells.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products: HRIS, CRM, ERP",
+    "cls": "H",
+    "sub": "Where internal tooling would lift profit or speed",
+    "min": 240,
+    "cards": [
+     {
+      "head": "HRIS and fleet",
+      "body": "Large delivery partner fleet across food and Blinkit.",
+      "cls": "H",
+      "tag": "People + fleet",
+      "bullets": [
+       "Opportunity: safety, earnings transparency",
+       "Measure: partner churn"
+      ]
+     },
+     {
+      "head": "Restaurant CRM",
+      "body": "Partner health, ratings, packaging scores.",
+      "cls": "H",
+      "tag": "Partner success",
+      "bullets": [
+       "Opportunity: one quality score linked to the promise",
+       "Measure: bad-order rate by restaurant"
+      ]
+     },
+     {
+      "head": "ERP and finance",
+      "body": "Refund liability and chargebacks.",
+      "cls": "H",
+      "tag": "Finance",
+      "bullets": [
+       "Opportunity: real-time refund cost tracking",
+       "Measure: refund cost per order"
+      ]
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products",
+    "cls": "V",
+    "min": 240,
+    "cards": [
+     {
+      "head": "Consumer apps",
+      "body": "Food ordering and dining out",
+      "cls": "V",
+      "tag": "Digital",
+      "bullets": [
+       "Zomato app",
+       "District",
+       "Zomato Gold"
+      ]
+     },
+     {
+      "head": "Quick commerce",
+      "body": "10-minute groceries and more",
+      "cls": "V",
+      "tag": "Goods",
+      "bullets": [
+       "Blinkit"
+      ]
+     },
+     {
+      "head": "B2B",
+      "body": "Supplies for restaurants",
+      "cls": "V",
+      "tag": "B2B",
+      "bullets": [
+       "Hyperpure",
+       "Restaurant ads"
+      ]
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "What desk research says now, and the plan to replace hypotheses with primary research.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Voice of customer (desk research)",
+    "cls": "C",
+    "quote": "I don't know the real total until checkout, and if the food arrives wrong, getting it fixed is a fight.",
+    "items": [
+     {
+      "head": "Price:",
+      "body": "87% want both app and restaurant prices shown.",
+      "cls": "V"
+     },
+     {
+      "head": "Quality:",
+      "body": "56% got damaged or poor food in the past year.",
+      "cls": "V"
+     },
+     {
+      "head": "Discounts:",
+      "body": "45% say discounts gave little benefit.",
+      "cls": "V"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Assumptions to test",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "sub": "Each assumption, how it is tested, and what would kill it",
+    "cols": [
+     {
+      "key": "label",
+      "label": "Assumption"
+     },
+     {
+      "key": "test",
+      "label": "Test"
+     },
+     {
+      "key": "kill",
+      "label": "Kill signal"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Price surprise reduces frequency",
+      "test": "Survey + cohort analysis",
+      "kill": "No link to frequency"
+     },
+     {
+      "label": "Users trust photo refunds",
+      "test": "Prototype test, n=12",
+      "kill": "Users still escalate"
+     },
+     {
+      "label": "Refund cost stays below margin gain",
+      "test": "Pilot in two cities",
+      "kill": "Cost > ₹2/order"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Primary research plan",
+    "cls": "H",
+    "sub": "Ready to run; results will replace hypotheses here",
+    "cards": [
+     {
+      "head": "Survey",
+      "body": "In-app and panel.",
+      "cls": "H",
+      "tag": "n ≥ 400",
+      "bullets": [
+       "Price trust",
+       "Bad-order experience"
+      ]
+     },
+     {
+      "head": "Interviews",
+      "body": "Metro and Tier 2 users.",
+      "cls": "H",
+      "tag": "n = 12",
+      "bullets": [
+       "Last bad order",
+       "Refund story"
+      ]
+     },
+     {
+      "head": "Review mining",
+      "body": "Play Store and X.",
+      "cls": "H",
+      "tag": "10k reviews",
+      "bullets": [
+       "Complaint themes"
+      ]
+     },
+     {
+      "head": "Restaurant interviews",
+      "body": "Partners and leavers.",
+      "cls": "H",
+      "tag": "n = 8",
+      "bullets": [
+       "Commission pain",
+       "Packaging cost"
+      ]
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "A one-page brief for Order Right (hypothesis), its risks and what we monitor.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Product brief: Order Right (hypothesis)",
+    "cls": "H",
+    "min": 260,
+    "cards": [
+     {
+      "head": "What it is",
+      "body": "All-in price on the menu, plus fix-or-refund in minutes for wrong, spilled or cold orders.",
+      "cls": "H"
+     },
+     {
+      "head": "Why it matters",
+      "body": "Food funds Eternal; trust protects frequency without more fees.",
+      "cls": "H"
+     },
+     {
+      "head": "For whom",
+      "body": "Weekday regulars and family orderers (see personas).",
+      "cls": "H"
+     },
+     {
+      "head": "How it launches",
+      "body": "Two-city pilot, then nationwide with Gold.",
+      "cls": "H"
+     },
+     {
+      "head": "When",
+      "body": "Research Q1 2027, Phase 5 decision, pilot Q2-Q3 2027 (proposed).",
+      "cls": "H"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Risk register",
+    "cls": "H",
+    "search": false,
+    "span": 2,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Refund fraud",
+      "l": "Medium",
+      "i": "High",
+      "m": "Image checks, account limits"
+     },
+     {
+      "label": "All-in price looks more expensive",
+      "l": "Medium",
+      "i": "Medium",
+      "m": "Show savings vs fee lines"
+     },
+     {
+      "label": "Restaurants resist chargebacks",
+      "l": "High",
+      "i": "Medium",
+      "m": "Only repeat offenders; packaging support"
+     },
+     {
+      "label": "Group focus on Blinkit",
+      "l": "High",
+      "i": "Medium",
+      "m": "Frame as margin protection"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Competition monitoring",
+    "cls": "C",
+    "sub": "What we watch, and what would change the plan",
+    "min": 220,
+    "cards": [
+     {
+      "head": "Swiggy",
+      "body": "Fees, Bolt, Instamart moves.",
+      "cls": "C",
+      "tag": "Weekly"
+     },
+     {
+      "head": "Restaurant-owned apps",
+      "body": "Ownly and ONDC restaurant count.",
+      "cls": "C",
+      "tag": "Monthly"
+     },
+     {
+      "head": "Rapido",
+      "body": "Food delivery pilot scale.",
+      "cls": "C",
+      "tag": "Monthly"
+     },
+     {
+      "head": "Regulators",
+      "body": "Hidden-fee and CCI rulings.",
+      "cls": "C",
+      "tag": "As needed"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Proto-personas from desk research. Primary research has not been run.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Zomato personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Karan Mehta",
+      "segment": "Metro weekday regular",
+      "age": "29",
+      "location": "Gurugram",
+      "occupation": "Consultant",
+      "income": "₹22 LPA",
+      "quote": "The menu said ₹349. Checkout said ₹431.",
+      "personality": [
+       "Busy",
+       "Habitual",
+       "Fee-aware"
+      ],
+      "goals": [
+       "Reliable dinner after work",
+       "Know the total upfront"
+      ],
+      "dreams": "Cook more, order less",
+      "skill": 5,
+      "skillLabel": "Power user",
+      "frustrations": [
+       "Late fee lines",
+       "Cold food on long routes"
+      ],
+      "channels": [
+       "Zomato app",
+       "X",
+       "Instagram"
+      ],
+      "features": [
+       "All-in price",
+       "Gold"
+      ],
+      "satisfaction": [
+       "Price as shown",
+       "Hot food"
+      ],
+      "build": [
+       "All-in price"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Sunita Rao",
+      "segment": "Family weekend orderer",
+      "age": "41",
+      "location": "Hyderabad",
+      "occupation": "School administrator",
+      "income": "₹12 LPA",
+      "quote": "One biryani missing and the bot offered ₹40.",
+      "personality": [
+       "Careful",
+       "Value-driven",
+       "Loyal if treated well"
+      ],
+      "goals": [
+       "Big orders that arrive complete"
+      ],
+      "dreams": "Stress-free family Sundays",
+      "skill": 3,
+      "skillLabel": "Regular user",
+      "frustrations": [
+       "Missing items",
+       "Hard refunds"
+      ],
+      "channels": [
+       "WhatsApp",
+       "Zomato app"
+      ],
+      "features": [
+       "Photo claim",
+       "Instant fix"
+      ],
+      "satisfaction": [
+       "Complete order",
+       "Quick refund"
+      ],
+      "build": [
+       "Arrives-right promise"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Aditya Singh",
+      "segment": "Student, Tier 2 city",
+      "age": "20",
+      "location": "Indore",
+      "occupation": "Engineering student",
+      "income": "Allowance ₹8k/month",
+      "quote": "The 50% off never seems to make it cheaper.",
+      "personality": [
+       "Price-hunting",
+       "Social",
+       "Impulsive"
+      ],
+      "goals": [
+       "Cheap late-night food"
+      ],
+      "dreams": "First job in Bengaluru",
+      "skill": 4,
+      "skillLabel": "Confident",
+      "frustrations": [
+       "Discounts that don't add up",
+       "Small-order fee"
+      ],
+      "channels": [
+       "Instagram",
+       "YouTube",
+       "Zomato app"
+      ],
+      "features": [
+       "Honest deals",
+       "All-in price"
+      ],
+      "satisfaction": [
+       "Clear savings"
+      ],
+      "build": [
+       "Honest discount display"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Zomato workbook Phases 1-4 (Notion, Dec 2026): Eternal Q2 FY27 shareholder letter (21 Oct 2026), Finology (22 Oct 2026), Inc42, Business Today, LocalCircles (Jan 2026), Redseer via Business Today (Jul 2026)",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ }
+]
