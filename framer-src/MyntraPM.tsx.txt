@@ -1,0 +1,994 @@
+// Product-management lifecycle tabs for Myntra (generated). V verified, C calculated, S simulated, H hypothesis.
+// Independent case study by Priya Garg. Not affiliated with Myntra or Flipkart. Concepts and proto-personas are hypotheses from desk research until Phase 5 and primary research are run.
+export const MYNTRA_PM: any[] = [
+ {
+  "id": "pm-lifecycle",
+  "group": "Product management",
+  "label": "Product Lifecycle",
+  "status": "ready",
+  "intro": "End-to-end lifecycle for the working concept, Myntra Sure Fit (a hypothesis until Phase 5 scoring): conceive, plan, develop, test, launch, deliver, retire. Then where each part of Myntra's portfolio sits on the product life cycle.",
+  "blocks": [
+   {
+    "type": "stages",
+    "span": 2,
+    "title": "Lifecycle plan: Myntra Sure Fit",
+    "sub": "Click a stage for activities, owners, exit gate and metrics",
+    "cls": "H",
+    "stages": [
+     {
+      "name": "Conceive",
+      "status": "now",
+      "what": "Turn the core problem into a concept. Problem: “I can't be sure what arrives will fit and look like the photo, and if it doesn't, getting my money back is a hassle.” Concept: Sure Fit: a size pick based on what you kept and returned before, explained in one line (“You kept M in these 3 similar brands”). The non-AI foundation ships first: a Refund Clock (promised refund time, pickup guarantee, clear seal-tag rules).",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Inputs",
+        "v": [
+         "Phases 1-4 desk research (done)",
+         "Size recs already cover ~85% of apparel (CXOToday, Jul 2026)",
+         "Only 33% of shoppers had all returns processed (LocalCircles, n=56k)"
+        ]
+       },
+       {
+        "k": "Concept",
+        "v": "Personal fit from your own history + predictable refunds"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Survey: ≥40% report a fit-related return in last 5 orders and trust in current size recs ≤3.5/5"
+       }
+      ]
+     },
+     {
+      "name": "Plan",
+      "status": "next",
+      "what": "Size the prize and write the PRD.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Sizing",
+        "v": "Returns 17-25% of fashion orders; reverse logistics 5-7% of order value (industry benchmarks)"
+       },
+       {
+        "k": "Portfolio fit",
+        "v": "Protects repeat (repeat customers +25%) and margin; neutral to ad inventory"
+       },
+       {
+        "k": "Artefacts",
+        "v": [
+         "PRD",
+         "Return-cost model",
+         "Consent and data-use spec (DPDP Act)"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "Modelled return savings cover team cost within 12 months"
+       }
+      ]
+     },
+     {
+      "name": "Develop",
+      "status": "next",
+      "what": "Build the smallest version that proves fewer wrong-size orders: 1 PM, 1 designer, 5 engineers, 1 applied scientist.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "MVP scope",
+        "v": [
+         "Sure Fit card on top 20 apparel categories",
+         "Reason from your own keep/return history, no free-text AI",
+         "Refund Clock on order page (non-AI)"
+        ]
+       },
+       {
+        "k": "Not in MVP",
+        "v": "Body scans, virtual try-on"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Offline: Sure Fit pick matches the kept size more often than current rec"
+       }
+      ]
+     },
+     {
+      "name": "Test",
+      "status": "later",
+      "what": "Prove it for shoppers, brands and the P&L.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Tests",
+        "v": [
+         "A/B on repeat shoppers, 6 weeks",
+         "Brand feedback on size data sharing",
+         "Privacy review"
+        ]
+       },
+       {
+        "k": "Success",
+        "v": "Size-related returns −10%, conversion flat or up, refund complaints down"
+       },
+       {
+        "k": "Exit gate",
+        "v": "Net margin positive vs holdout"
+       }
+      ]
+     },
+     {
+      "name": "Launch",
+      "status": "later",
+      "what": "Staged rollout with a holdout.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Plan",
+        "v": [
+         "Repeat shoppers in metros",
+         "All repeat shoppers",
+         "First-time shoppers using brand fit data"
+        ]
+       },
+       {
+        "k": "Exit gate",
+        "v": "8-week holdout lift"
+       }
+      ]
+     },
+     {
+      "name": "Deliver",
+      "status": "later",
+      "what": "Run it as a live product.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Operate",
+        "v": [
+         "Fit-data quality by brand",
+         "Refund SLA tracking",
+         "Bias checks across body types"
+        ]
+       },
+       {
+        "k": "Grow",
+        "v": "Share anonymised fit feedback with brands to fix size charts"
+       }
+      ]
+     },
+     {
+      "name": "Retire",
+      "status": "later",
+      "what": "Fold in when personal fit becomes the default size rec.",
+      "cls": "H",
+      "fields": [
+       {
+        "k": "Trigger",
+        "v": "Sure Fit logic merged into Size & Fit Intelligence"
+       },
+       {
+        "k": "Exit",
+        "v": "Keep consent records and audit trail"
+       }
+      ]
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "plc",
+    "span": 2,
+    "title": "Myntra portfolio on the product life cycle",
+    "sub": "Placement is analyst judgement from reported growth; hover a dot for the move",
+    "cls": "C",
+    "items": [
+     {
+      "name": "Branded fashion marketplace",
+      "short": "Fashion",
+      "stage": "Maturity",
+      "note": "Marketplace revenue +3% (FY26)",
+      "move": "Defend with trust, not discounts",
+      "cls": "V"
+     },
+     {
+      "name": "Advertising (retail media)",
+      "short": "Ads",
+      "stage": "Growth",
+      "note": "₹1,236 Cr, +35%",
+      "move": "Grow without hurting relevance",
+      "cls": "V"
+     },
+     {
+      "name": "Beauty & personal care",
+      "short": "Beauty",
+      "stage": "Growth",
+      "t": 0.3,
+      "note": "Growing ~2x online beauty market",
+      "move": "Cross-sell to fashion base",
+      "cls": "V"
+     },
+     {
+      "name": "M-Now (30-min fashion)",
+      "short": "M-Now",
+      "stage": "Introduction",
+      "note": "12+ cities, ~10% of orders where live",
+      "move": "Occasion and urgency use cases",
+      "cls": "V"
+     },
+     {
+      "name": "Creator commerce",
+      "short": "Creators",
+      "stage": "Growth",
+      "t": 0.15,
+      "note": "10%+ of revenue",
+      "move": "Tie creators to fit content",
+      "cls": "V"
+     },
+     {
+      "name": "Logistics as revenue",
+      "short": "Logistics",
+      "stage": "Decline",
+      "note": "Revenue −53% (FY26)",
+      "move": "Cost centre, not revenue line",
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-upstream",
+  "group": "Product management",
+  "label": "Portfolio & Upstream Strategy",
+  "status": "ready",
+  "intro": "Upstream product management: where to play, which bets to fund and how the concept fits the portfolio.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "Strategic frame",
+    "cls": "H",
+    "items": [
+     {
+      "head": "Where to play:",
+      "body": "repeat shoppers in branded apparel and footwear, metro and aspirational Tier 2.",
+      "cls": "H"
+     },
+     {
+      "head": "How to win:",
+      "body": "use each shopper's own keep/return history, which no rival has for them, to get size right first time.",
+      "cls": "H"
+     },
+     {
+      "head": "What not to do:",
+      "body": "another general shopping chatbot (Maya exists) or a deeper discount.",
+      "cls": "C"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Portfolio role",
+    "cls": "C",
+    "span": null,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Business"
+     },
+     {
+      "key": "role",
+      "label": "Role"
+     },
+     {
+      "key": "kpi",
+      "label": "KPI to watch"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Fashion marketplace",
+      "role": "Traffic and GMV",
+      "kpi": "Conversion, return rate"
+     },
+     {
+      "label": "Ads",
+      "role": "Profit engine",
+      "kpi": "Ad revenue per session vs conversion"
+     },
+     {
+      "label": "Beauty",
+      "role": "Growth and frequency",
+      "kpi": "Cross-category buyers"
+     },
+     {
+      "label": "M-Now",
+      "role": "Urgency and metro loyalty",
+      "kpi": "Orders per dark store"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "New product concepts to grow profit",
+    "sub": "Each states the profit lever, evidence and risk",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Sure Fit",
+      "tag": "Lead concept · fit",
+      "body": "Size pick from your own keep/return history, explained in one line.",
+      "bullets": [
+       "Lever: fewer returns, more repeat",
+       "Evidence: fashion returns 17-25%",
+       "Risk: thin history for new users"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Refund Clock",
+      "tag": "Non-AI fix",
+      "body": "Promised refund time, pickup guarantee and clear seal-tag rules on every order.",
+      "bullets": [
+       "Lever: trust and repeat",
+       "Evidence: only 33% had all returns processed"
+      ],
+      "cls": "C"
+     },
+     {
+      "head": "Honest Listing flags",
+      "tag": "Listings",
+      "body": "Flags products whose returns often say 'looks different'.",
+      "bullets": [
+       "Lever: fewer returns",
+       "Note: rules first, text mining optional"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Occasion Rush",
+      "tag": "M-Now",
+      "body": "Wedding/festival outfits with fit certainty and 30-min delivery.",
+      "bullets": [
+       "Lever: AOV",
+       "Risk: dark-store stock depth"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Does it need AI?",
+    "sub": "Decision gate for each concept",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Refund Clock",
+      "tag": "No AI",
+      "body": "Ops, policy and tracking.",
+      "bullets": [
+       "Ship first"
+      ],
+      "cls": "H",
+      "status": "done"
+     },
+     {
+      "head": "Sure Fit",
+      "tag": "Some AI",
+      "body": "Ranking from structured keep/return data; template reasons, no free text.",
+      "bullets": [
+       "Model only where data is personal"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Honest Listing flags",
+      "tag": "Mostly rules",
+      "body": "Return-reason codes per listing; NLP only for free-text reasons.",
+      "bullets": [
+       "Human review before flagging"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-downstream",
+  "group": "Product management",
+  "label": "Downstream: GTM, Sales & Ops",
+  "status": "ready",
+  "intro": "Downstream product management: launch, positioning, pricing, brand enablement and operations for Sure Fit.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Go-to-market",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Positioning",
+      "tag": "Message",
+      "body": "'Your size, from what you kept.'",
+      "bullets": [
+       "Proof: 'fit kept' badge",
+       "Channel: product page size picker"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Pricing",
+      "tag": "Free",
+      "body": "Free for all shoppers; no Insider paywall.",
+      "bullets": [
+       "Monetisation via fewer returns and more repeat"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Launch",
+      "tag": "Staged",
+      "body": "Repeat metro shoppers → all repeat shoppers → new shoppers.",
+      "bullets": [
+       "Holdout throughout"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Brand and seller enablement",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Brand portal",
+      "tag": "Enablement",
+      "body": "Show brands anonymised fit feedback by size to fix their size charts.",
+      "bullets": [
+       "Opt-in data sharing"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "Ads sales",
+      "tag": "Guardrail",
+      "body": "Sure Fit sits in the size picker, not in ad slots.",
+      "bullets": [
+       "No pay-to-be-recommended"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Operations runbook",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Area"
+     },
+     {
+      "key": "own",
+      "label": "Owner"
+     },
+     {
+      "key": "m",
+      "label": "Metric"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Refund SLA",
+      "own": "Returns ops",
+      "m": "% refunds within promised time"
+     },
+     {
+      "label": "Fit data quality",
+      "own": "Catalogue",
+      "m": "Brands with complete size data"
+     },
+     {
+      "label": "Support",
+      "own": "CX",
+      "m": "Contacts about size or refunds"
+     },
+     {
+      "label": "Privacy",
+      "own": "Legal",
+      "m": "Consent rate; DPDP findings: zero"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-systems",
+  "group": "Product management",
+  "label": "Internal & External Products",
+  "status": "ready",
+  "intro": "The internal systems (HRIS, CRM, ERP) and external platforms the concept depends on. Myntra's internal stack is not disclosed, so mappings are hypotheses.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Internal products",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "HRIS",
+      "tag": "People",
+      "body": "Squad staffing for applied science and returns ops.",
+      "bullets": [
+       "Employee costs ₹776.9 Cr FY26"
+      ],
+      "cls": "V"
+     },
+     {
+      "head": "CRM",
+      "tag": "Shoppers",
+      "body": "Order and return history, Insider status, support cases (Meera bot).",
+      "bullets": [
+       "Source of keep/return signals"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "ERP",
+      "tag": "Finance and supply",
+      "body": "Return cost, refunds and seller settlements.",
+      "bullets": [
+       "Measures return savings"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "External products and platforms",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Myntra Partner Portal",
+      "tag": "Brands and sellers",
+      "body": "Where fit feedback would be shared.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Ekart / M-Now network",
+      "tag": "Logistics",
+      "body": "Pickup guarantee depends on reverse logistics.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Size & Fit Intelligence",
+      "tag": "Existing AI",
+      "body": "~85% coverage; Sure Fit extends it.",
+      "bullets": [],
+      "cls": "V"
+     },
+     {
+      "head": "Maya assistant",
+      "tag": "Existing AI",
+      "body": "Could surface Sure Fit reasons in chat.",
+      "bullets": [],
+      "cls": "V"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-voc",
+  "group": "Product management",
+  "label": "Voice of Customer & Research",
+  "status": "ready",
+  "intro": "What shoppers say today (desk evidence), and the research plan that will confirm or kill the concept.",
+  "blocks": [
+   {
+    "type": "text",
+    "title": "What we hear",
+    "cls": "V",
+    "items": [
+     {
+      "head": "App reviews:",
+      "body": "wrong sizes, substitutes without tags, bot-only support, seal-tag return rejections, slow refunds.",
+      "cls": "V"
+     },
+     {
+      "head": "Market survey:",
+      "body": "only 33% of shoppers had all returns processed; apparel is 31% of return problems (LocalCircles, n=56k).",
+      "cls": "V"
+     },
+     {
+      "head": "Ratings:",
+      "body": "Google Play 4.54, down from 4.62 over the year.",
+      "cls": "V"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Research plan (not yet run)",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Method"
+     },
+     {
+      "key": "n",
+      "label": "Sample"
+     },
+     {
+      "key": "q",
+      "label": "Key question"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Survey",
+      "n": "~300 Myntra shoppers",
+      "q": "How many of your last 5 orders did you return, and why?"
+     },
+     {
+      "label": "Interviews",
+      "n": "10",
+      "q": "Walk me through your last return on your phone"
+     },
+     {
+      "label": "Review mining",
+      "n": "1,000 reviews",
+      "q": "Share of complaints about size vs refunds"
+     },
+     {
+      "label": "Brand interviews",
+      "n": "4",
+      "q": "Would you use shopper fit feedback?"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Hypotheses to validate",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "H1",
+      "tag": "Problem",
+      "body": "Fit doubt drives returns.",
+      "bullets": [
+       "Kill if <40% report a fit return"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "H2",
+      "tag": "Value",
+      "body": "History-based picks beat the current size rec.",
+      "bullets": [
+       "Kill if no kept-size difference"
+      ],
+      "cls": "H"
+     },
+     {
+      "head": "H3",
+      "tag": "Trust",
+      "body": "Refund certainty lifts repeat more than speed.",
+      "bullets": [
+       "Kill if shoppers rank speed first"
+      ],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-brief",
+  "group": "Product management",
+  "label": "Roadmap Brief & Risk",
+  "status": "ready",
+  "intro": "One-page roadmap brief and risk register for Sure Fit. Everything here is a plan, not a result.",
+  "blocks": [
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Roadmap brief",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Now (0-3 months)",
+      "tag": "Discover",
+      "body": "Run survey, interviews and review mining.",
+      "bullets": [
+       "Pilot Refund Clock in one city"
+      ],
+      "cls": "H",
+      "status": "now"
+     },
+     {
+      "head": "Next (3-9 months)",
+      "tag": "Build",
+      "body": "Sure Fit MVP in top 20 apparel categories.",
+      "bullets": [
+       "Honest Listing flags pilot"
+      ],
+      "cls": "H",
+      "status": "next"
+     },
+     {
+      "head": "Later (9-18 months)",
+      "tag": "Scale",
+      "body": "All categories; brand fit-feedback portal.",
+      "bullets": [],
+      "cls": "H",
+      "status": "later"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "table",
+    "title": "Risk register",
+    "cls": "H",
+    "span": 2,
+    "search": false,
+    "cols": [
+     {
+      "key": "label",
+      "label": "Risk"
+     },
+     {
+      "key": "l",
+      "label": "Likelihood"
+     },
+     {
+      "key": "i",
+      "label": "Impact"
+     },
+     {
+      "key": "m",
+      "label": "Mitigation"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Thin history for new shoppers",
+      "l": "High",
+      "i": "Medium",
+      "m": "Fall back to current size rec; brand fit data"
+     },
+     {
+      "label": "Privacy concerns about body/fit data",
+      "l": "Medium",
+      "i": "High",
+      "m": "Opt-in consent, DPDP review, no body photos"
+     },
+     {
+      "label": "Brands' size charts inconsistent",
+      "l": "High",
+      "i": "Medium",
+      "m": "Fit feedback portal; per-brand calibration"
+     },
+     {
+      "label": "Refund promise breaks in peak sales",
+      "l": "Medium",
+      "i": "High",
+      "m": "Start in one city; SLA buffers during EORS"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   },
+   {
+    "type": "cards",
+    "span": 2,
+    "title": "Trade-offs documented",
+    "cls": "H",
+    "cards": [
+     {
+      "head": "Fewer returns vs looser returns",
+      "tag": "Core trade-off",
+      "body": "Easy returns win orders; predictable returns win repeat.",
+      "bullets": [],
+      "cls": "H"
+     },
+     {
+      "head": "Personal data vs privacy",
+      "tag": "Data",
+      "body": "Better fit needs history; keep it opt-in and explainable.",
+      "bullets": [],
+      "cls": "H"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ },
+ {
+  "id": "pm-personas",
+  "group": "Product management",
+  "label": "Customer Personas",
+  "status": "ready",
+  "intro": "Proto-personas from desk research. Names are illustrative; they will be rebuilt from survey and interview data.",
+  "blocks": [
+   {
+    "type": "personas",
+    "span": 2,
+    "title": "Myntra personas",
+    "cls": "H",
+    "personas": [
+     {
+      "name": "Ananya Kulkarni",
+      "segment": "Gen Z trend-seeker",
+      "age": "20",
+      "location": "Pune",
+      "occupation": "College student",
+      "income": "₹8k/month allowance",
+      "quote": "Every brand's M is different. I order two sizes and return one.",
+      "personality": [
+       "Trend-driven",
+       "Social"
+      ],
+      "goals": [
+       "Look current for less",
+       "Fewer return trips"
+      ],
+      "dreams": "Build a creator following",
+      "skill": 5,
+      "skillLabel": "Power user",
+      "frustrations": [
+       "Brand-to-brand size gaps",
+       "Refund delays"
+      ],
+      "channels": [
+       "Myntra app",
+       "Instagram",
+       "GlamStream"
+      ],
+      "features": [
+       "Sure Fit",
+       "Refund Clock"
+      ],
+      "satisfaction": [
+       "Kept the first size"
+      ],
+      "build": [
+       "Sure Fit + Refund Clock"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Rohit Verma",
+      "segment": "Tier 2 upgrader",
+      "age": "27",
+      "location": "Indore",
+      "occupation": "Bank officer",
+      "income": "₹6 LPA",
+      "quote": "I moved from cheap sites to real brands. I can't afford a refund stuck for two weeks.",
+      "personality": [
+       "Careful",
+       "Aspirational"
+      ],
+      "goals": [
+       "Buy a real brand without regret",
+       "Clear refund timing"
+      ],
+      "dreams": "Dress like his city's best-dressed",
+      "skill": 3,
+      "skillLabel": "Regular user",
+      "frustrations": [
+       "Failed pickups",
+       "Seal-tag rejections"
+      ],
+      "channels": [
+       "Myntra app",
+       "YouTube"
+      ],
+      "features": [
+       "Refund Clock",
+       "Sure Fit"
+      ],
+      "satisfaction": [
+       "Refund on promised day"
+      ],
+      "build": [
+       "Refund Clock first"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     },
+     {
+      "name": "Kavya Srinivasan",
+      "segment": "Occasion buyer",
+      "age": "29",
+      "location": "Lucknow",
+      "occupation": "Teacher",
+      "income": "₹7 LPA",
+      "quote": "For a wedding, I can't risk the wrong size arriving two days before.",
+      "personality": [
+       "Planner",
+       "Detail-focused"
+      ],
+      "goals": [
+       "Right outfit by the date",
+       "No last-minute returns"
+      ],
+      "dreams": "Stand out at family weddings",
+      "skill": 3,
+      "skillLabel": "Regular user",
+      "frustrations": [
+       "Ethnic sizing varies",
+       "Photo vs real colour"
+      ],
+      "channels": [
+       "Myntra app",
+       "WhatsApp family groups"
+      ],
+      "features": [
+       "Sure Fit",
+       "Honest Listing flags",
+       "M-Now"
+      ],
+      "satisfaction": [
+       "Fits first time, arrives in time"
+      ],
+      "build": [
+       "Occasion Rush with Sure Fit"
+      ],
+      "cls": "H",
+      "basis": "Desk research proto-persona"
+     }
+    ],
+    "source": "Myntra workbook Phases 1-4 (Notion, Dec 2026): RoC filing via Inc42, Business Standard, Fynd, CXOToday, Unicommerce, LocalCircles",
+    "updated": "10 Dec 2026"
+   }
+  ]
+ }
+]
