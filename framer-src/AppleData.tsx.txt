@@ -1070,27 +1070,27 @@ export const APPLE: any = {
      "cls": "O",
      "items": [
       {
-       "head": "HT71:",
+       "head": "HT111:",
        "body": "Apple doesn't sell iPhones in India. Banks do. 42% of Indian smartphones are bought on credit, and the average Apple loan runs 17.2 months.",
        "cls": "O"
       },
       {
-       "head": "HT72:",
+       "head": "HT112:",
        "body": "Apple has 10% of India's smartphones and over a quarter of the money. It doesn't need more Indians to buy iPhones; it needs the ones who do to buy a Watch.",
        "cls": "O"
       },
       {
-       "head": "HT73:",
+       "head": "HT113:",
        "body": "The world's most valuable privacy brand runs its assistant on Google's model and earns billions from Google's defaults. 'Privacy. That's iPhone.' has a landlord.",
        "cls": "O"
       },
       {
-       "head": "HT74:",
+       "head": "HT114:",
        "body": "Apple's biggest competitor isn't Samsung. It's the regulator.",
        "cls": "O"
       },
       {
-       "head": "HT75:",
+       "head": "HT115:",
        "body": "Seven stores built Apple's brand in India. Hundreds of third-party service centres will decide whether it keeps it.",
        "cls": "O"
       }

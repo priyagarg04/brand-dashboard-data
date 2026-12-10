@@ -187,11 +187,11 @@ tabs.append({"id": "autopsy", "label": "Brand Autopsy", "status": "ready",
  "blocks": [
   {"type": "kpis", "span": 2, "items": [kp("Overall score", "8.4/10", cls="O", source="Analyst scorecard"), kp("Moat", "Wide 5/5", cls="O", source="Analyst scorecard"), kp("Brand equity (CBBE)", "9.2/10", cls="O", source="Analyst scorecard"), kp("UAmore relevance", "★★★★", cls="O", source="Analyst scorecard")]},
   {"type": "text", "span": 2, "title": "Hot takes", "cls": "O",
-   "items": [it("HT71:", "Apple doesn't sell iPhones in India. Banks do. 42% of Indian smartphones are bought on credit, and the average Apple loan runs 17.2 months.", "O"),
-    it("HT72:", "Apple has 10% of India's smartphones and over a quarter of the money. It doesn't need more Indians to buy iPhones; it needs the ones who do to buy a Watch.", "O"),
-    it("HT73:", "The world's most valuable privacy brand runs its assistant on Google's model and earns billions from Google's defaults. 'Privacy. That's iPhone.' has a landlord.", "O"),
-    it("HT74:", "Apple's biggest competitor isn't Samsung. It's the regulator.", "O"),
-    it("HT75:", "Seven stores built Apple's brand in India. Hundreds of third-party service centres will decide whether it keeps it.", "O")],
+   "items": [it("HT111:", "Apple doesn't sell iPhones in India. Banks do. 42% of Indian smartphones are bought on credit, and the average Apple loan runs 17.2 months.", "O"),
+    it("HT112:", "Apple has 10% of India's smartphones and over a quarter of the money. It doesn't need more Indians to buy iPhones; it needs the ones who do to buy a Watch.", "O"),
+    it("HT113:", "The world's most valuable privacy brand runs its assistant on Google's model and earns billions from Google's defaults. 'Privacy. That's iPhone.' has a landlord.", "O"),
+    it("HT114:", "Apple's biggest competitor isn't Samsung. It's the regulator.", "O"),
+    it("HT115:", "Seven stores built Apple's brand in India. Hundreds of third-party service centres will decide whether it keeps it.", "O")],
    "source": "Apple — Brand Autopsy (Notion, Dec 2026)", "updated": U}]})
 
 data = {"name": "Apple", "focus": "Consumer devices, services and the iPhone ecosystem (global, India lens)", "accent": "#0071E3",
