@@ -97,12 +97,14 @@ tabs.append({"id":"financial","label":"Financial Model","status":"partial","intr
 tabs.append({"id":"analytics","label":"Product Analytics","status":"planned","intro":"","blocks":[planned("North Star, KPI tree and experiment design (Phase 11).")]})
 tabs.append({"id":"recs","label":"Recommendations","status":"planned","intro":"","blocks":[planned("Executive recommendations and trade-offs (Phase 12).")]})
 tabs.append({"id":"autopsy","label":"Brand Autopsy","status":"ready","intro":"Opinion section from the Samsung Brand Autopsy (Notion). Overall 6.8/10.",
- "blocks":[text("Verdict and hot takes","O",[("Moat:","4/5: wide on supply (memory, displays, factories), narrow on customers (loyalty 50.3%).","O"),
-   ("Hot take:","Samsung is a chip company that happens to sell phones; in Q3 2026 the phone brand ran at a loss.","O"),
-   ("Hot take:","Galaxy AI has reach without love: ~80% awareness, 42.7% satisfaction.","O"),
-   ("Hot take:","India's #1 is a volume crown; Apple is about to take the value crown.","O"),
-   ("UAmore lesson:","rated ★★ for relevance; see the autopsy page for the full lesson.","O")],source="Samsung Brand Autopsy (Notion, Dec 2026)",span=2,quote="Wide moat on supply, narrow moat on customers."),
-  {"type":"kpis","items":[kp("Overall autopsy score","O","6.8/10","Samsung Brand Autopsy (Notion, Dec 2026)"),kp("Moat","O","4/5","Samsung Brand Autopsy (Notion, Dec 2026)","wide on supply, narrow on customers"),kp("UAmore relevance","O","★★","Samsung Brand Autopsy (Notion, Dec 2026)"),kp("Interbrand brand value","V","$105.2B (#5)","Interbrand Best Global Brands 2026")]}]})
+ "blocks":[text("Verdict and hot takes (HT116-HT120)","O",[("Verdict:","wins on reach and components, loses on ownership. Half its buyers don't come back; the fix is making a pricier Galaxy feel safe to own for four years.","O"),
+   ("HT116:","Samsung isn't a phone company any more. In Q3 2026 chips made 99.2% of its operating profit; Galaxy is the world's most famous loss leader.","O"),
+   ("HT117:","The AI boom is Samsung's best friend and its phone division's worst enemy: memory costs up ~300% made Samsung rich and every Galaxy A pricier.","O"),
+   ("HT118:","Samsung is #1 in India and still losing: rebuy 50.3% vs Apple 70.2%, and Apple India grew 31% vs Samsung's 1.2%.","O"),
+   ("HT119:","400 million Galaxy AI devices is a vanity metric. Users rate it 42.7% vs Google's 63.8%.","O"),
+   ("HT120:","The next phone war in India is fought in year three. The brand that owns the broken-screen moment owns the rebuy.","O")],source="Samsung Brand Autopsy and Hot Takes page (Notion, Dec 2026)",span=2,quote="Wide moat on supply, narrow moat on customers."),
+  {"type":"kpis","items":[kp("Overall autopsy score","O","6.8/10","Samsung Brand Autopsy (Notion, Dec 2026)"),kp("Moat","O","4/5","Samsung Brand Autopsy (Notion, Dec 2026)","wide on supply, narrow on customers"),kp("UAmore relevance","O","★★","Samsung Brand Autopsy (Notion, Dec 2026)"),kp("Interbrand brand value","V","$105.2B (#5)","Interbrand Best Global Brands 2026")]},
+  bars("Analyst scorecard","O",[("Brand clarity",6),("Product innovation",8),("Marketing effectiveness",7),("Business model strength",7),("Moat / defensibility",8),("Scalability",6),("Execution quality",6)],"/10","Samsung Brand Autopsy, section 21 (Notion, Dec 2026)")]})
 DATA={"name":"Samsung","focus":"Global electronics and memory (with an India lens)","accent":"#1428A0","theme":theme,"asOf":U,
  "entities":["Samsung","Apple","vivo","OPPO","Xiaomi","Google Pixel","TCL","CXMT"],
  "disclosure":"Independent case study by Priya Garg. Not affiliated with, endorsed by or based on confidential information from Samsung Electronics. Figures marked Verified come from public sources named under each chart. No AI backend is connected to this dashboard; nothing here is AI-generated at runtime.",

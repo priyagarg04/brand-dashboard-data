@@ -991,34 +991,39 @@ export const SAMSUNG: any = {
    "blocks": [
     {
      "type": "text",
-     "title": "Verdict and hot takes",
+     "title": "Verdict and hot takes (HT116-HT120)",
      "cls": "O",
-     "source": "Samsung Brand Autopsy (Notion, Dec 2026)",
+     "source": "Samsung Brand Autopsy and Hot Takes page (Notion, Dec 2026)",
      "updated": "10 Dec 2026",
      "items": [
       {
-       "head": "Moat:",
-       "body": "4/5: wide on supply (memory, displays, factories), narrow on customers (loyalty 50.3%).",
+       "head": "Verdict:",
+       "body": "wins on reach and components, loses on ownership. Half its buyers don't come back; the fix is making a pricier Galaxy feel safe to own for four years.",
        "cls": "O"
       },
       {
-       "head": "Hot take:",
-       "body": "Samsung is a chip company that happens to sell phones; in Q3 2026 the phone brand ran at a loss.",
+       "head": "HT116:",
+       "body": "Samsung isn't a phone company any more. In Q3 2026 chips made 99.2% of its operating profit; Galaxy is the world's most famous loss leader.",
        "cls": "O"
       },
       {
-       "head": "Hot take:",
-       "body": "Galaxy AI has reach without love: ~80% awareness, 42.7% satisfaction.",
+       "head": "HT117:",
+       "body": "The AI boom is Samsung's best friend and its phone division's worst enemy: memory costs up ~300% made Samsung rich and every Galaxy A pricier.",
        "cls": "O"
       },
       {
-       "head": "Hot take:",
-       "body": "India's #1 is a volume crown; Apple is about to take the value crown.",
+       "head": "HT118:",
+       "body": "Samsung is #1 in India and still losing: rebuy 50.3% vs Apple 70.2%, and Apple India grew 31% vs Samsung's 1.2%.",
        "cls": "O"
       },
       {
-       "head": "UAmore lesson:",
-       "body": "rated ★★ for relevance; see the autopsy page for the full lesson.",
+       "head": "HT119:",
+       "body": "400 million Galaxy AI devices is a vanity metric. Users rate it 42.7% vs Google's 63.8%.",
+       "cls": "O"
+      },
+      {
+       "head": "HT120:",
+       "body": "The next phone war in India is fought in year three. The brand that owns the broken-screen moment owns the rebuy.",
        "cls": "O"
       }
      ],
@@ -1054,6 +1059,44 @@ export const SAMSUNG: any = {
        "source": "Interbrand Best Global Brands 2026"
       }
      ]
+    },
+    {
+     "type": "bars",
+     "title": "Analyst scorecard",
+     "cls": "O",
+     "rows": [
+      {
+       "label": "Brand clarity",
+       "value": 6
+      },
+      {
+       "label": "Product innovation",
+       "value": 8
+      },
+      {
+       "label": "Marketing effectiveness",
+       "value": 7
+      },
+      {
+       "label": "Business model strength",
+       "value": 7
+      },
+      {
+       "label": "Moat / defensibility",
+       "value": 8
+      },
+      {
+       "label": "Scalability",
+       "value": 6
+      },
+      {
+       "label": "Execution quality",
+       "value": 6
+      }
+     ],
+     "unit": "/10",
+     "source": "Samsung Brand Autopsy, section 21 (Notion, Dec 2026)",
+     "updated": "10 Dec 2026"
     }
    ]
   }
